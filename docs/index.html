@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ゲーム音楽コンサート情報</title>
+  <meta name="description" content="ゲーム音楽のコンサート・ライブ情報のまとめ">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>ゲーム音楽コンサート情報</h1>
+    <p class="lead">ゲーム音楽のコンサート・ライブ情報をまとめています。最新の情報は必ず公式サイトでご確認ください。</p>
+  </header>
+
+  <main>
+    <form class="filters" id="filters" role="search" onsubmit="return false">
+      <label class="field">
+        <span>キーワード</span>
+        <input type="search" id="q" placeholder="公演名・作品名・出演者・会場">
+      </label>
+      <label class="field">
+        <span>都道府県</span>
+        <select id="pref">
+          <option value="">すべて</option>
+        </select>
+      </label>
+      <label class="check">
+        <input type="checkbox" id="show-past">
+        <span>終了した公演も表示</span>
+      </label>
+    </form>
+
+    <p class="count" id="count" aria-live="polite"></p>
+    <ul class="concerts" id="list"></ul>
+  </main>
+
+  <footer class="site-footer">
+    <p>掲載情報に誤りがあれば <a href="https://github.com/tosi29/game-music-concerts/issues">Issues</a> でお知らせください。</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
