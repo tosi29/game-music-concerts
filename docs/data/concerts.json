@@ -1845,17 +1845,23 @@
         "date": "2026-06-20",
         "start": "17:30",
         "venue": "幕張メッセ 展示ホール9・10",
-        "prefecture": "千葉県"
+        "prefecture": "千葉県",
+        "works": [
+          "Shadowverse"
+        ]
       },
       {
         "date": "2026-06-21",
         "start": "10:30",
         "venue": "幕張メッセ 展示ホール9・10",
-        "prefecture": "千葉県"
+        "prefecture": "千葉県",
+        "works": [
+          "Shadowverse: Worlds Beyond"
+        ]
       }
     ],
     "url": "https://fes.shadowverse-wb.com/stage",
-    "notes": "10周年イベント「Shadowverse Fes 2026」（入場無料）内のステージプログラム。6/20（Day1、17:30〜18:30）は『Shadowverse』楽曲、6/21（Day2、10:30〜11:30）は『Shadowverse: Worlds Beyond』楽曲を演奏。演奏楽団名は公式ページに記載なし。時間は当日の進行で変更の可能性ありと注記。",
+    "notes": "10周年イベント「Shadowverse Fes 2026」（入場無料）内のステージプログラム。Day1は17:30〜18:30、Day2は10:30〜11:30（当日の進行で変更の可能性あり）。",
     "updated_at": "2026-12-05"
   },
   {
@@ -1894,6 +1900,9 @@
     "title": "ペルソナ5 スペシャル・ビッグバンド・コンサート 2026",
     "franchise": "ペルソナ",
     "format": "バンド",
+    "works": [
+      "ペルソナ5"
+    ],
     "series": [
       "ペルソナ5"
     ],
@@ -2338,6 +2347,10 @@
     "title": "PERSONA LIVE TOUR 2026 – Resonance -",
     "franchise": "ペルソナ",
     "format": "バンド",
+    "works": [
+      "ペルソナ3 リロード",
+      "ペルソナ5"
+    ],
     "series": [
       "ペルソナ3 リロード",
       "ペルソナ5"
@@ -3736,14 +3749,20 @@
         "open": "17:30",
         "start": "18:30",
         "venue": "横浜BUNTAI",
-        "prefecture": "神奈川県"
+        "prefecture": "神奈川県",
+        "works": [
+          "女神異聞録ペルソナ"
+        ]
       },
       {
         "date": "2027-03-20",
         "open": "17:00",
         "start": "18:00",
         "venue": "横浜BUNTAI",
-        "prefecture": "神奈川県"
+        "prefecture": "神奈川県",
+        "works": [
+          "ペルソナ2 罪・罰"
+        ]
       },
       {
         "date": "2027-03-21",
@@ -3762,7 +3781,7 @@
     ],
     "url": "https://www.jvcmusic.co.jp/psl2027/",
     "ticket_url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2672118",
-    "notes": "DAY1は『女神異聞録ペルソナ』、DAY2は『ペルソナ2 罪・罰』を含むメモリアル公演、DAY3は特別記念公演[Grand Finale]。出演者は日により異なる。",
+    "notes": "DAY1は『女神異聞録ペルソナ』、DAY2は『ペルソナ2 罪・罰』を含むメモリアル公演、DAY3（3/21）は特別記念公演[Grand Finale]。出演者は日により異なる。",
     "updated_at": "2026-12-05"
   },
   {
