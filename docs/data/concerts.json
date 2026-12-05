@@ -118,6 +118,33 @@
     "updated_at": "2026-12-05"
   },
   {
+    "id": "2026-templar-knights-4th",
+    "title": "テンプルナイツ交響楽団 第4回演奏会 「タクティクスオウガ 運命の輪」より",
+    "franchise": "タクティクスオウガ",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "タクティクスオウガ 運命の輪"
+    ],
+    "performers": [
+      "テンプルナイツ交響楽団",
+      "三浦王介（指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2026-01-10",
+        "open": "12:30",
+        "start": "13:30",
+        "venue": "パルテノン多摩 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://sites.google.com/view/templar-orche4/",
+    "ticket_url": "https://teket.jp/1204/60430",
+    "notes": "2016年の第2回演奏会のリバイバル公演。入場無料（全席指定・teketで電子チケットを事前配布）。",
+    "updated_at": "2026-12-05"
+  },
+  {
     "id": "2026-chrono-trigger-orchestra-concert-tokyo",
     "title": "CHRONO TRIGGER Orchestra Concert 時を超える旋律",
     "franchise": "クロノ・トリガー",
@@ -791,6 +818,37 @@
     "updated_at": "2026-12-05"
   },
   {
+    "id": "2026-ngme-family-1st",
+    "title": "NGMEファミリー支部 第1回演奏会",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "ゼルダの伝説",
+      "ポケットモンスター スカーレット・バイオレット",
+      "星のカービィ",
+      "スーパーマリオブラザーズ",
+      "マリオカート ダブルダッシュ!!",
+      "ファイナルファンタジーVI"
+    ],
+    "performers": [
+      "名古屋ゲームミュージックアンサンブル ファミリー支部"
+    ],
+    "performances": [
+      {
+        "date": "2026-02-01",
+        "open": "13:00",
+        "start": "14:00",
+        "venue": "中川文化小劇場",
+        "prefecture": "愛知県"
+      }
+    ],
+    "url": "https://bsky.app/profile/ngmefamily.bsky.social/post/3lm2v34j4v22c",
+    "ticket_url": "https://teket.jp/13979/49674",
+    "notes": "0歳から親子で楽しめる演奏会。入場無料（チケット制）。",
+    "updated_at": "2026-12-05"
+  },
+  {
     "id": "2026-falcom-jdk-band-live-tokyo",
     "title": "Falcom jdk BAND LIVE 2026",
     "franchise": "イース・軌跡（ファルコム）",
@@ -876,6 +934,58 @@
     "updated_at": "2026-12-05"
   },
   {
+    "id": "2026-lor-star-orchestra-2nd",
+    "title": "Lor Star Orchestra 第2回演奏会 ~Welcome To The New Concert!~",
+    "franchise": "星のカービィ",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "星のカービィ ディスカバリー",
+      "カービィのエアライド",
+      "毛糸のカービィ"
+    ],
+    "performers": [
+      "Lor Star Orchestra"
+    ],
+    "performances": [
+      {
+        "date": "2026-02-15",
+        "venue": "豊田市コンサートホール",
+        "prefecture": "愛知県"
+      }
+    ],
+    "url": "https://lorstarorchestra.wixsite.com/lorstar/about",
+    "ticket_url": "https://teket.jp/5557/48464",
+    "notes": "星のカービィシリーズの楽曲を演奏。",
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-neonion-strings-3rd",
+    "title": "新たまねぎ弦楽合奏団 第3回演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "タクティクスオウガ",
+      "ファイナルファンタジータクティクス",
+      "ポケットモンスター ハートゴールド・ソウルシルバー"
+    ],
+    "performers": [
+      "新たまねぎ弦楽合奏団"
+    ],
+    "performances": [
+      {
+        "date": "2026-02-15",
+        "venue": "保谷こもれびホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://bsky.app/profile/neonionstr.bsky.social/post/3lpyqkd4qn22o",
+    "ticket_url": "https://teket.jp/8523/49708",
+    "notes": "昼公演。弦楽合奏。",
+    "updated_at": "2026-12-05"
+  },
+  {
     "id": "2026-omori-5th-anniversary-concert-tokyo",
     "title": "OMORI 5周年記念コンサート ＜追加＞東京公演",
     "franchise": "OMORI",
@@ -906,6 +1016,31 @@
     "url": "https://www.omori5thconcert.com/",
     "ticket_url": "https://eplus.jp/sf/detail/4454520001-P0030001",
     "notes": "昼公演はOMORI Program、夜公演はSUNNY Program。2025年12月の横浜・大阪公演の追加公演で、ゲストのbo enは出演しない。",
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-151-species-pokemon-rg",
+    "title": "Orchestra 151 species 交響組曲「ポケットモンスター 赤・緑」コンサート",
+    "franchise": "ポケットモンスター",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ポケットモンスター 赤・緑"
+    ],
+    "performers": [
+      "Orchestra 151 species",
+      "Yukiwo Uejima（指揮・編曲）"
+    ],
+    "performances": [
+      {
+        "date": "2026-02-21",
+        "venue": "神奈川県立音楽堂",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "url": "https://allegro.ensemble.fan/conbrio/gakudan/533",
+    "ticket_url": "https://teket.jp/14602/51967",
+    "notes": "『ポケットモンスター 赤・緑』の全楽曲を演奏する昼公演。ファンによる非公式イベント。",
     "updated_at": "2026-12-05"
   },
   {
@@ -1013,6 +1148,41 @@
     "updated_at": "2026-12-05"
   },
   {
+    "id": "2026-players-party-ensemble",
+    "title": "プレイヤーズパーティー・オーケストラ アンサンブルコンサート2026",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "works": [
+      "ドラゴンクエストVIII"
+    ],
+    "series": [
+      "ドラゴンクエストVIII",
+      "MOTHER2",
+      "ポケットモンスター スカーレット・バイオレット",
+      "マリオ＆ルイージRPG3!!!",
+      "DELTARUNE",
+      "とびだせ どうぶつの森",
+      "ファイナルファンタジーIII",
+      "大乱闘スマッシュブラザーズX",
+      "スプラトゥーン2",
+      "ポケットモンスター 金・銀"
+    ],
+    "performers": [
+      "プレイヤーズパーティー・オーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2026-02-22",
+        "venue": "札幌市生涯学習センターちえりあホール",
+        "prefecture": "北海道"
+      }
+    ],
+    "url": "https://playerspt.jimdofree.com/%E6%BC%94%E5%A5%8F%E4%BC%9A%E6%83%85%E5%A0%B1/",
+    "ticket_url": "https://teket.jp/1175/56316",
+    "updated_at": "2026-12-05"
+  },
+  {
     "id": "2026-uozu-game-day-for-music",
     "title": "UOZU GAME DAY 2026 for MUSIC",
     "franchise": "複数作品",
@@ -1068,6 +1238,33 @@
     "updated_at": "2026-12-05"
   },
   {
+    "id": "2026-ritter-der-musik-7th",
+    "title": "Ritter der Musik 第7回演奏会",
+    "franchise": "ファイアーエムブレム",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ファイアーエムブレム 聖戦の系譜",
+      "ファイアーエムブレム エンゲージ"
+    ],
+    "performers": [
+      "Ritter der Musik"
+    ],
+    "performances": [
+      {
+        "date": "2026-02-23",
+        "open": "13:00",
+        "start": "14:00",
+        "venue": "さいたま市文化センター 大ホール",
+        "prefecture": "埼玉県"
+      }
+    ],
+    "url": "https://rdmwebpage.sonnabakana.com/concert.html",
+    "ticket_url": "https://teket.jp/8076/57609",
+    "notes": "入場無料（全席指定）。",
+    "updated_at": "2026-12-05"
+  },
+  {
     "id": "2026-nhkso-dq-concert-michibikareshi",
     "title": "N響 ドラゴンクエスト・コンサート ～導かれし者たち～",
     "franchise": "ドラゴンクエスト",
@@ -1110,6 +1307,32 @@
     "updated_at": "2026-12-05"
   },
   {
+    "id": "2026-baron-royal-winds",
+    "title": "バロン王立吹奏楽団",
+    "franchise": "ファイナルファンタジー",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーIV"
+    ],
+    "performers": [
+      "バロン王立吹奏楽団（TYW ORCHESTRA）",
+      "吉原友耶（指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2026-02-28",
+        "open": "13:45",
+        "start": "14:30",
+        "venue": "たましんRISURUホール 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://tyworch.web.fc2.com/concert.html",
+    "notes": "ファイナルファンタジーIVの楽曲を演奏。",
+    "updated_at": "2026-12-05"
+  },
+  {
     "id": "2026-kenji-ito-piano-style-tour",
     "title": "KENJI ITO CONCERT -gentle echo meeting <Piano Style> Tour 2025～2026-",
     "franchise": "複数作品",
@@ -1138,6 +1361,40 @@
     "url": "https://x.com/itoken0705/status/2028383997424992526",
     "ticket_url": "https://teket.jp/13576/53285",
     "notes": "2025年10月開始のツアーの2026年公演。3/21福井公演は本人のX投稿で告知されたもので、時刻は未確認。",
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-tokyo-fantasic-brass-12th",
+    "title": "東京ファンタジックブラスバンド 第12回演奏会",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "ポケモンレンジャー バトナージ",
+      "ゼノブレイドクロス",
+      "テイルズ オブ ジ アビス",
+      "ACE COMBAT 5",
+      "桃太郎電鉄",
+      "星のカービィ ロボボプラネット",
+      "ゼルダの伝説 知恵のかりもの",
+      "ブルーアーカイブ",
+      "ゼルダ無双 厄災の黙示録",
+      "ガデュリン",
+      "FINAL FANTASY X"
+    ],
+    "performers": [
+      "東京ファンタジックブラスバンド"
+    ],
+    "performances": [
+      {
+        "date": "2026-03-01",
+        "open": "12:00",
+        "start": "13:00",
+        "venue": "パルテノン多摩 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.t-f-b.org/concert/%e6%9d%b1%e4%ba%ac%e3%83%95%e3%82%a1%e3%83%b3%e3%82%bf%e3%82%b8%e3%83%83%e3%82%af%e3%83%96%e3%83%a9%e3%82%b9%e3%83%90%e3%83%b3%e3%83%89%e7%ac%ac12%e5%9b%9e%e6%bc%94%e5%a5%8f%e4%bc%9a/",
     "updated_at": "2026-12-05"
   },
   {
@@ -1205,6 +1462,64 @@
     "url": "https://bhre30th-concerts.com/s/bhre",
     "ticket_url": "https://game.capcom.com/residentevil/ja/ambassador.html",
     "notes": "チケットはバイオハザード アンバサダープログラム経由。",
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-players-wind-hiroshima-hirochika-spring",
+    "title": "PWH ひろチカ スプリングコンサート2026",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "works": [
+      "ドラゴンクエストVIII"
+    ],
+    "series": [
+      "ドラゴンクエストVIII",
+      "OCTOPATH TRAVELER",
+      "UNDERTALE",
+      "スペースチャンネル5",
+      "東方Project"
+    ],
+    "performers": [
+      "プレイヤーズウインド広島"
+    ],
+    "performances": [
+      {
+        "date": "2026-03-08",
+        "start": "15:00",
+        "venue": "広島駅南口地下広場",
+        "prefecture": "広島県"
+      }
+    ],
+    "url": "https://playerswindhiroshima.online/stage/stage-539/",
+    "notes": "駅地下広場でのオープンスペース公演。",
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-recette-amuze-20th",
+    "title": "ルセッタアミュゼ吹奏楽団 20周年記念演奏会",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "テイルズ オブ ジ アビス",
+      "東方萃夢想",
+      "戦国ランス",
+      "サクラ大戦3"
+    ],
+    "performers": [
+      "ルセッタアミュゼ吹奏楽団"
+    ],
+    "performances": [
+      {
+        "date": "2026-03-08",
+        "venue": "タワーホール船堀 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://recette-amuze.jp/concert/20th_concert.html",
+    "ticket_url": "https://teket.jp/2724/54532",
+    "notes": "アニメ・ゲーム音楽を演奏。入場無料。",
     "updated_at": "2026-12-05"
   },
   {
@@ -1330,6 +1645,33 @@
     "updated_at": "2026-12-05"
   },
   {
+    "id": "2026-red-wing-ff4",
+    "title": "楽団「赤い翼」ファン有志によるオーケストラコンサート",
+    "franchise": "ファイナルファンタジー",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーIV"
+    ],
+    "performers": [
+      "楽団「赤い翼」",
+      "松永健司郎（指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2026-03-15",
+        "open": "13:30",
+        "start": "14:30",
+        "venue": "吹田市文化会館 メイシアター 大ホール",
+        "prefecture": "大阪府"
+      }
+    ],
+    "url": "https://allegro.ensemble.fan/conbrio/ensoukai_detail/1258",
+    "ticket_url": "https://teket.jp/15636/56852",
+    "notes": "ファイナルファンタジーIVの楽曲（全曲）を演奏。入場無料（全席指定・要予約）。",
+    "updated_at": "2026-12-05"
+  },
+  {
     "id": "2026-sonic-music-experience-tokyo",
     "title": "SONIC MUSIC EXPERIENCE",
     "franchise": "ソニック",
@@ -1353,6 +1695,34 @@
     "url": "https://sonic.sega.jp/SonicChannel/topics/event/20260114_009188/",
     "ticket_url": "https://eplus.jp/sonic-music-experience/",
     "notes": "バンド演奏とDJセットによるライブ。",
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-ii-con-recital",
+    "title": "II魂 発表会2026",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "series": [
+      "FINAL FANTASY XII",
+      "FINAL FANTASY XV",
+      "カルノフ",
+      "スゴイツヨイトウフ",
+      "スーパースターフォース"
+    ],
+    "performers": [
+      "II魂"
+    ],
+    "performances": [
+      {
+        "date": "2026-03-20",
+        "open": "14:30",
+        "start": "15:00",
+        "venue": "多摩市民館 大ホール",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "url": "https://ii-con.net/event.html",
     "updated_at": "2026-12-05"
   },
   {
@@ -1715,6 +2085,32 @@
     "updated_at": "2026-12-05"
   },
   {
+    "id": "2026-astrabyss-orchestra-ver1",
+    "title": "Astrabyss Orchestra Ver.1.0",
+    "franchise": "原神",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "原神"
+    ],
+    "performers": [
+      "Astrabyss Orchestra"
+    ],
+    "performances": [
+      {
+        "date": "2026-04-11",
+        "open": "15:30",
+        "start": "16:00",
+        "venue": "パルテノン多摩",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://livepocket.jp/e/ufbhn",
+    "ticket_url": "https://livepocket.jp/e/ufbhn",
+    "notes": "「モンド」「璃月」の楽曲を演奏。一般610円（一般席は完売）。未就学児入場不可。",
+    "updated_at": "2026-12-05"
+  },
+  {
     "id": "2026-persona-30th-symphonic-concert",
     "title": "Persona 30th Anniversary Symphonic Concert（ペルソナ30周年シンフォニックコンサート）",
     "franchise": "ペルソナ",
@@ -1866,6 +2262,32 @@
     "updated_at": "2026-12-05"
   },
   {
+    "id": "2026-yumemiruboshi-orchestra",
+    "title": "管弦楽団 夢ミル星 演奏会",
+    "franchise": "星のカービィ",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "星のカービィ"
+    ],
+    "performers": [
+      "管弦楽団 夢ミル星"
+    ],
+    "performances": [
+      {
+        "date": "2026-04-19",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "福岡市民ホール 中ホール",
+        "prefecture": "福岡県"
+      }
+    ],
+    "url": "https://www.fukuoka-civic-hall.jp/event/%E9%9D%9E%E5%85%AC%E5%BC%8F%EF%BD%A2%E6%98%9F%E3%81%AE%E3%82%AB%E3%83%BC%E3%83%93%E3%82%A3%EF%BD%A3%E3%82%AA%E3%83%BC%E3%82%B1%E3%82%B9%E3%83%88%E3%83%A9-%E3%80%8E%E7%AE%A1%E5%BC%A6%E6%A5%BD%E5%9B%A3/",
+    "ticket_url": "https://teket.jp/16749/62112",
+    "notes": "非公式「星のカービィ」オーケストラ。入場無料（事前申込制）。",
+    "updated_at": "2026-12-05"
+  },
+  {
     "id": "2026-music-of-square-enix",
     "title": "The Music of SQUARE ENIX - Magic, Memories, and Melodies",
     "franchise": "複数作品",
@@ -2002,6 +2424,32 @@
     "updated_at": "2026-12-05"
   },
   {
+    "id": "2026-baron-royal-orchestra",
+    "title": "バロン王立管弦楽団",
+    "franchise": "ファイナルファンタジー",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーIV"
+    ],
+    "performers": [
+      "バロン王立管弦楽団（TYW ORCHESTRA）",
+      "吉原友耶（指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2026-05-06",
+        "open": "13:40",
+        "start": "14:30",
+        "venue": "横浜みなとみらいホール 大ホール",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "url": "https://tyworch.web.fc2.com/concert.html",
+    "notes": "ファイナルファンタジーIVの楽曲を演奏。",
+    "updated_at": "2026-12-05"
+  },
+  {
     "id": "2026-cityphil-dq1-3-itabashi",
     "title": "東京シティ・フィル Presents すぎやまこういち／交響組曲「ドラゴンクエスト」Ⅰ〜Ⅲセレクション",
     "franchise": "ドラゴンクエスト",
@@ -2029,6 +2477,35 @@
     ],
     "url": "https://www.cityphil.jp/concert/detail.php?id=734",
     "notes": "曲目：すぎやまこういち／交響組曲「ドラゴンクエスト」Ⅰ〜Ⅲセレクション。主催：一般社団法人東京シティ・フィルハーモニック管弦楽団。",
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-shikashi-mp-14th",
+    "title": "ゲーム音楽吹奏楽団 しかしMPがたりない 第14回演奏会「MPのない音楽会XIV スイッチ！！」",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "ドンキーコング バナンザ",
+      "Pokémon LEGENDS アルセウス",
+      "Pokémon LEGENDS Z-A",
+      "ACE COMBAT 7",
+      "MAD RAT DEAD"
+    ],
+    "performers": [
+      "ゲーム音楽吹奏楽団 しかしMPがたりない"
+    ],
+    "performances": [
+      {
+        "date": "2026-05-10",
+        "open": "14:00",
+        "start": "14:30",
+        "venue": "東北大学百周年記念会館 川内萩ホール",
+        "prefecture": "宮城県"
+      }
+    ],
+    "url": "https://lackofmp.com/",
+    "notes": "入場無料。",
     "updated_at": "2026-12-05"
   },
   {
@@ -2070,6 +2547,29 @@
     "url": "https://ryu-ga-gotoku-live.com/",
     "ticket_url": "https://w.pia.jp/t/ryu-ga-gotoku-the-live/",
     "notes": "シリーズ初の音楽ライブ。バンド生演奏。5/17夜公演にファーストサマーウイカがスペシャルゲスト出演と報じられている。",
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-touhou-wind-9th",
+    "title": "東方吹奏楽団 第⑨回 演奏会",
+    "franchise": "東方Project",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "東方Project"
+    ],
+    "performers": [
+      "東方吹奏楽団"
+    ],
+    "performances": [
+      {
+        "date": "2026-05-30",
+        "venue": "中野ホールZERO 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://touhousuisougaku.web.fc2.com/",
+    "ticket_url": "https://teket.jp/4970/64577",
     "updated_at": "2026-12-05"
   },
   {
@@ -2338,6 +2838,36 @@
     "updated_at": "2026-12-05"
   },
   {
+    "id": "2026-radical-light-gamers-3rd",
+    "title": "Radical Light Gamers the 3rd Concert",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "series": [
+      "ゼルダの伝説 スカイウォードソード",
+      "聖剣伝説2",
+      "サガ フロンティア2",
+      "ポケットモンスター ソード・シールド",
+      "FINAL FANTASY X"
+    ],
+    "performers": [
+      "Radical Light Gamers"
+    ],
+    "performances": [
+      {
+        "date": "2026-06-13",
+        "open": "12:45",
+        "start": "13:30",
+        "venue": "ほねごり杜のホールはしもと ホール",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "url": "https://hall-net.or.jp/02hashimoto/event/8775/",
+    "ticket_url": "https://teket.jp/3196/60944",
+    "notes": "ゲーム音楽専門マンドリンオーケストラ。テーマ「剣が語る物語」、メインは交響組曲「FINAL FANTASY X」。入場無料。",
+    "updated_at": "2026-12-05"
+  },
+  {
     "id": "2026-ender-lilies-orchestra-concert",
     "title": "ENDER LILIES: Quietus of the Knights Orchestra Concert",
     "franchise": "ENDER LILIES",
@@ -2399,6 +2929,25 @@
     ],
     "url": "https://fes.shadowverse-wb.com/stage",
     "notes": "10周年イベント「Shadowverse Fes 2026」（入場無料）内のステージプログラム。Day1は17:30〜18:30、Day2は10:30〜11:30（当日の進行で変更の可能性あり）。",
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-nagoya-gme-13th",
+    "title": "名古屋ゲームミュージックアンサンブル 第13回演奏会",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "performers": [
+      "名古屋ゲームミュージックアンサンブル"
+    ],
+    "performances": [
+      {
+        "date": "2026-06-21",
+        "venue": "刈谷市総合文化センター アイリス 大ホール",
+        "prefecture": "愛知県"
+      }
+    ],
+    "url": "https://www.nagoyagme.org/concert.html",
     "updated_at": "2026-12-05"
   },
   {
