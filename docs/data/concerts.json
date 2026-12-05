@@ -601,6 +601,7 @@
     "title": "NJBP Live! #17 “オーケストラ・インベージョン”",
     "franchise": "複数作品",
     "format": "オーケストラ",
+    "amateur": true,
     "series": [
       "アルカノイド",
       "影の伝説",
@@ -1431,6 +1432,7 @@
     "title": "GAME SYMPHONY JAPAN 62nd Concert × クイズRPG 魔法使いと黒猫のウィズ ～13th Anniversary～",
     "franchise": "魔法使いと黒猫のウィズ",
     "format": "オーケストラ",
+    "amateur": true,
     "series": [
       "クイズRPG 魔法使いと黒猫のウィズ"
     ],
@@ -1807,6 +1809,7 @@
     "title": "ハルモニア・キセキ 演奏会（『英雄伝説 空の軌跡 FC / SC』無料オーケストラ公演）",
     "franchise": "イース・軌跡（ファルコム）",
     "format": "オーケストラ",
+    "amateur": true,
     "series": [
       "英雄伝説 空の軌跡"
     ],
@@ -2029,6 +2032,7 @@
     "title": "NJBP Live! #18 “セガ・ゴールデン80's”",
     "franchise": "複数作品",
     "format": "オーケストラ",
+    "amateur": true,
     "series": [
       "アウトラン",
       "アフターバーナーII",
@@ -2615,6 +2619,7 @@
     "title": "GAME SYMPHONY JAPAN 63rd Concert × 白猫プロジェクト NEW WORLD'S ～12th Anniversary～",
     "franchise": "白猫プロジェクト",
     "format": "オーケストラ",
+    "amateur": true,
     "series": [
       "白猫プロジェクト NEW WORLD'S"
     ],
@@ -2941,6 +2946,7 @@
     "title": "すぎやまこういち 交響組曲「ドラゴンクエストVIII」空と海と大地と呪われし姫君 ～藝大生有志による特別演奏会～",
     "franchise": "ドラゴンクエスト",
     "format": "オーケストラ",
+    "amateur": true,
     "works": [
       "ドラゴンクエストVIII"
     ],
@@ -2970,6 +2976,7 @@
     "title": "NJBP Live! #19 “Aretha BGM Reunion”",
     "franchise": "複数作品",
     "format": "オーケストラ",
+    "amateur": true,
     "series": [
       "アレサ",
       "アレサII",
@@ -3603,6 +3610,7 @@
     "title": "NJBP Live! #20 “オーケストラ・インベージョン Part II”",
     "franchise": "複数作品",
     "format": "オーケストラ",
+    "amateur": true,
     "series": [
       "エレベーターアクション",
       "奇々怪界",
@@ -3891,6 +3899,7 @@
     "title": "UOZU GAME DAY 2027",
     "franchise": "複数作品",
     "format": "オーケストラ",
+    "amateur": true,
     "series": [
       "複数作品"
     ],

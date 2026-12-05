@@ -5,6 +5,7 @@
   const WEEKDAYS = ['日', '月', '火', '水', '木', '金', '土'];
   const FORMATS = ['オーケストラ', '吹奏楽', 'アンサンブル', 'ピアノ', 'バンド', 'DJ'];
   const MULTI = '複数作品';
+  const ORGANIZERS = ['プロ・公式', 'アマチュア'];
   const OTHER_WORK = 'シリーズ全般・その他';
   const REGIONS = {
     '北海道・東北': ['北海道', '青森県', '岩手県', '宮城県', '秋田県', '山形県', '福島県'],
@@ -19,14 +20,14 @@
 
   const $ = (id) => document.getElementById(id);
   const els = {
-    formats: $('formats'), regions: $('regions'), q: $('q'), showPast: $('show-past'),
+    formats: $('formats'), organizers: $('organizers'), regions: $('regions'), q: $('q'), showPast: $('show-past'),
     count: $('count'), index: $('index'), list: $('list'),
   };
 
   // 日本時間の今日 (YYYY-MM-DD)。公演日の比較は文字列比較で行う。
   const today = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Tokyo' }).format(new Date());
 
-  const state = { formats: new Set(), regions: new Set(), q: '', showPast: false, view: 'franchise' };
+  const state = { formats: new Set(), organizers: new Set(), regions: new Set(), q: '', showPast: false, view: 'franchise' };
   let concerts = [];
 
   const escapeHtml = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({
@@ -80,6 +81,7 @@
       ...c,
       performances,
       franchise: c.franchise || MULTI,
+      _organizer: c.amateur ? 'アマチュア' : 'プロ・公式',
       _hasUpcoming: performances.some((p) => p.date >= today),
       _haystack: [
         c.title, c.franchise, ...(c.series || []), ...(c.works || []), ...(c.performers || []),
@@ -89,9 +91,10 @@
   };
 
   // 条件に合う日程だけを取り出す。合う日程がなければ null。
-  const match = (c, { formats = state.formats, regions = state.regions } = {}) => {
+  const match = (c, { formats = state.formats, organizers = state.organizers, regions = state.regions } = {}) => {
     if (!state.showPast && !c._hasUpcoming) return null;
     if (formats.size && !formats.has(c.format)) return null;
+    if (organizers.size && !organizers.has(c._organizer)) return null;
     if (state.q && !state.q.split(/\s+/).every((w) => c._haystack.includes(w))) return null;
     const perfs = c.performances.filter((p) =>
       (state.showPast || p.date >= today) &&
@@ -166,7 +169,7 @@
           <span class="r-title">${escapeHtml(c.title)}</span>
           ${works ? `<span class="r-works">${escapeHtml(works)}</span>` : ''}
         </span>
-        <span class="r-format f-${FORMATS.indexOf(c.format)}">${escapeHtml(c.format || '')}</span>
+        <span class="r-format f-${FORMATS.indexOf(c.format)}">${escapeHtml(c.format || '')}${c.amateur ? '<small>アマチュア</small>' : ''}</span>
         <span class="r-place${single ? ' is-venue' : ''}">${escapeHtml(place)}</span>
       </summary>
       <div class="detail">
@@ -232,7 +235,7 @@
 
   // 各チップに「それを選んだら何件になるか」を表示する（自分以外の条件は反映）
   const updateCounts = () => {
-    for (const [container, key] of [[els.formats, 'formats'], [els.regions, 'regions']]) {
+    for (const [container, key] of [[els.formats, 'formats'], [els.organizers, 'organizers'], [els.regions, 'regions']]) {
       for (const label of container.querySelectorAll('label')) {
         const v = label.querySelector('input').value;
         const n = concerts.filter((c) => match(c, { [key]: new Set([v]) })).length;
@@ -298,6 +301,7 @@
     }
 
     renderChips(els.formats, FORMATS.filter((f) => concerts.some((c) => c.format === f)), state.formats);
+    renderChips(els.organizers, ORGANIZERS, state.organizers);
     renderChips(els.regions, Object.keys(REGIONS), state.regions);
 
     els.q.addEventListener('input', () => { state.q = els.q.value.trim().toLowerCase(); render(); });

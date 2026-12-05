@@ -187,6 +187,7 @@ a { color: var(--accent); }
 .r-title { font-size: 0.92rem; }
 .r-works { display: block; font-size: 0.78rem; color: var(--accent); }
 .r-format { font-size: 0.75rem; font-weight: 600; white-space: nowrap; }
+.r-format small { display: block; font-weight: 400; font-size: 0.7rem; color: var(--muted); }
 .r-place { font-size: 0.8rem; color: var(--muted); text-align: right; }
 
 .f-0 { color: var(--f0); } .f-1 { color: var(--f1); } .f-2 { color: var(--f2); }
