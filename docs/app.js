@@ -5,6 +5,7 @@
   const WEEKDAYS = ['日', '月', '火', '水', '木', '金', '土'];
   const FORMATS = ['オーケストラ', '吹奏楽', 'アンサンブル', 'ピアノ', 'バンド', 'DJ'];
   const MULTI = '複数作品';
+  const OTHER_WORK = 'その他・セレクション';
   const REGIONS = {
     '北海道・東北': ['北海道', '青森県', '岩手県', '宮城県', '秋田県', '山形県', '福島県'],
     '関東': ['茨城県', '栃木県', '群馬県', '埼玉県', '千葉県', '東京都', '神奈川県'],
@@ -33,12 +34,44 @@
   })[c]);
   const safeUrl = (u) => (typeof u === 'string' && /^https?:\/\//.test(u) ? u : null);
   const shortPref = (p) => (p === '北海道' ? p : p.replace(/[都府県]$/, ''));
+  const uniq = (arr) => [...new Set(arr)];
 
-  const formatDate = (iso, withYear = true) => {
+  const formatDate = (iso) => {
     const [y, m, d] = iso.split('-').map(Number);
     const wd = WEEKDAYS[new Date(Date.UTC(y, m - 1, d)).getUTCDay()];
-    const md = `${m}/${d}(${wd})`;
-    return withYear ? `${y}/${md}` : md;
+    return `${y}/${m}/${d}(${wd})`;
+  };
+
+  // ---- 作品（演目） ----
+  // 日程ごとの works があればそれを、なければ公演全体の works を使う
+  const worksOf = (c, p) => p.works || c.works || [];
+
+  // 作品名末尾のローマ数字で並べる（ドラゴンクエストI〜XI など）
+  const ROMAN = { I: 1, V: 5, X: 10, L: 50 };
+  const romanValue = (s) => {
+    const m = s.match(/([IVXL]+)$/);
+    if (!m) return 0;
+    let n = 0;
+    const r = m[1];
+    for (let i = 0; i < r.length; i++) {
+      const v = ROMAN[r[i]], next = ROMAN[r[i + 1]] || 0;
+      n += v < next ? -v : v;
+    }
+    return n;
+  };
+  const byWork = (a, b) => {
+    if ((a === OTHER_WORK) !== (b === OTHER_WORK)) return a === OTHER_WORK ? 1 : -1;
+    return romanValue(a) - romanValue(b) || a.localeCompare(b, 'ja');
+  };
+
+  // 「ドラゴンクエストVII・VIII」のように、シリーズ名が共通なら1回だけ書く
+  const worksLabel = (works, franchise) => {
+    if (!works.length) return '';
+    const sorted = [...works].sort(byWork);
+    if (sorted.every((w) => w.startsWith(franchise) && w !== franchise)) {
+      return franchise + sorted.map((w) => w.slice(franchise.length)).join('・');
+    }
+    return sorted.join(' / ');
   };
 
   const prepare = (c) => {
@@ -49,8 +82,8 @@
       franchise: c.franchise || MULTI,
       _hasUpcoming: performances.some((p) => p.date >= today),
       _haystack: [
-        c.title, c.franchise, ...(c.series || []), ...(c.performers || []),
-        ...performances.flatMap((p) => [p.venue, p.prefecture]),
+        c.title, c.franchise, ...(c.series || []), ...(c.works || []), ...(c.performers || []),
+        ...performances.flatMap((p) => [p.venue, p.prefecture, ...(p.works || [])]),
       ].filter(Boolean).join(' ').toLowerCase(),
     };
   };
@@ -64,33 +97,45 @@
       (state.showPast || p.date >= today) &&
       (!regions.size || regions.has(PREF_TO_REGION[p.prefecture])));
     if (!perfs.length) return null;
-    return { c, perfs, isPast: perfs.every((p) => p.date < today) };
+    return { c, perfs };
   };
 
+  const isPastRow = (r) => r.perfs.every((p) => p.date < today);
   // 並び替えキー：開催予定は直近の日程、終了分は最後の日程
-  const sortKey = (m) => (m.isPast ? m.perfs[m.perfs.length - 1].date : m.perfs.find((p) => p.date >= today).date);
+  const sortPerf = (r) => (isPastRow(r) ? r.perfs[r.perfs.length - 1] : r.perfs.find((p) => p.date >= today));
+  const sortKey = (r) => sortPerf(r).date;
+  // 同じ日なら開演時刻順（時刻不明は後ろ）
+  const sortTime = (r) => (sortPerf(r).start || '99:99').padStart(5, '0');
   const byDate = (a, b) => {
-    if (a.isPast !== b.isPast) return a.isPast ? 1 : -1;
-    return a.isPast ? sortKey(b).localeCompare(sortKey(a)) : sortKey(a).localeCompare(sortKey(b));
+    const ap = isPastRow(a), bp = isPastRow(b);
+    if (ap !== bp) return ap ? 1 : -1;
+    const d = ap ? sortKey(b).localeCompare(sortKey(a)) : sortKey(a).localeCompare(sortKey(b));
+    return d || sortTime(a).localeCompare(sortTime(b));
   };
 
-  const renderRow = ({ c, perfs, isPast, single }, showFranchise) => {
-    const key = sortKey({ perfs, isPast });
+  // ---- 行の描画 ----
+  // r = { c, perfs, single }
+  //   single: 日付順表示の1行（同日・同会場の公演回のまとまり）
+  const renderRow = (r, { showFranchise, showWorks }) => {
+    const { c, perfs, single } = r;
+    const isPast = isPastRow(r);
+    const key = sortKey(r);
     let sub, place;
     if (single) {
-      // 1回の公演：開演時刻と会場をそのまま出す
       sub = perfs.map((p) => p.start).filter(Boolean).join(' / ');
       const p = perfs[0];
       place = [p.prefecture && shortPref(p.prefecture), p.venue].filter(Boolean).join(' ');
     } else {
-      const others = perfs.length - 1;
-      sub = others > 0 ? `ほか${others}公演` : '';
-      const prefs = [...new Set(perfs.map((p) => p.prefecture).filter(Boolean))].map(shortPref);
+      // 「ほか」は公演回ではなく開催日で数える
+      const days = uniq(perfs.map((p) => p.date));
+      if (days.length > 1) sub = `ほか${days.length - 1}日`;
+      else if (perfs.length > 1) sub = `${perfs.length}回公演`;
+      const prefs = uniq(perfs.map((p) => p.prefecture).filter(Boolean)).map(shortPref);
       place = prefs.length > 3 ? `${prefs.slice(0, 3).join('・')} ほか${prefs.length - 3}` : prefs.join('・');
     }
-    const url = safeUrl(c.url);
-    const ticketUrl = safeUrl(c.ticket_url);
+    const works = showWorks ? worksLabel(uniq(perfs.flatMap((p) => worksOf(c, p))), c.franchise) : '';
 
+    const perfHasOwnWorks = c.performances.some((p) => p.works);
     const detailPerfs = c.performances.map((p) => {
       const time = [p.open && `開場 ${p.open}`, p.start && `開演 ${p.start}`].filter(Boolean).join(' / ');
       const cls = [
@@ -102,9 +147,12 @@
         <span class="d">${escapeHtml(formatDate(p.date))}</span>
         <span class="t">${escapeHtml(time)}</span>
         <span class="v">${escapeHtml([p.prefecture && shortPref(p.prefecture), p.venue].filter(Boolean).join(' '))}</span>
+        ${perfHasOwnWorks ? `<span class="w">${escapeHtml(worksLabel(worksOf(c, p), c.franchise))}</span>` : ''}
       </li>`;
     }).join('');
 
+    const url = safeUrl(c.url);
+    const ticketUrl = safeUrl(c.ticket_url);
     const links = [
       url && `<a href="${escapeHtml(url)}" target="_blank" rel="noopener">公式サイト</a>`,
       ticketUrl && `<a href="${escapeHtml(ticketUrl)}" target="_blank" rel="noopener">チケット</a>`,
@@ -116,6 +164,7 @@
         <span class="r-main">
           ${showFranchise ? `<span class="r-franchise">${escapeHtml(c.franchise)}</span>` : ''}
           <span class="r-title">${escapeHtml(c.title)}</span>
+          ${works ? `<span class="r-works">${escapeHtml(works)}</span>` : ''}
         </span>
         <span class="r-format f-${FORMATS.indexOf(c.format)}">${escapeHtml(c.format || '')}</span>
         <span class="r-place${single ? ' is-venue' : ''}">${escapeHtml(place)}</span>
@@ -123,22 +172,37 @@
       <div class="detail">
         ${c.series?.length ? `<p><b>作品</b> ${c.series.map(escapeHtml).join(' / ')}</p>` : ''}
         ${c.performers?.length ? `<p><b>出演</b> ${c.performers.map(escapeHtml).join(' / ')}</p>` : ''}
-        <ul class="perfs">${detailPerfs}</ul>
+        <ul class="perfs${perfHasOwnWorks ? ' has-works' : ''}">${detailPerfs}</ul>
         ${c.notes ? `<p class="notes">${escapeHtml(c.notes)}</p>` : ''}
         ${links ? `<p class="links">${links}</p>` : ''}
       </div>
     </details>`;
   };
 
-  // 日付順表示用に、公演を「日付＋会場」単位に分ける（同日同会場の昼夜公演は1行にまとめる）
+  // ---- 日付順：同日・同会場の公演回ごとに1行 ----
   const splitByOccurrence = (m) => {
     const occ = new Map();
     for (const p of m.perfs) {
-      const k = `${p.date}|${p.venue || ''}`;
+      // 同日・同会場・同演目の公演回だけをまとめる（昼夜で演目が違えば別の行）
+      const k = `${p.date}|${p.venue || ''}|${worksOf(m.c, p).join(',')}`;
       if (!occ.has(k)) occ.set(k, []);
       occ.get(k).push(p);
     }
-    return [...occ.values()].map((perfs) => ({ c: m.c, perfs, isPast: perfs[0].date < today, single: true }));
+    return [...occ.values()].map((perfs) => ({ c: m.c, perfs, single: true }));
+  };
+
+  // ---- 作品別：シリーズ → 作品（ナンバリング等）の2段階 ----
+  // 1つの公演が複数の作品を演奏する場合は、それぞれの作品の下に、その作品を演奏する日程だけで表示する
+  const splitByWork = (m) => {
+    const byW = new Map();
+    for (const p of m.perfs) {
+      const ws = worksOf(m.c, p);
+      for (const w of (ws.length ? ws : [OTHER_WORK])) {
+        if (!byW.has(w)) byW.set(w, []);
+        byW.get(w).push(p);
+      }
+    }
+    return [...byW.entries()].map(([work, perfs]) => ({ work, row: { c: m.c, perfs } }));
   };
 
   const groupByFranchise = (matches) => {
@@ -147,12 +211,20 @@
       if (!groups.has(m.c.franchise)) groups.set(m.c.franchise, []);
       groups.get(m.c.franchise).push(m);
     }
-    // 件数の多い順。同数なら直近の公演が早い順。「複数作品」は最後。
     return [...groups.entries()]
-      .map(([name, items]) => [name, items.sort(byDate)])
-      .sort(([an, a], [bn, b]) => {
-        if ((an === MULTI) !== (bn === MULTI)) return an === MULTI ? 1 : -1;
-        return b.length - a.length || byDate(a[0], b[0]);
+      .map(([name, ms]) => {
+        const parts = ms.flatMap(splitByWork);
+        const workNames = uniq(parts.map((x) => x.work));
+        // 作品が1種類しかなければ小見出しは作らない
+        const subgroups = workNames.length > 1 && name !== MULTI
+          ? workNames.sort(byWork).map((w) => [w, parts.filter((x) => x.work === w).map((x) => x.row).sort(byDate)])
+          : [[null, ms.map((m) => ({ c: m.c, perfs: m.perfs })).sort(byDate)]];
+        return { name, count: ms.length, first: ms.map((m) => ({ c: m.c, perfs: m.perfs })).sort(byDate)[0], subgroups };
+      })
+      // 件数の多い順。同数なら直近の公演が早い順。「複数作品」は最後。
+      .sort((a, b) => {
+        if ((a.name === MULTI) !== (b.name === MULTI)) return a.name === MULTI ? 1 : -1;
+        return b.count - a.count || byDate(a.first, b.first);
       });
   };
 
@@ -160,26 +232,22 @@
 
   // 各チップに「それを選んだら何件になるか」を表示する（自分以外の条件は反映）
   const updateCounts = () => {
-    for (const label of els.formats.querySelectorAll('label')) {
-      const v = label.querySelector('input').value;
-      const n = concerts.filter((c) => match(c, { formats: new Set([v]) })).length;
-      label.querySelector('small').textContent = n;
-      label.classList.toggle('is-zero', n === 0);
-    }
-    for (const label of els.regions.querySelectorAll('label')) {
-      const v = label.querySelector('input').value;
-      const n = concerts.filter((c) => match(c, { regions: new Set([v]) })).length;
-      label.querySelector('small').textContent = n;
-      label.classList.toggle('is-zero', n === 0);
+    for (const [container, key] of [[els.formats, 'formats'], [els.regions, 'regions']]) {
+      for (const label of container.querySelectorAll('label')) {
+        const v = label.querySelector('input').value;
+        const n = concerts.filter((c) => match(c, { [key]: new Set([v]) })).length;
+        label.querySelector('small').textContent = n;
+        label.classList.toggle('is-zero', n === 0);
+      }
     }
   };
 
   const render = () => {
     updateCounts();
     const matches = concerts.map((c) => match(c)).filter(Boolean);
-    els.count.textContent = `${matches.length} 件`;
 
     if (!matches.length) {
+      els.count.textContent = '0 件';
       els.index.innerHTML = '';
       els.list.innerHTML = '<p class="empty">条件に合う公演はありません。</p>';
       return;
@@ -189,17 +257,22 @@
       const rows = matches.flatMap(splitByOccurrence).sort(byDate);
       els.count.textContent = `${matches.length} 件・${rows.length} 公演`;
       els.index.innerHTML = '';
-      els.list.innerHTML = `<div class="rows">${rows.map((m) => renderRow(m, true)).join('')}</div>`;
+      els.list.innerHTML = `<div class="rows">${rows.map((r) =>
+        renderRow(r, { showFranchise: true, showWorks: true })).join('')}</div>`;
       return;
     }
 
+    els.count.textContent = `${matches.length} 件`;
     const groups = groupByFranchise(matches);
-    els.index.innerHTML = groups.map(([name, items]) =>
-      `<a href="#${slug(name)}">${escapeHtml(name)}<span>${items.length}</span></a>`).join('');
-    els.list.innerHTML = groups.map(([name, items]) => `
-      <section class="group" id="${slug(name)}">
-        <h2>${escapeHtml(name)}<span>${items.length}件</span></h2>
-        <div class="rows">${items.map((m) => renderRow(m, false)).join('')}</div>
+    els.index.innerHTML = groups.map((g) =>
+      `<a href="#${slug(g.name)}">${escapeHtml(g.name)}<span>${g.count}</span></a>`).join('');
+    els.list.innerHTML = groups.map((g) => `
+      <section class="group" id="${slug(g.name)}">
+        <h2>${escapeHtml(g.name)}<span>${g.count}件</span></h2>
+        ${g.subgroups.map(([work, rows]) => `
+          ${work ? `<h3>${escapeHtml(work)}<span>${rows.length}</span></h3>` : ''}
+          <div class="rows">${rows.map((r) =>
+            renderRow(r, { showFranchise: false, showWorks: !work })).join('')}</div>`).join('')}
       </section>`).join('');
   };
 
