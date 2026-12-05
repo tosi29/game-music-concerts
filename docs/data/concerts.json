@@ -1,5 +1,123 @@
 [
   {
+    "id": "2026-undertale-10th-concert",
+    "title": "UNDERTALE 10th Anniversary Concert",
+    "franchise": "UNDERTALE",
+    "format": "オーケストラ",
+    "series": [
+      "UNDERTALE"
+    ],
+    "performers": [
+      "MUSICエンジン",
+      "パシフィックフィルハーモニア東京"
+    ],
+    "performances": [
+      {
+        "date": "2026-01-02",
+        "start": "17:00",
+        "venue": "フェスティバルホール",
+        "prefecture": "大阪府"
+      },
+      {
+        "date": "2026-01-03",
+        "start": "12:00",
+        "venue": "フェスティバルホール",
+        "prefecture": "大阪府"
+      },
+      {
+        "date": "2026-01-04",
+        "start": "14:00",
+        "venue": "福岡市民ホール 大ホール",
+        "prefecture": "福岡県"
+      },
+      {
+        "date": "2026-01-04",
+        "start": "18:00",
+        "venue": "福岡市民ホール 大ホール",
+        "prefecture": "福岡県"
+      },
+      {
+        "date": "2026-01-10",
+        "start": "14:00",
+        "venue": "府中の森芸術劇場 どりーむホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2026-01-10",
+        "start": "18:00",
+        "venue": "府中の森芸術劇場 どりーむホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2026-02-14",
+        "start": "13:30",
+        "venue": "東京芸術劇場 コンサートホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2026-02-14",
+        "start": "17:00",
+        "venue": "東京芸術劇場 コンサートホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2026-02-23",
+        "start": "14:00",
+        "venue": "広島文化学園HBGホール",
+        "prefecture": "広島県"
+      },
+      {
+        "date": "2026-02-23",
+        "start": "18:00",
+        "venue": "広島文化学園HBGホール",
+        "prefecture": "広島県"
+      },
+      {
+        "date": "2026-03-13",
+        "start": "18:30",
+        "venue": "札幌コンサートホール Kitara 大ホール",
+        "prefecture": "北海道"
+      },
+      {
+        "date": "2026-03-14",
+        "start": "11:00",
+        "venue": "札幌コンサートホール Kitara 大ホール",
+        "prefecture": "北海道"
+      },
+      {
+        "date": "2026-03-14",
+        "start": "15:00",
+        "venue": "札幌コンサートホール Kitara 大ホール",
+        "prefecture": "北海道"
+      }
+    ],
+    "url": "https://undertale10thconcert.com/undertale_10th/schedule.html",
+    "ticket_url": "https://undertale10thconcert.com/undertale_10th/ticket.html",
+    "notes": "2/14は「VALENTINE'S SPECIAL PROGRAM」（13:30 キッズプログラム、17:00 バレンタインプログラム）で、MUSICエンジン／パシフィックフィルハーモニア東京の特別公演。その他の公演はMUSICエンジンによる演奏。3/13は追加公演。",
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-stardew-valley-symphony-of-seasons",
+    "title": "Stardew Valley: Symphony of Seasons",
+    "franchise": "Stardew Valley",
+    "format": "オーケストラ",
+    "series": [
+      "Stardew Valley"
+    ],
+    "performances": [
+      {
+        "date": "2026-01-09",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "横浜みなとみらいホール 大ホール",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "url": "https://t.pia.jp/en/pia/event/event.do?eventBundleCd=b2560613",
+    "notes": "ConcernedApe監修、35人編成のオーケストラとスクリーン映像によるワールドツアーの日本公演。日本での開催はこの1公演。",
+    "updated_at": "2026-12-05"
+  },
+  {
     "id": "2026-chrono-trigger-orchestra-concert-tokyo",
     "title": "CHRONO TRIGGER Orchestra Concert 時を超える旋律",
     "franchise": "クロノ・トリガー",
@@ -758,6 +876,39 @@
     "updated_at": "2026-12-05"
   },
   {
+    "id": "2026-omori-5th-anniversary-concert-tokyo",
+    "title": "OMORI 5周年記念コンサート ＜追加＞東京公演",
+    "franchise": "OMORI",
+    "format": "オーケストラ",
+    "series": [
+      "OMORI"
+    ],
+    "performers": [
+      "MUSICエンジン",
+      "パシフィックフィルハーモニア東京"
+    ],
+    "performances": [
+      {
+        "date": "2026-02-15",
+        "open": "12:00",
+        "start": "13:00",
+        "venue": "東京芸術劇場 コンサートホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2026-02-15",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "東京芸術劇場 コンサートホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.omori5thconcert.com/",
+    "ticket_url": "https://eplus.jp/sf/detail/4454520001-P0030001",
+    "notes": "昼公演はOMORI Program、夜公演はSUNNY Program。2025年12月の横浜・大阪公演の追加公演で、ゲストのbo enは出演しない。",
+    "updated_at": "2026-12-05"
+  },
+  {
     "id": "2026-kenji-ito-35th-anniversary-live",
     "title": "KENJI ITO CONCERT \"35th Anniversary AS A COMPOSER\" LIVE -gentle echo meeting＜Rock Style＞ @Omiya Sonic City",
     "franchise": "複数作品",
@@ -878,6 +1029,42 @@
     ],
     "url": "https://uozugameday.com/asset/file/UGD2026_%E4%BC%81%E7%94%BB%E8%B3%87%E6%96%99.pdf",
     "notes": "ゲームイベント「UOZU GAME DAY 2026」（11:00～18:00）内の、全国のゲーム音楽演奏団体による演奏会・合同演奏。",
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-death-stranding-strands-of-harmony",
+    "title": "DEATH STRANDING Strands of Harmony World Tour",
+    "franchise": "DEATH STRANDING",
+    "format": "オーケストラ",
+    "series": [
+      "DEATH STRANDING",
+      "DEATH STRANDING 2: ON THE BEACH"
+    ],
+    "performers": [
+      "栗田博文（指揮）",
+      "東京フィルハーモニー交響楽団",
+      "兵庫芸術文化センター管弦楽団",
+      "ナン・サティダ",
+      "Yosh (Survive Said The Prophet)"
+    ],
+    "performances": [
+      {
+        "date": "2026-02-23",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "パシフィコ横浜 国立大ホール",
+        "prefecture": "神奈川県"
+      },
+      {
+        "date": "2026-02-28",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "グランキューブ大阪（大阪国際会議場）",
+        "prefecture": "大阪府"
+      }
+    ],
+    "url": "https://www.deathstrandingconcert.com/",
+    "notes": "演奏は横浜公演が東京フィルハーモニー交響楽団、大阪公演が兵庫芸術文化センター管弦楽団。",
     "updated_at": "2026-12-05"
   },
   {
@@ -1420,6 +1607,114 @@
     "updated_at": "2026-12-05"
   },
   {
+    "id": "2026-undertale-10th-concert-finale",
+    "title": "UNDERTALE 10th Anniversary Concert FINALE",
+    "franchise": "UNDERTALE",
+    "format": "オーケストラ",
+    "series": [
+      "UNDERTALE"
+    ],
+    "performers": [
+      "MUSICエンジン"
+    ],
+    "performances": [
+      {
+        "date": "2026-04-05",
+        "start": "13:00",
+        "venue": "千葉県文化会館 大ホール",
+        "prefecture": "千葉県"
+      },
+      {
+        "date": "2026-04-05",
+        "start": "17:00",
+        "venue": "千葉県文化会館 大ホール",
+        "prefecture": "千葉県"
+      },
+      {
+        "date": "2026-05-02",
+        "start": "14:00",
+        "venue": "三島市民文化会館 大ホール",
+        "prefecture": "静岡県"
+      },
+      {
+        "date": "2026-05-02",
+        "start": "18:00",
+        "venue": "三島市民文化会館 大ホール",
+        "prefecture": "静岡県"
+      },
+      {
+        "date": "2026-05-04",
+        "start": "15:00",
+        "venue": "NHK大阪ホール",
+        "prefecture": "大阪府"
+      },
+      {
+        "date": "2026-05-05",
+        "start": "13:00",
+        "venue": "NHK大阪ホール",
+        "prefecture": "大阪府"
+      },
+      {
+        "date": "2026-05-05",
+        "start": "17:00",
+        "venue": "NHK大阪ホール",
+        "prefecture": "大阪府"
+      },
+      {
+        "date": "2026-05-09",
+        "start": "12:00",
+        "venue": "シェルターなんようホール 大ホール",
+        "prefecture": "山形県"
+      },
+      {
+        "date": "2026-05-09",
+        "start": "16:00",
+        "venue": "シェルターなんようホール 大ホール",
+        "prefecture": "山形県"
+      },
+      {
+        "date": "2026-05-16",
+        "start": "13:00",
+        "venue": "金沢歌劇座",
+        "prefecture": "石川県"
+      },
+      {
+        "date": "2026-05-16",
+        "start": "17:00",
+        "venue": "金沢歌劇座",
+        "prefecture": "石川県"
+      },
+      {
+        "date": "2026-05-24",
+        "start": "13:00",
+        "venue": "豊田市民文化会館 大ホール",
+        "prefecture": "愛知県"
+      },
+      {
+        "date": "2026-05-24",
+        "start": "17:00",
+        "venue": "豊田市民文化会館 大ホール",
+        "prefecture": "愛知県"
+      },
+      {
+        "date": "2026-05-29",
+        "start": "14:00",
+        "venue": "SGCホール有明",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2026-05-29",
+        "start": "18:00",
+        "venue": "SGCホール有明",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://undertale10thconcert.com/undertale_10th/schedule.html",
+    "ticket_url": "https://undertale10thconcert.com/undertale_10th/ticket.html",
+    "notes": "新プログラムC・Dで構成（Cプログラムでは「本物のヒーローとの戦い」「\"NEO\"の力」「MEGALOVANIA」は演奏なし）。山形・石川は追加公演。",
+    "updated_at": "2026-12-05"
+  },
+  {
     "id": "2026-persona-30th-symphonic-concert",
     "title": "Persona 30th Anniversary Symphonic Concert（ペルソナ30周年シンフォニックコンサート）",
     "franchise": "ペルソナ",
@@ -1821,6 +2116,61 @@
     "updated_at": "2026-12-05"
   },
   {
+    "id": "2026-hollow-knight-symphonic-orchestra-concert",
+    "title": "Hollow Knight Symphonic Orchestra Concert",
+    "franchise": "Hollow Knight",
+    "format": "オーケストラ",
+    "series": [
+      "Hollow Knight",
+      "Hollow Knight: Silksong"
+    ],
+    "performers": [
+      "MUSICエンジン",
+      "Amelia Jones（スペシャルゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2026-06-05",
+        "start": "14:00",
+        "venue": "横浜みなとみらいホール",
+        "prefecture": "神奈川県",
+        "works": [
+          "ホロウナイト"
+        ]
+      },
+      {
+        "date": "2026-06-05",
+        "start": "18:00",
+        "venue": "横浜みなとみらいホール",
+        "prefecture": "神奈川県",
+        "works": [
+          "ホロウナイト：シルクソング"
+        ]
+      },
+      {
+        "date": "2026-06-09",
+        "start": "14:00",
+        "venue": "ザ・シンフォニーホール",
+        "prefecture": "大阪府",
+        "works": [
+          "ホロウナイト"
+        ]
+      },
+      {
+        "date": "2026-06-09",
+        "start": "18:00",
+        "venue": "ザ・シンフォニーホール",
+        "prefecture": "大阪府",
+        "works": [
+          "ホロウナイト：シルクソング"
+        ]
+      }
+    ],
+    "url": "https://www.4gamer.net/games/450/G045027/20260313008/index_2.html",
+    "notes": "昼公演は『ホロウナイト』、夜公演は『ホロウナイト：シルクソング』のプログラム。",
+    "updated_at": "2026-12-05"
+  },
+  {
     "id": "2026-metaphor-orchestra-resimfonio",
     "title": "メタファー：リファンタジオ オーケストラコンサート -ReSimfonio-",
     "franchise": "メタファー：リファンタジオ",
@@ -1985,6 +2335,34 @@
     "url": "https://dengekionline.com/article/202605/74335",
     "ticket_url": "https://teket.jp/17466/65634",
     "notes": "入場無料・全席指定（先着順）。開場・開演は予定。",
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-ender-lilies-orchestra-concert",
+    "title": "ENDER LILIES: Quietus of the Knights Orchestra Concert",
+    "franchise": "ENDER LILIES",
+    "format": "オーケストラ",
+    "series": [
+      "ENDER LILIES: Quietus of the Knights"
+    ],
+    "performers": [
+      "1 Scene Philharmonic Orchestra",
+      "和田一樹（指揮）",
+      "稲積陽菜（ピアノ）",
+      "Cassie Wei from Mili"
+    ],
+    "performances": [
+      {
+        "date": "2026-06-20",
+        "open": "14:00",
+        "start": "15:00",
+        "venue": "すみだトリフォニーホール 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://enderlilies5thconcert.com/",
+    "ticket_url": "https://eplus.jp/enderlilies5thconcert/",
+    "notes": "『ENDER LILIES』5周年記念のオーケストラコンサート。",
     "updated_at": "2026-12-05"
   },
   {
@@ -2886,6 +3264,147 @@
     "updated_at": "2026-12-05"
   },
   {
+    "id": "2026-undertale-concert-on-3-pianos",
+    "title": "UNDERTALE CONCERT ON 3 PIANOS",
+    "franchise": "UNDERTALE",
+    "format": "ピアノ",
+    "series": [
+      "UNDERTALE"
+    ],
+    "performers": [
+      "ロー磨秀",
+      "山中惇史",
+      "高橋優介",
+      "鈴木詩音",
+      "髙倉圭吾"
+    ],
+    "performances": [
+      {
+        "date": "2026-09-14",
+        "open": "14:30",
+        "start": "15:30",
+        "venue": "愛知県芸術劇場コンサートホール",
+        "prefecture": "愛知県"
+      },
+      {
+        "date": "2026-09-14",
+        "open": "17:30",
+        "start": "18:30",
+        "venue": "愛知県芸術劇場コンサートホール",
+        "prefecture": "愛知県"
+      },
+      {
+        "date": "2026-09-15",
+        "open": "14:30",
+        "start": "15:30",
+        "venue": "東京オペラシティ コンサートホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2026-09-15",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "東京オペラシティ コンサートホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2026-09-21",
+        "open": "14:30",
+        "start": "15:30",
+        "venue": "アクロス福岡シンフォニーホール",
+        "prefecture": "福岡県"
+      },
+      {
+        "date": "2026-09-21",
+        "open": "17:30",
+        "start": "18:30",
+        "venue": "アクロス福岡シンフォニーホール",
+        "prefecture": "福岡県"
+      },
+      {
+        "date": "2026-09-24",
+        "open": "14:30",
+        "start": "15:30",
+        "venue": "横浜みなとみらいホール 大ホール",
+        "prefecture": "神奈川県"
+      },
+      {
+        "date": "2026-09-24",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "横浜みなとみらいホール 大ホール",
+        "prefecture": "神奈川県"
+      },
+      {
+        "date": "2026-09-27",
+        "open": "14:30",
+        "start": "15:30",
+        "venue": "広島文化学園 HBG ホール",
+        "prefecture": "広島県"
+      },
+      {
+        "date": "2026-09-27",
+        "open": "17:30",
+        "start": "18:30",
+        "venue": "広島文化学園 HBG ホール",
+        "prefecture": "広島県"
+      },
+      {
+        "date": "2026-10-03",
+        "open": "13:30",
+        "start": "14:30",
+        "venue": "とうほう・みんなの文化センター（福島県文化センター）",
+        "prefecture": "福島県"
+      },
+      {
+        "date": "2026-10-03",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "とうほう・みんなの文化センター（福島県文化センター）",
+        "prefecture": "福島県"
+      },
+      {
+        "date": "2026-10-04",
+        "open": "12:30",
+        "start": "13:30",
+        "venue": "奥州市文化会館 Zホール 大ホール",
+        "prefecture": "岩手県"
+      },
+      {
+        "date": "2026-10-04",
+        "open": "16:00",
+        "start": "17:00",
+        "venue": "奥州市文化会館 Zホール 大ホール",
+        "prefecture": "岩手県"
+      },
+      {
+        "date": "2026-10-17",
+        "open": "17:30",
+        "start": "18:30",
+        "venue": "ロームシアター京都メインホール",
+        "prefecture": "京都府"
+      },
+      {
+        "date": "2026-10-18",
+        "open": "13:00",
+        "start": "14:00",
+        "venue": "ロームシアター京都メインホール",
+        "prefecture": "京都府"
+      },
+      {
+        "date": "2026-10-18",
+        "open": "16:00",
+        "start": "17:00",
+        "venue": "ロームシアター京都メインホール",
+        "prefecture": "京都府"
+      }
+    ],
+    "url": "https://columbia.jp/undertale_3pianos/",
+    "ticket_url": "https://l-tike.com/undertale_3pianos",
+    "notes": "3台のグランドピアノによるコンサート。各日、早い回がSHORT PROGRAM（約45分・休憩なし・0歳から入場可）、遅い回がFULL PROGRAM（未就学児入場不可）。10/17はFULL PROGRAMのみ。出演ピアニストは公演により異なる（9/14〜9/27：ロー磨秀・山中惇史・高橋優介、10/3〜10/17：ロー磨秀・鈴木詩音・髙倉圭吾、10/18：ロー磨秀・山中惇史・鈴木詩音）。",
+    "updated_at": "2026-12-05"
+  },
+  {
     "id": "2026-genso-suikoden-voyage",
     "title": "Symphonic Poem from 幻想水滸伝 Voyage",
     "franchise": "幻想水滸伝",
@@ -3035,6 +3554,46 @@
     ],
     "url": "https://www.enjoytokyo.jp/event/2081926/",
     "notes": "日本ファルコム作品の楽曲を中世・ルネサンス音楽とともに古楽器で演奏。",
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-undertale-wind-symphony-kyoto",
+    "title": "UNDERTALE WIND SYMPHONY in KYOTO",
+    "franchise": "UNDERTALE",
+    "format": "吹奏楽",
+    "series": [
+      "UNDERTALE"
+    ],
+    "performers": [
+      "Osaka Shion Wind Orchestra",
+      "西村友（指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2026-09-22",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "京都コンサートホール",
+        "prefecture": "京都府"
+      },
+      {
+        "date": "2026-09-23",
+        "open": "14:00",
+        "start": "15:00",
+        "venue": "京都コンサートホール",
+        "prefecture": "京都府"
+      },
+      {
+        "date": "2026-09-23",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "京都コンサートホール",
+        "prefecture": "京都府"
+      }
+    ],
+    "url": "https://share-base.com/undertale/",
+    "ticket_url": "https://eplus.jp/undertale-kyoto/",
+    "notes": "9/22は追加公演。",
     "updated_at": "2026-12-05"
   },
   {
@@ -4010,6 +4569,31 @@
     "url": "http://sugimania.com/concert.html",
     "ticket_url": "https://www.nagoya-phil.or.jp/",
     "notes": "主催：公益財団法人名古屋フィルハーモニー交響楽団。すぎやまこういち公式サイトでは完売表示。",
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-va-11-hall-a-10th-anniversary-live-tokyo",
+    "title": "VA-11 Hall-A 10th Anniversary LIVE Concert",
+    "franchise": "VA-11 Hall-A",
+    "format": "バンド",
+    "series": [
+      "VA-11 Hall-A"
+    ],
+    "performers": [
+      "LaiD Back Gorilla"
+    ],
+    "performances": [
+      {
+        "date": "2026-12-24",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "新宿ReNY",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://store.steampowered.com/news/app/447530/view/677384059121303718",
+    "ticket_url": "https://peatix.com/event/5169877",
+    "notes": "Garoadのサウンドトラックを新アレンジで生演奏。オールスタンディング。",
     "updated_at": "2026-12-05"
   },
   {
