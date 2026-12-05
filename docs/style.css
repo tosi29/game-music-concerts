@@ -160,7 +160,7 @@ a { color: var(--accent); }
 .row summary {
   list-style: none;
   display: grid;
-  grid-template-columns: 9.5em 1fr 6.5em 9em;
+  grid-template-columns: 9.5em 1fr 6.5em 12em;
   gap: 12px;
   align-items: baseline;
   padding: 8px 14px;
@@ -191,6 +191,8 @@ a { color: var(--accent); }
 .perfs .d { font-variant-numeric: tabular-nums; }
 .perfs li.is-past { color: var(--past); }
 .perfs li.is-filtered { opacity: 0.45; }
+.perfs li.is-current { font-weight: 700; }
+.r-place.is-venue { font-size: 0.78rem; }
 .notes { color: var(--muted); }
 .links { display: flex; gap: 16px; }
 

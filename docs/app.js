@@ -74,18 +74,31 @@
     return a.isPast ? sortKey(b).localeCompare(sortKey(a)) : sortKey(a).localeCompare(sortKey(b));
   };
 
-  const renderRow = ({ c, perfs, isPast }, showFranchise) => {
+  const renderRow = ({ c, perfs, isPast, single }, showFranchise) => {
     const key = sortKey({ perfs, isPast });
-    const others = perfs.length - 1;
-    const prefs = [...new Set(perfs.map((p) => p.prefecture).filter(Boolean))].map(shortPref);
-    const place = prefs.length > 3 ? `${prefs.slice(0, 3).join('・')} ほか${prefs.length - 3}` : prefs.join('・');
+    let sub, place;
+    if (single) {
+      // 1回の公演：開演時刻と会場をそのまま出す
+      sub = perfs.map((p) => p.start).filter(Boolean).join(' / ');
+      const p = perfs[0];
+      place = [p.prefecture && shortPref(p.prefecture), p.venue].filter(Boolean).join(' ');
+    } else {
+      const others = perfs.length - 1;
+      sub = others > 0 ? `ほか${others}公演` : '';
+      const prefs = [...new Set(perfs.map((p) => p.prefecture).filter(Boolean))].map(shortPref);
+      place = prefs.length > 3 ? `${prefs.slice(0, 3).join('・')} ほか${prefs.length - 3}` : prefs.join('・');
+    }
     const url = safeUrl(c.url);
     const ticketUrl = safeUrl(c.ticket_url);
 
     const detailPerfs = c.performances.map((p) => {
       const time = [p.open && `開場 ${p.open}`, p.start && `開演 ${p.start}`].filter(Boolean).join(' / ');
-      const hidden = !perfs.includes(p);
-      return `<li class="${p.date < today ? 'is-past' : ''}${hidden ? ' is-filtered' : ''}">
+      const cls = [
+        p.date < today && 'is-past',
+        !single && !perfs.includes(p) && 'is-filtered',
+        single && perfs.includes(p) && 'is-current',
+      ].filter(Boolean).join(' ');
+      return `<li class="${cls}">
         <span class="d">${escapeHtml(formatDate(p.date))}</span>
         <span class="t">${escapeHtml(time)}</span>
         <span class="v">${escapeHtml([p.prefecture && shortPref(p.prefecture), p.venue].filter(Boolean).join(' '))}</span>
@@ -99,13 +112,13 @@
 
     return `<details class="row${isPast ? ' is-past' : ''}">
       <summary>
-        <span class="r-date">${escapeHtml(formatDate(key))}${others > 0 ? `<small>ほか${others}公演</small>` : ''}</span>
+        <span class="r-date">${escapeHtml(formatDate(key))}${sub ? `<small>${escapeHtml(sub)}</small>` : ''}</span>
         <span class="r-main">
           ${showFranchise ? `<span class="r-franchise">${escapeHtml(c.franchise)}</span>` : ''}
           <span class="r-title">${escapeHtml(c.title)}</span>
         </span>
         <span class="r-format f-${FORMATS.indexOf(c.format)}">${escapeHtml(c.format || '')}</span>
-        <span class="r-place">${escapeHtml(place)}</span>
+        <span class="r-place${single ? ' is-venue' : ''}">${escapeHtml(place)}</span>
       </summary>
       <div class="detail">
         ${c.series?.length ? `<p><b>作品</b> ${c.series.map(escapeHtml).join(' / ')}</p>` : ''}
@@ -115,6 +128,17 @@
         ${links ? `<p class="links">${links}</p>` : ''}
       </div>
     </details>`;
+  };
+
+  // 日付順表示用に、公演を「日付＋会場」単位に分ける（同日同会場の昼夜公演は1行にまとめる）
+  const splitByOccurrence = (m) => {
+    const occ = new Map();
+    for (const p of m.perfs) {
+      const k = `${p.date}|${p.venue || ''}`;
+      if (!occ.has(k)) occ.set(k, []);
+      occ.get(k).push(p);
+    }
+    return [...occ.values()].map((perfs) => ({ c: m.c, perfs, isPast: perfs[0].date < today, single: true }));
   };
 
   const groupByFranchise = (matches) => {
@@ -162,8 +186,10 @@
     }
 
     if (state.view === 'date') {
+      const rows = matches.flatMap(splitByOccurrence).sort(byDate);
+      els.count.textContent = `${matches.length} 件・${rows.length} 公演`;
       els.index.innerHTML = '';
-      els.list.innerHTML = `<div class="rows">${matches.sort(byDate).map((m) => renderRow(m, true)).join('')}</div>`;
+      els.list.innerHTML = `<div class="rows">${rows.map((m) => renderRow(m, true)).join('')}</div>`;
       return;
     }
 
