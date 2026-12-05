@@ -2,6 +2,8 @@
   {
     "id": "2026-chrono-trigger-orchestra-concert-tokyo",
     "title": "CHRONO TRIGGER Orchestra Concert 時を超える旋律",
+    "franchise": "クロノ・トリガー",
+    "format": "オーケストラ",
     "series": [
       "クロノ・トリガー"
     ],
@@ -39,6 +41,8 @@
   {
     "id": "2026-dq-concert-osaka-shion-wind-orchestra",
     "title": "ドラゴンクエストコンサート（Osaka Shion Wind Orchestra）",
+    "franchise": "ドラゴンクエスト",
+    "format": "吹奏楽",
     "series": [
       "ドラゴンクエスト"
     ],
@@ -223,6 +227,8 @@
   {
     "id": "2026-gunkyo-dq4-fujioka",
     "title": "第49回県民芸術祭参加事業 群馬交響楽団シンフォニックコンサート 交響組曲「ドラゴンクエストⅣ」～導かれし者たち～",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
     "series": [
       "ドラゴンクエストIV"
     ],
@@ -245,6 +251,8 @@
   {
     "id": "2026-cityphil-dq6-tokyo",
     "title": "東京シティ・フィルのドラゴンクエスト すぎやまこういち 交響組曲「ドラゴンクエストVI」幻の大地",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
     "series": [
       "ドラゴンクエストVI"
     ],
@@ -268,6 +276,8 @@
   {
     "id": "2026-ace-combat-symphony-30th",
     "title": "ACE COMBAT/S THE SYMPHONY 30TH ANNIVERSARY",
+    "franchise": "エースコンバット",
+    "format": "オーケストラ",
     "series": [
       "エースコンバット"
     ],
@@ -300,6 +310,8 @@
   {
     "id": "2026-nikke-unbreakable-memories",
     "title": "NIKKE ORCHESTRAL CONCERT『Unbreakable Memories』",
+    "franchise": "勝利の女神：NIKKE",
+    "format": "オーケストラ",
     "series": [
       "勝利の女神：NIKKE"
     ],
@@ -332,6 +344,8 @@
   {
     "id": "2026-falcom-jdk-band-live-tokyo",
     "title": "Falcom jdk BAND LIVE 2026",
+    "franchise": "イース・軌跡（ファルコム）",
+    "format": "バンド",
     "series": [
       "イース",
       "英雄伝説 軌跡シリーズ"
@@ -359,6 +373,8 @@
   {
     "id": "2026-tgms-extra-the-session",
     "title": "TGMS EXTRA：The Session",
+    "franchise": "複数作品",
+    "format": "バンド",
     "series": [
       "MOTHER3",
       "ほか複数作品"
@@ -388,6 +404,8 @@
   {
     "id": "2026-elden-ring-symphonic-adventure",
     "title": "ELDEN RING SYMPHONIC ADVENTURE（「ELDEN RING」オーケストラコンサート）",
+    "franchise": "ELDEN RING",
+    "format": "オーケストラ",
     "series": [
       "ELDEN RING"
     ],
@@ -411,6 +429,8 @@
   {
     "id": "2026-kenji-ito-35th-anniversary-live",
     "title": "KENJI ITO CONCERT \"35th Anniversary AS A COMPOSER\" LIVE -gentle echo meeting＜Rock Style＞ @Omiya Sonic City",
+    "franchise": "複数作品",
+    "format": "バンド",
     "series": [
       "ロマンシング サ・ガ",
       "Sa・Ga2 秘宝伝説",
@@ -440,6 +460,8 @@
   {
     "id": "2026-njbp-live-17-orchestra-invasion",
     "title": "NJBP Live! #17 “オーケストラ・インベージョン”",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
     "series": [
       "アルカノイド",
       "影の伝説",
@@ -475,6 +497,8 @@
   {
     "id": "2026-yamakyo-dq6-odate-morioka",
     "title": "山形交響楽団「ドラゴンクエストの世界」（交響組曲「ドラゴンクエストVI」幻の大地）",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
     "series": [
       "ドラゴンクエストVI"
     ],
@@ -505,6 +529,8 @@
   {
     "id": "2026-nhkso-dq-concert-michibikareshi",
     "title": "N響 ドラゴンクエスト・コンサート ～導かれし者たち～",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
     "series": [
       "ドラゴンクエストIV"
     ],
@@ -542,6 +568,8 @@
   {
     "id": "2026-kenji-ito-piano-style-tour",
     "title": "KENJI ITO CONCERT -gentle echo meeting <Piano Style> Tour 2025～2026-",
+    "franchise": "複数作品",
+    "format": "ピアノ",
     "series": [
       "伊藤賢治 作品"
     ],
@@ -571,6 +599,8 @@
   {
     "id": "2026-higashino-miki-beyond-orizzonte",
     "title": "Beyond ORIZZONTE",
+    "franchise": "幻想水滸伝",
+    "format": "アンサンブル",
     "series": [
       "幻想水滸伝",
       "幻想水滸伝II"
@@ -596,6 +626,8 @@
   {
     "id": "2026-biohazard-30th-symphony-of-legacy",
     "title": "BIOHAZARD 30th Anniversary Concerts -Symphony of Legacy-",
+    "franchise": "バイオハザード",
+    "format": "オーケストラ",
     "series": [
       "バイオハザード"
     ],
@@ -634,6 +666,8 @@
   {
     "id": "2026-zenless-signal-lost-dj-live",
     "title": "Zenless Live 2026 - Signal Lost DJ Live -",
+    "franchise": "ゼンレスゾーンゼロ",
+    "format": "DJ",
     "series": [
       "ゼンレスゾーンゼロ"
     ],
@@ -666,6 +700,8 @@
   {
     "id": "2026-nier-piano-concert-journeys-12026",
     "title": "NieR:Piano Concert - Journeys 12026 -",
+    "franchise": "NieR",
+    "format": "ピアノ",
     "series": [
       "NieR"
     ],
@@ -724,6 +760,8 @@
   {
     "id": "2026-iwadare-noriyuki-music-grandia-lunar",
     "title": "岩垂徳行の音楽 〜Music of GRANDIA & GRANDIAII, LUNAR & LUNARII〜",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
     "series": [
       "グランディア",
       "グランディアII",
@@ -750,6 +788,8 @@
   {
     "id": "2026-tmso-special-dq6",
     "title": "都響スペシャル「ドラゴンクエストの世界」ドラゴンクエストVI 幻の大地",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
     "series": [
       "ドラゴンクエストVI"
     ],
@@ -773,6 +813,8 @@
   {
     "id": "2026-kenji-ito-acoustic-style-hakuju",
     "title": "KENJI ITO CONCERT -gentle echo meeting〈Acoustic Style〉@白寿ホール",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
     "series": [
       "伊藤賢治 作品"
     ],
@@ -799,6 +841,8 @@
   {
     "id": "2026-oek-dq1-3-selection",
     "title": "オーケストラ・アンサンブル金沢 交響組曲「ドラゴンクエストⅠ・Ⅱ・Ⅲセレクション」",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
     "series": [
       "ドラゴンクエスト",
       "ドラゴンクエストII",
@@ -831,6 +875,8 @@
   {
     "id": "2026-brabra-final-fantasy-brass-de-bravo",
     "title": "BRA★BRA FINAL FANTASY BRASS de BRAVO 2026 with Siena Wind Orchestra",
+    "franchise": "ファイナルファンタジー",
+    "format": "吹奏楽",
     "series": [
       "ファイナルファンタジー"
     ],
@@ -924,6 +970,8 @@
   {
     "id": "2026-cityphil-dq4-6-kawasaki",
     "title": "東京シティ・フィルのドラゴンクエスト すぎやまこういち 交響組曲「ドラゴンクエスト」Ⅳ〜Ⅵセレクション",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
     "series": [
       "ドラゴンクエスト"
     ],
@@ -947,6 +995,8 @@
   {
     "id": "2026-persona-30th-symphonic-concert",
     "title": "Persona 30th Anniversary Symphonic Concert（ペルソナ30周年シンフォニックコンサート）",
+    "franchise": "ペルソナ",
+    "format": "オーケストラ",
     "series": [
       "ペルソナ"
     ],
@@ -1038,6 +1088,8 @@
   {
     "id": "2026-cityphil-dq7-shinjuku",
     "title": "東京シティ・フィルのドラゴンクエスト すぎやまこういち 交響組曲「ドラゴンクエストⅦ」エデンの戦士たち",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
     "series": [
       "ドラゴンクエストVII"
     ],
@@ -1061,6 +1113,8 @@
   {
     "id": "2026-dq-wind-orchestra-concert-tkwo",
     "title": "「ドラゴンクエスト」ウインドオーケストラコンサート",
+    "franchise": "ドラゴンクエスト",
+    "format": "吹奏楽",
     "series": [
       "ドラゴンクエスト"
     ],
@@ -1158,6 +1212,8 @@
   {
     "id": "2026-game-symphony-japan-62nd-wiz",
     "title": "GAME SYMPHONY JAPAN 62nd Concert × クイズRPG 魔法使いと黒猫のウィズ ～13th Anniversary～",
+    "franchise": "魔法使いと黒猫のウィズ",
+    "format": "オーケストラ",
     "series": [
       "クイズRPG 魔法使いと黒猫のウィズ"
     ],
@@ -1185,6 +1241,8 @@
   {
     "id": "2026-music-of-square-enix",
     "title": "The Music of SQUARE ENIX - Magic, Memories, and Melodies",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
     "series": [
       "ファイナルファンタジー",
       "サガ",
@@ -1225,6 +1283,8 @@
   {
     "id": "2026-okami-20th-concert",
     "title": "大神 20周年記念コンサート ～大神 音絵巻～",
+    "franchise": "大神",
+    "format": "オーケストラ",
     "series": [
       "大神"
     ],
@@ -1257,6 +1317,8 @@
   {
     "id": "2026-osaka-phil-dq-himeji",
     "title": "大阪フィルハーモニー交響楽団 ドラゴンクエスト・コンサート",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
     "series": [
       "ドラゴンクエスト",
       "ドラゴンクエストII",
@@ -1282,6 +1344,8 @@
   {
     "id": "2026-yamakyo-dq7-yamagata",
     "title": "山形交響楽団特別演奏会 やまぎん県民ホールシリーズ2026 Vol.1『ドラゴンクエストの世界』",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
     "series": [
       "ドラゴンクエストVII"
     ],
@@ -1305,6 +1369,8 @@
   {
     "id": "2026-cityphil-dq1-3-itabashi",
     "title": "東京シティ・フィル Presents すぎやまこういち／交響組曲「ドラゴンクエスト」Ⅰ〜Ⅲセレクション",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
     "series": [
       "ドラゴンクエスト"
     ],
@@ -1328,6 +1394,8 @@
   {
     "id": "2026-ryu-ga-gotoku-the-live-ikizama",
     "title": "龍が如く THE LIVE -IKIZAMA-",
+    "franchise": "龍が如く",
+    "format": "バンド",
     "series": [
       "龍が如く"
     ],
@@ -1367,6 +1435,8 @@
   {
     "id": "2026-metaphor-orchestra-resimfonio",
     "title": "メタファー：リファンタジオ オーケストラコンサート -ReSimfonio-",
+    "franchise": "メタファー：リファンタジオ",
+    "format": "オーケストラ",
     "series": [
       "メタファー：リファンタジオ"
     ],
@@ -1399,6 +1469,8 @@
   {
     "id": "2026-osaka-phil-dq7-kawachinagano",
     "title": "ドラゴンクエスト スペシャルコンサート 交響組曲「ドラゴンクエストⅦ」エデンの戦士たち",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
     "series": [
       "ドラゴンクエストVII"
     ],
@@ -1422,6 +1494,8 @@
   {
     "id": "2026-sekai-symphony",
     "title": "セカイシンフォニー2026",
+    "franchise": "プロジェクトセカイ",
+    "format": "オーケストラ",
     "series": [
       "プロジェクトセカイ カラフルステージ！ feat. 初音ミク"
     ],
@@ -1468,6 +1542,8 @@
   {
     "id": "2026-cityphil-dq4-6-oji",
     "title": "東京シティ・フィル Presents すぎやまこういち／交響組曲「ドラゴンクエスト」Ⅳ〜Ⅵセレクション",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
     "series": [
       "ドラゴンクエスト"
     ],
@@ -1491,6 +1567,8 @@
   {
     "id": "2026-harmonia-kiseki-sora-concert",
     "title": "ハルモニア・キセキ 演奏会（『英雄伝説 空の軌跡 FC / SC』無料オーケストラ公演）",
+    "franchise": "イース・軌跡（ファルコム）",
+    "format": "オーケストラ",
     "series": [
       "英雄伝説 空の軌跡"
     ],
@@ -1515,6 +1593,8 @@
   {
     "id": "2026-shadowverse-fes-orchestra",
     "title": "Shadowverse Fes 2026 Shadowverse オーケストラコンサート / Shadowverse: Worlds Beyondオーケストラコンサート",
+    "franchise": "Shadowverse",
+    "format": "オーケストラ",
     "series": [
       "Shadowverse",
       "Shadowverse: Worlds Beyond"
@@ -1543,6 +1623,8 @@
   {
     "id": "2026-sonic-live-35th",
     "title": "SONIC 35th Anniversary『SONIC - LIVE!』A Musical Odyssey of Sonic the Hedgehog",
+    "franchise": "ソニック",
+    "format": "バンド",
     "series": [
       "ソニック・ザ・ヘッジホッグ"
     ],
@@ -1572,6 +1654,8 @@
   {
     "id": "2026-persona5-big-band-concert",
     "title": "ペルソナ5 スペシャル・ビッグバンド・コンサート 2026",
+    "franchise": "ペルソナ",
+    "format": "バンド",
     "series": [
       "ペルソナ5"
     ],
@@ -1610,6 +1694,8 @@
   {
     "id": "2026-kenji-ito-gentle-echo-meets-seiken-densetsu",
     "title": "KENJI ITO CONCERT -gentle echo meets \"聖剣伝説\"-",
+    "franchise": "聖剣伝説",
+    "format": "バンド",
     "series": [
       "聖剣伝説",
       "聖剣伝説 ～ファイナルファンタジー外伝～"
@@ -1644,6 +1730,8 @@
   {
     "id": "2026-game-music-jam-level1",
     "title": "GAME MUSIC JAM - Level 1",
+    "franchise": "複数作品",
+    "format": "バンド",
     "series": [
       "ファイナルファンタジーXIV",
       "NieR:Automata",
@@ -1692,6 +1780,8 @@
   {
     "id": "2026-njbp-live-18-sega-golden-80s",
     "title": "NJBP Live! #18 “セガ・ゴールデン80's”",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
     "series": [
       "アウトラン",
       "アフターバーナーII",
@@ -1724,6 +1814,8 @@
   {
     "id": "2026-danganronpa-orchestra-concert",
     "title": "ダンガンロンパ ORCHESTRA CONCERT ━希望と絶望の調べ━",
+    "franchise": "ダンガンロンパ",
+    "format": "オーケストラ",
     "series": [
       "ダンガンロンパ"
     ],
@@ -1750,6 +1842,8 @@
   {
     "id": "2026-cityphil-dq7-9-kawagoe",
     "title": "東京シティ・フィル Presents すぎやまこういち／交響組曲「ドラゴンクエスト」Ⅶ〜Ⅸセレクション",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
     "series": [
       "ドラゴンクエスト"
     ],
@@ -1773,6 +1867,8 @@
   {
     "id": "2026-kyushu-so-dq7-kurume",
     "title": "石橋文化センター開園70周年記念 ドラゴンクエストコンサート",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
     "series": [
       "ドラゴンクエストVII"
     ],
@@ -1796,6 +1892,8 @@
   {
     "id": "2026-nhkso-pokemon-classic-concert-tour",
     "title": "N響 × ポケモン クラシックコンサートツアー",
+    "franchise": "ポケットモンスター",
+    "format": "オーケストラ",
     "series": [
       "ポケットモンスター"
     ],
@@ -1837,6 +1935,8 @@
   {
     "id": "2026-wuthering-waves-to-the-new-world",
     "title": "『鳴潮』コンサートツアー“To the New World”東京公演",
+    "franchise": "鳴潮",
+    "format": "バンド",
     "series": [
       "鳴潮"
     ],
@@ -1870,6 +1970,8 @@
   {
     "id": "2026-mh-orchestra-concert",
     "title": "モンスターハンターオーケストラコンサート 〜狩猟音楽祭2026〜",
+    "franchise": "モンスターハンター",
+    "format": "オーケストラ",
     "series": [
       "モンスターハンター"
     ],
@@ -1932,6 +2034,8 @@
   {
     "id": "2026-raidou-vs-megaten5v-special-live",
     "title": "RAIDOU VS 真・女神転生Ⅴ Vengeance スペシャルライブ",
+    "franchise": "真・女神転生",
+    "format": "バンド",
     "series": [
       "真・女神転生",
       "デビルサマナー 葛葉ライドウ"
@@ -1958,6 +2062,8 @@
   {
     "id": "2026-dq9-special-concert-kyoto",
     "title": "トーセプレゼンツ ドラゴンクエスト スペシャルコンサート すぎやまこういち：交響組曲「ドラゴンクエストⅨ」星空の守り人",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
     "series": [
       "ドラゴンクエストIX"
     ],
@@ -1981,6 +2087,8 @@
   {
     "id": "2026-persona-live-tour-resonance",
     "title": "PERSONA LIVE TOUR 2026 – Resonance -",
+    "franchise": "ペルソナ",
+    "format": "バンド",
     "series": [
       "ペルソナ3 リロード",
       "ペルソナ5"
@@ -2036,6 +2144,8 @@
   {
     "id": "2026-genso-suikoden-voyage",
     "title": "Symphonic Poem from 幻想水滸伝 Voyage",
+    "franchise": "幻想水滸伝",
+    "format": "オーケストラ",
     "series": [
       "幻想水滸伝"
     ],
@@ -2061,6 +2171,8 @@
   {
     "id": "2026-cityphil-dq11-sumida",
     "title": "東京シティ・フィル Presents すぎやまこういち／交響組曲「ドラゴンクエストⅪ」過ぎ去りし時を求めて",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
     "series": [
       "ドラゴンクエストXI"
     ],
@@ -2084,6 +2196,8 @@
   {
     "id": "2026-destiny8-the-first-live",
     "title": "DESTINY8 THE FIRST LIVE",
+    "franchise": "サガ",
+    "format": "バンド",
     "series": [
       "サガ シリーズ"
     ],
@@ -2114,6 +2228,8 @@
   {
     "id": "2026-family-classic-concert-36-dq7",
     "title": "第36回 ファミリークラシックコンサート ドラゴンクエストの世界",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
     "series": [
       "ドラゴンクエストVII"
     ],
@@ -2137,6 +2253,8 @@
   {
     "id": "2026-cityphil-dq1-2-chofu",
     "title": "東京シティ・フィル Presents すぎやまこういち／交響組曲「ドラゴンクエストⅠ」交響組曲「ドラゴンクエストⅡ」悪霊の神々",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
     "series": [
       "ドラゴンクエスト",
       "ドラゴンクエストII"
@@ -2161,6 +2279,8 @@
   {
     "id": "2026-tgms-onkochishin",
     "title": "東京ゲーム音楽ショー PRESENTS GAME MUSIC LIVE EVENT 音古知新",
+    "franchise": "複数作品",
+    "format": "バンド",
     "series": [
       "複数作品"
     ],
@@ -2189,6 +2309,8 @@
   {
     "id": "2026-shimomura-yoko-39th-anniversary-orchestra-concert",
     "title": "下村陽子 39th Anniversary Orchestra Concert: 39! ～Thank You!～",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
     "series": [
       "キングダム ハーツ",
       "ゼノブレイド",
@@ -2219,6 +2341,8 @@
   {
     "id": "2026-game-symphony-japan-63rd-shironeko",
     "title": "GAME SYMPHONY JAPAN 63rd Concert × 白猫プロジェクト NEW WORLD'S ～12th Anniversary～",
+    "franchise": "白猫プロジェクト",
+    "format": "オーケストラ",
     "series": [
       "白猫プロジェクト NEW WORLD'S"
     ],
@@ -2245,6 +2369,8 @@
   {
     "id": "2026-yamakyo-dq1-3-niigata",
     "title": "山形交響楽団「ドラゴンクエストの世界」",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
     "series": [
       "ドラゴンクエスト",
       "ドラゴンクエストII",
@@ -2270,6 +2396,8 @@
   {
     "id": "2026-falcom-jdk-band-live-osaka",
     "title": "Falcom jdk BAND LIVE 2026 OSAKA",
+    "franchise": "イース・軌跡（ファルコム）",
+    "format": "バンド",
     "series": [
       "イース",
       "英雄伝説 軌跡シリーズ",
@@ -2299,6 +2427,8 @@
   {
     "id": "2026-ninja-brass-oto-no-oshiro-meguri",
     "title": "音のお城巡り 戦国時代×ドラゴンクエスト",
+    "franchise": "ドラゴンクエスト",
+    "format": "アンサンブル",
     "series": [
       "ドラゴンクエスト"
     ],
@@ -2328,6 +2458,8 @@
   {
     "id": "2026-amusement-music-fes",
     "title": "AMUSEMENT MUSIC FES 2026",
+    "franchise": "複数作品",
+    "format": "バンド",
     "series": [
       "タイトー作品（グルーヴコースター等）",
       "コナミアーケードゲームス作品",
@@ -2376,6 +2508,8 @@
   {
     "id": "2026-cityphil-dq3-koshigaya",
     "title": "東京シティ・フィル Presents すぎやまこういち／交響組曲「ドラゴンクエストⅢ」そして伝説へ…",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
     "series": [
       "ドラゴンクエストIII"
     ],
@@ -2399,6 +2533,8 @@
   {
     "id": "2026-mitsuyoshi-takenobu-rolling-start-tour",
     "title": "光吉猛修ライブツアー2026「Rolling Start」Presents By SEGA SOUND STREET",
+    "franchise": "複数作品",
+    "format": "バンド",
     "series": [
       "セガ作品"
     ],
@@ -2439,6 +2575,8 @@
   {
     "id": "2026-brass-exceed-tokyo-game-music-on-brass",
     "title": "GAME MUSIC on BRASS ～遥かなる冒険の世界へ～",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
     "series": [
       "ドラゴンクエスト",
       "ファイナルファンタジー シリーズ",
@@ -2463,6 +2601,8 @@
   {
     "id": "2026-uematsu-nobuo-oto-no-bouken-kochi",
     "title": "植松伸夫と音の冒険ー高知の舞台から、ファンタジーがはじまるー",
+    "franchise": "ファイナルファンタジー",
+    "format": "オーケストラ",
     "series": [
       "ファイナルファンタジー シリーズ",
       "植松伸夫 作品"
@@ -2490,6 +2630,8 @@
   {
     "id": "2026-cityphil-dq5-bunkyo",
     "title": "すぎやまこういち／交響組曲「ドラゴンクエストⅤ」天空の花嫁",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
     "series": [
       "ドラゴンクエストV"
     ],
@@ -2514,6 +2656,8 @@
   {
     "id": "2026-geidai-dq8-special",
     "title": "すぎやまこういち 交響組曲「ドラゴンクエストVIII」空と海と大地と呪われし姫君 ～藝大生有志による特別演奏会～",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
     "series": [
       "ドラゴンクエストVIII"
     ],
@@ -2538,6 +2682,8 @@
   {
     "id": "2026-njbp-live-19-aretha-bgm-reunion",
     "title": "NJBP Live! #19 “Aretha BGM Reunion”",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
     "series": [
       "アレサ",
       "アレサII",
@@ -2564,6 +2710,8 @@
   {
     "id": "2026-nagoya-phil-winter-casual-dq11",
     "title": "名古屋フィルハーモニー交響楽団 ウィンター・カジュアル・コンサート 交響組曲「ドラゴンクエストXI」過ぎ去りし時を求めて",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
     "series": [
       "ドラゴンクエストXI"
     ],
@@ -2589,6 +2737,8 @@
   {
     "id": "2026-hiroshima-so-dq7",
     "title": "広島交響楽団 年末スペシャル ドラゴンクエストコンサート 交響組曲「ドラゴンクエストⅦ」エデンの戦士たち",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
     "series": [
       "ドラゴンクエストVII"
     ],
@@ -2613,6 +2763,8 @@
   {
     "id": "2026-cityphil-dq7-sylvester",
     "title": "東京シティ・フィル Presents ジルベスターコンサート 交響組曲「ドラゴンクエストⅦ」エデンの戦士たち",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
     "series": [
       "ドラゴンクエストVII"
     ],
@@ -2636,6 +2788,8 @@
   {
     "id": "2027-siena-new-year-concert",
     "title": "シエナ・ウインド・オーケストラ めっっっちゃ楽しい!ニュー・イヤー・コンサート2027",
+    "franchise": "ファイナルファンタジー",
+    "format": "吹奏楽",
     "series": [
       "ファイナルファンタジー シリーズ"
     ],
@@ -2663,6 +2817,8 @@
   {
     "id": "2027-ffx-25th-piano-solo-concert",
     "title": "FINAL FANTASY X 25th Anniversary Piano Solo Concert",
+    "franchise": "ファイナルファンタジー",
+    "format": "ピアノ",
     "series": [
       "ファイナルファンタジーX"
     ],
@@ -2721,6 +2877,8 @@
   {
     "id": "2027-nikke-echoes-of-eternity",
     "title": "NIKKE ORCHESTRAL CONCERT「Echoes of Eternity」",
+    "franchise": "勝利の女神：NIKKE",
+    "format": "オーケストラ",
     "series": [
       "勝利の女神：NIKKE"
     ],
@@ -2754,6 +2912,8 @@
   {
     "id": "2027-rockman-orchestra-concert",
     "title": "ロックマンオーケストラコンサート",
+    "franchise": "ロックマン",
+    "format": "オーケストラ",
     "series": [
       "ロックマン"
     ],
@@ -2787,6 +2947,8 @@
   {
     "id": "2027-dolls-frontline-2-2nd-anniversary-concert",
     "title": "「人形たちのホワイト･ノクターン」 --ドールズフロントライン2：エクシリウム 2周年記念コンサート",
+    "franchise": "ドールズフロントライン2",
+    "format": "オーケストラ",
     "series": [
       "ドールズフロントライン2：エクシリウム"
     ],
@@ -2816,6 +2978,8 @@
   {
     "id": "2027-tmso-dq8-hachioji",
     "title": "ドラゴンクエストコンサート 交響組曲「ドラゴンクエストⅧ」空と海と大地と呪われし姫君",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
     "series": [
       "ドラゴンクエストVIII"
     ],
@@ -2840,6 +3004,8 @@
   {
     "id": "2027-falcom-jdk-band-live-tokyo",
     "title": "Falcom jdk BAND LIVE 2027 TOKYO",
+    "franchise": "イース・軌跡（ファルコム）",
+    "format": "バンド",
     "series": [
       "イース",
       "英雄伝説 軌跡シリーズ"
@@ -2871,6 +3037,8 @@
   {
     "id": "2027-zelda-40th-concert",
     "title": "ゼルダの伝説40周年コンサート",
+    "franchise": "ゼルダの伝説",
+    "format": "オーケストラ",
     "series": [
       "ゼルダの伝説"
     ],
@@ -2951,6 +3119,8 @@
   {
     "id": "2027-witcher-in-concert",
     "title": "「ウィッチャー」IN コンサート",
+    "franchise": "ウィッチャー",
+    "format": "オーケストラ",
     "series": [
       "ウィッチャー3 ワイルドハント"
     ],
@@ -2974,6 +3144,8 @@
   {
     "id": "2027-osaka-shion-yabu-game-music",
     "title": "Osaka Shion Wind Orchestra ブラス＆パーカッション～Shionが奏でるゲーム音楽の世界～",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
     "series": [
       "モンスターハンター",
       "ファイナルファンタジー",
@@ -2998,6 +3170,8 @@
   {
     "id": "2027-cityphil-dq5-tochigi",
     "title": "東京シティ・フィル Presents すぎやまこういち 交響組曲「ドラゴンクエストⅤ」天空の花嫁",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
     "series": [
       "ドラゴンクエストV"
     ],
@@ -3021,6 +3195,8 @@
   {
     "id": "2027-sakura-taisen-30th-orchestra",
     "title": "サクラ大戦30周年記念オーケストラコンサート ～継がれし旋律、華と共に～",
+    "franchise": "サクラ大戦",
+    "format": "オーケストラ",
     "series": [
       "サクラ大戦"
     ],
@@ -3052,6 +3228,8 @@
   {
     "id": "2027-chrono-trigger-orchestra-concert-osaka",
     "title": "CHRONO TRIGGER Orchestra Concert 時を超える旋律（大阪公演）",
+    "franchise": "クロノ・トリガー",
+    "format": "オーケストラ",
     "series": [
       "クロノ・トリガー"
     ],
@@ -3091,6 +3269,8 @@
   {
     "id": "2027-cityphil-dq8-tachikawa",
     "title": "東京シティ・フィル Presents すぎやまこういち 交響組曲「ドラゴンクエストⅧ」空と海と大地と呪われし姫君",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
     "series": [
       "ドラゴンクエストVIII"
     ],
@@ -3114,6 +3294,8 @@
   {
     "id": "2027-njbp-live-20-orchestra-invasion-part2",
     "title": "NJBP Live! #20 “オーケストラ・インベージョン Part II”",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
     "series": [
       "エレベーターアクション",
       "奇々怪界",
@@ -3144,6 +3326,8 @@
   {
     "id": "2027-sugiyama-octet-debut-concert",
     "title": "Debut Concert すぎやまオクテット Sugiyama Octet",
+    "franchise": "ドラゴンクエスト",
+    "format": "アンサンブル",
     "series": [
       "ドラゴンクエストVII"
     ],
@@ -3174,6 +3358,8 @@
   {
     "id": "2027-castlevania-40th-orchestral-concert",
     "title": "Castlevania 40th Anniversary An Orchestral Concert",
+    "franchise": "悪魔城ドラキュラ",
+    "format": "オーケストラ",
     "series": [
       "悪魔城ドラキュラ（Castlevania）"
     ],
@@ -3197,6 +3383,8 @@
   {
     "id": "2027-lilia-game-music-selection-vol3",
     "title": "リリア・ゲームミュージック・セレクション vol.3 伊藤賢治 with 成田勤",
+    "franchise": "複数作品",
+    "format": "バンド",
     "series": [
       "ロマンシング サ・ガ2",
       "新約 聖剣伝説",
@@ -3228,6 +3416,8 @@
   {
     "id": "2027-persona-super-live",
     "title": "PERSONA SUPER LIVE 2027 -全ての人の魂の願い-",
+    "franchise": "ペルソナ",
+    "format": "バンド",
     "series": [
       "ペルソナ"
     ],
@@ -3281,6 +3471,8 @@
   {
     "id": "2027-ff40-distant-worlds-eternal",
     "title": "FINAL FANTASY 40th Anniversary Distant Worlds: music from FINAL FANTASY - Eternal / 悠久",
+    "franchise": "ファイナルファンタジー",
+    "format": "オーケストラ",
     "series": [
       "ファイナルファンタジー"
     ],
@@ -3328,6 +3520,8 @@
   {
     "id": "2027-sekai-symphony",
     "title": "セカイシンフォニー2027",
+    "franchise": "プロジェクトセカイ",
+    "format": "オーケストラ",
     "series": [
       "プロジェクトセカイ カラフルステージ！ feat. 初音ミク"
     ],
@@ -3379,6 +3573,8 @@
   {
     "id": "2027-uozu-game-day",
     "title": "UOZU GAME DAY 2027",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
     "series": [
       "複数作品"
     ],

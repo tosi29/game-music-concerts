@@ -14,25 +14,28 @@
   </header>
 
   <main>
-    <form class="filters" id="filters" role="search" onsubmit="return false">
-      <label class="field">
-        <span>キーワード</span>
-        <input type="search" id="q" placeholder="公演名・作品名・出演者・会場">
-      </label>
-      <label class="field">
-        <span>都道府県</span>
-        <select id="pref">
-          <option value="">すべて</option>
-        </select>
-      </label>
-      <label class="check">
-        <input type="checkbox" id="show-past">
-        <span>終了した公演も表示</span>
-      </label>
+    <form class="filters" id="filters" onsubmit="return false">
+      <fieldset class="filter-row">
+        <legend>編成</legend>
+        <div class="chips" id="formats"></div>
+      </fieldset>
+      <fieldset class="filter-row">
+        <legend>地方</legend>
+        <div class="chips" id="regions"></div>
+      </fieldset>
+      <div class="filter-row filter-misc">
+        <input type="search" id="q" placeholder="キーワード（公演名・作品・出演者・会場）" aria-label="キーワード">
+        <label class="check"><input type="checkbox" id="show-past"> 終了した公演も表示</label>
+        <div class="segmented" role="radiogroup" aria-label="表示方法">
+          <label><input type="radio" name="view" value="franchise" checked><span>作品別</span></label>
+          <label><input type="radio" name="view" value="date"><span>日付順</span></label>
+        </div>
+      </div>
     </form>
 
     <p class="count" id="count" aria-live="polite"></p>
-    <ul class="concerts" id="list"></ul>
+    <nav class="index" id="index" aria-label="作品一覧"></nav>
+    <div id="list"></div>
   </main>
 
   <script src="app.js"></script>

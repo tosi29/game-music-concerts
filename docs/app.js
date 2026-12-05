@@ -3,70 +3,92 @@
 
   const DATA_URL = 'data/concerts.json';
   const WEEKDAYS = ['日', '月', '火', '水', '木', '金', '土'];
+  const FORMATS = ['オーケストラ', '吹奏楽', 'アンサンブル', 'ピアノ', 'バンド', 'DJ'];
+  const MULTI = '複数作品';
+  const REGIONS = {
+    '北海道・東北': ['北海道', '青森県', '岩手県', '宮城県', '秋田県', '山形県', '福島県'],
+    '関東': ['茨城県', '栃木県', '群馬県', '埼玉県', '千葉県', '東京都', '神奈川県'],
+    '中部': ['新潟県', '富山県', '石川県', '福井県', '山梨県', '長野県', '岐阜県', '静岡県', '愛知県'],
+    '近畿': ['三重県', '滋賀県', '京都府', '大阪府', '兵庫県', '奈良県', '和歌山県'],
+    '中国・四国': ['鳥取県', '島根県', '岡山県', '広島県', '山口県', '徳島県', '香川県', '愛媛県', '高知県'],
+    '九州・沖縄': ['福岡県', '佐賀県', '長崎県', '熊本県', '大分県', '宮崎県', '鹿児島県', '沖縄県'],
+  };
+  const PREF_TO_REGION = Object.fromEntries(
+    Object.entries(REGIONS).flatMap(([r, prefs]) => prefs.map((p) => [p, r])));
 
   const $ = (id) => document.getElementById(id);
   const els = {
-    q: $('q'),
-    pref: $('pref'),
-    showPast: $('show-past'),
-    list: $('list'),
-    count: $('count'),
+    formats: $('formats'), regions: $('regions'), q: $('q'), showPast: $('show-past'),
+    count: $('count'), index: $('index'), list: $('list'),
   };
 
   // 日本時間の今日 (YYYY-MM-DD)。公演日の比較は文字列比較で行う。
   const today = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Tokyo' }).format(new Date());
 
+  const state = { formats: new Set(), regions: new Set(), q: '', showPast: false, view: 'franchise' };
   let concerts = [];
 
   const escapeHtml = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({
     '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
   })[c]);
-
-  // http(s) 以外のURLは表示しない
   const safeUrl = (u) => (typeof u === 'string' && /^https?:\/\//.test(u) ? u : null);
+  const shortPref = (p) => (p === '北海道' ? p : p.replace(/[都府県]$/, ''));
 
-  const formatDate = (iso) => {
+  const formatDate = (iso, withYear = true) => {
     const [y, m, d] = iso.split('-').map(Number);
     const wd = WEEKDAYS[new Date(Date.UTC(y, m - 1, d)).getUTCDay()];
-    return `${y}/${String(m).padStart(2, '0')}/${String(d).padStart(2, '0')}(${wd})`;
+    const md = `${m}/${d}(${wd})`;
+    return withYear ? `${y}/${md}` : md;
   };
 
-  // 各公演に、並び替え・絞り込み用の値を付けておく
   const prepare = (c) => {
     const performances = [...(c.performances || [])].sort((a, b) => a.date.localeCompare(b.date));
-    const dates = performances.map((p) => p.date);
-    const upcoming = dates.find((d) => d >= today);
     return {
       ...c,
       performances,
-      _isPast: !upcoming,
-      _sortKey: upcoming || dates[dates.length - 1] || '',
-      _prefs: [...new Set(performances.map((p) => p.prefecture).filter(Boolean))],
+      franchise: c.franchise || MULTI,
+      _hasUpcoming: performances.some((p) => p.date >= today),
       _haystack: [
-        c.title, ...(c.series || []), ...(c.performers || []),
+        c.title, c.franchise, ...(c.series || []), ...(c.performers || []),
         ...performances.flatMap((p) => [p.venue, p.prefecture]),
       ].filter(Boolean).join(' ').toLowerCase(),
     };
   };
 
-  const renderConcert = (c) => {
+  // 条件に合う日程だけを取り出す。合う日程がなければ null。
+  const match = (c, { formats = state.formats, regions = state.regions } = {}) => {
+    if (!state.showPast && !c._hasUpcoming) return null;
+    if (formats.size && !formats.has(c.format)) return null;
+    if (state.q && !state.q.split(/\s+/).every((w) => c._haystack.includes(w))) return null;
+    const perfs = c.performances.filter((p) =>
+      (state.showPast || p.date >= today) &&
+      (!regions.size || regions.has(PREF_TO_REGION[p.prefecture])));
+    if (!perfs.length) return null;
+    return { c, perfs, isPast: perfs.every((p) => p.date < today) };
+  };
+
+  // 並び替えキー：開催予定は直近の日程、終了分は最後の日程
+  const sortKey = (m) => (m.isPast ? m.perfs[m.perfs.length - 1].date : m.perfs.find((p) => p.date >= today).date);
+  const byDate = (a, b) => {
+    if (a.isPast !== b.isPast) return a.isPast ? 1 : -1;
+    return a.isPast ? sortKey(b).localeCompare(sortKey(a)) : sortKey(a).localeCompare(sortKey(b));
+  };
+
+  const renderRow = ({ c, perfs, isPast }, showFranchise) => {
+    const key = sortKey({ perfs, isPast });
+    const others = perfs.length - 1;
+    const prefs = [...new Set(perfs.map((p) => p.prefecture).filter(Boolean))].map(shortPref);
+    const place = prefs.length > 3 ? `${prefs.slice(0, 3).join('・')} ほか${prefs.length - 3}` : prefs.join('・');
     const url = safeUrl(c.url);
     const ticketUrl = safeUrl(c.ticket_url);
-    const title = url
-      ? `<a href="${escapeHtml(url)}" target="_blank" rel="noopener">${escapeHtml(c.title)}</a>`
-      : escapeHtml(c.title);
 
-    const meta = [];
-    if (c.series?.length) meta.push(`作品: ${c.series.map(escapeHtml).join(' / ')}`);
-    if (c.performers?.length) meta.push(`出演: ${c.performers.map(escapeHtml).join(' / ')}`);
-
-    const perfs = c.performances.map((p) => {
+    const detailPerfs = c.performances.map((p) => {
       const time = [p.open && `開場 ${p.open}`, p.start && `開演 ${p.start}`].filter(Boolean).join(' / ');
-      const place = [p.prefecture, p.venue].filter(Boolean).map(escapeHtml).join(' ');
-      return `<li class="${p.date < today ? 'is-past' : ''}">
-        <span class="date">${escapeHtml(formatDate(p.date))}</span>
-        ${time ? `<span>${escapeHtml(time)}</span>` : ''}
-        <span>${place}</span>
+      const hidden = !perfs.includes(p);
+      return `<li class="${p.date < today ? 'is-past' : ''}${hidden ? ' is-filtered' : ''}">
+        <span class="d">${escapeHtml(formatDate(p.date))}</span>
+        <span class="t">${escapeHtml(time)}</span>
+        <span class="v">${escapeHtml([p.prefecture && shortPref(p.prefecture), p.venue].filter(Boolean).join(' '))}</span>
       </li>`;
     }).join('');
 
@@ -75,34 +97,94 @@
       ticketUrl && `<a href="${escapeHtml(ticketUrl)}" target="_blank" rel="noopener">チケット</a>`,
     ].filter(Boolean).join('');
 
-    return `<li class="concert${c._isPast ? ' is-past' : ''}">
-      <h2>${title}${c._isPast ? '<span class="badge">終了</span>' : ''}</h2>
-      ${meta.length ? `<p class="meta">${meta.join('<br>')}</p>` : ''}
-      <ul class="performances">${perfs}</ul>
-      ${links ? `<p class="links">${links}</p>` : ''}
-      ${c.notes ? `<p class="notes">${escapeHtml(c.notes)}</p>` : ''}
-    </li>`;
+    return `<details class="row${isPast ? ' is-past' : ''}">
+      <summary>
+        <span class="r-date">${escapeHtml(formatDate(key))}${others > 0 ? `<small>ほか${others}公演</small>` : ''}</span>
+        <span class="r-main">
+          ${showFranchise ? `<span class="r-franchise">${escapeHtml(c.franchise)}</span>` : ''}
+          <span class="r-title">${escapeHtml(c.title)}</span>
+        </span>
+        <span class="r-format f-${FORMATS.indexOf(c.format)}">${escapeHtml(c.format || '')}</span>
+        <span class="r-place">${escapeHtml(place)}</span>
+      </summary>
+      <div class="detail">
+        ${c.series?.length ? `<p><b>作品</b> ${c.series.map(escapeHtml).join(' / ')}</p>` : ''}
+        ${c.performers?.length ? `<p><b>出演</b> ${c.performers.map(escapeHtml).join(' / ')}</p>` : ''}
+        <ul class="perfs">${detailPerfs}</ul>
+        ${c.notes ? `<p class="notes">${escapeHtml(c.notes)}</p>` : ''}
+        ${links ? `<p class="links">${links}</p>` : ''}
+      </div>
+    </details>`;
+  };
+
+  const groupByFranchise = (matches) => {
+    const groups = new Map();
+    for (const m of matches) {
+      if (!groups.has(m.c.franchise)) groups.set(m.c.franchise, []);
+      groups.get(m.c.franchise).push(m);
+    }
+    // 件数の多い順。同数なら直近の公演が早い順。「複数作品」は最後。
+    return [...groups.entries()]
+      .map(([name, items]) => [name, items.sort(byDate)])
+      .sort(([an, a], [bn, b]) => {
+        if ((an === MULTI) !== (bn === MULTI)) return an === MULTI ? 1 : -1;
+        return b.length - a.length || byDate(a[0], b[0]);
+      });
+  };
+
+  const slug = (name) => `f-${encodeURIComponent(name).replace(/%/g, '')}`;
+
+  // 各チップに「それを選んだら何件になるか」を表示する（自分以外の条件は反映）
+  const updateCounts = () => {
+    for (const label of els.formats.querySelectorAll('label')) {
+      const v = label.querySelector('input').value;
+      const n = concerts.filter((c) => match(c, { formats: new Set([v]) })).length;
+      label.querySelector('small').textContent = n;
+      label.classList.toggle('is-zero', n === 0);
+    }
+    for (const label of els.regions.querySelectorAll('label')) {
+      const v = label.querySelector('input').value;
+      const n = concerts.filter((c) => match(c, { regions: new Set([v]) })).length;
+      label.querySelector('small').textContent = n;
+      label.classList.toggle('is-zero', n === 0);
+    }
   };
 
   const render = () => {
-    const q = els.q.value.trim().toLowerCase();
-    const pref = els.pref.value;
-    const showPast = els.showPast.checked;
+    updateCounts();
+    const matches = concerts.map((c) => match(c)).filter(Boolean);
+    els.count.textContent = `${matches.length} 件`;
 
-    const shown = concerts
-      .filter((c) => showPast || !c._isPast)
-      .filter((c) => !pref || c._prefs.includes(pref))
-      .filter((c) => !q || q.split(/\s+/).every((w) => c._haystack.includes(w)))
-      // 開催予定は近い順、終了分はその後ろに新しい順
-      .sort((a, b) => {
-        if (a._isPast !== b._isPast) return a._isPast ? 1 : -1;
-        return a._isPast ? b._sortKey.localeCompare(a._sortKey) : a._sortKey.localeCompare(b._sortKey);
-      });
+    if (!matches.length) {
+      els.index.innerHTML = '';
+      els.list.innerHTML = '<p class="empty">条件に合う公演はありません。</p>';
+      return;
+    }
 
-    els.count.textContent = `${shown.length} 件`;
-    els.list.innerHTML = shown.length
-      ? shown.map(renderConcert).join('')
-      : '<li class="empty">条件に合う公演はありません。</li>';
+    if (state.view === 'date') {
+      els.index.innerHTML = '';
+      els.list.innerHTML = `<div class="rows">${matches.sort(byDate).map((m) => renderRow(m, true)).join('')}</div>`;
+      return;
+    }
+
+    const groups = groupByFranchise(matches);
+    els.index.innerHTML = groups.map(([name, items]) =>
+      `<a href="#${slug(name)}">${escapeHtml(name)}<span>${items.length}</span></a>`).join('');
+    els.list.innerHTML = groups.map(([name, items]) => `
+      <section class="group" id="${slug(name)}">
+        <h2>${escapeHtml(name)}<span>${items.length}件</span></h2>
+        <div class="rows">${items.map((m) => renderRow(m, false)).join('')}</div>
+      </section>`).join('');
+  };
+
+  const renderChips = (container, values, set) => {
+    container.innerHTML = values.map((v) =>
+      `<label class="chip"><input type="checkbox" value="${escapeHtml(v)}">
+        <span>${escapeHtml(v)}<small></small></span></label>`).join('');
+    container.addEventListener('change', (e) => {
+      e.target.checked ? set.add(e.target.value) : set.delete(e.target.value);
+      render();
+    });
   };
 
   const init = async () => {
@@ -111,16 +193,19 @@
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       concerts = (await res.json()).map(prepare);
     } catch (e) {
-      els.list.innerHTML = '<li class="empty">データの読み込みに失敗しました。</li>';
+      els.list.innerHTML = '<p class="empty">データの読み込みに失敗しました。</p>';
       console.error(e);
       return;
     }
 
-    const prefs = [...new Set(concerts.flatMap((c) => c._prefs))].sort((a, b) => a.localeCompare(b, 'ja'));
-    els.pref.insertAdjacentHTML('beforeend',
-      prefs.map((p) => `<option value="${escapeHtml(p)}">${escapeHtml(p)}</option>`).join(''));
+    renderChips(els.formats, FORMATS.filter((f) => concerts.some((c) => c.format === f)), state.formats);
+    renderChips(els.regions, Object.keys(REGIONS), state.regions);
 
-    for (const el of [els.q, els.pref, els.showPast]) el.addEventListener('input', render);
+    els.q.addEventListener('input', () => { state.q = els.q.value.trim().toLowerCase(); render(); });
+    els.showPast.addEventListener('change', () => { state.showPast = els.showPast.checked; render(); });
+    document.querySelectorAll('input[name="view"]').forEach((el) =>
+      el.addEventListener('change', () => { state.view = el.value; render(); }));
+
     render();
   };
 
