@@ -31,7 +31,7 @@ body {
   line-height: 1.6;
 }
 
-.site-header, main, .site-footer {
+.site-header, main {
   max-width: 880px;
   margin: 0 auto;
   padding: 0 16px;
@@ -105,4 +105,3 @@ a { color: var(--accent); }
 
 .empty { color: var(--muted); padding: 24px 0; }
 
-.site-footer { color: var(--muted); font-size: 0.8rem; padding-bottom: 32px; }
