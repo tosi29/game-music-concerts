@@ -385,6 +385,198 @@
     "updated_at": "2026-12-05"
   },
   {
+    "id": "2026-dq-wind-orchestra-concert-tkwo",
+    "title": "「ドラゴンクエスト」ウインドオーケストラコンサート",
+    "franchise": "ドラゴンクエスト",
+    "format": "吹奏楽",
+    "series": [
+      "ドラゴンクエスト"
+    ],
+    "performers": [
+      "大井剛史（指揮）",
+      "永峰大輔（指揮）",
+      "東京佼成ウインドオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2026-01-25",
+        "open": "13:15",
+        "start": "14:00",
+        "venue": "東京国際フォーラム ホールC",
+        "prefecture": "東京都",
+        "works": [
+          "ドラゴンクエストIV",
+          "ドラゴンクエストV",
+          "ドラゴンクエストVI"
+        ]
+      },
+      {
+        "date": "2026-04-17",
+        "open": "18:15",
+        "start": "19:00",
+        "venue": "ミューザ川崎シンフォニーホール",
+        "prefecture": "神奈川県",
+        "works": [
+          "ドラゴンクエストVII",
+          "ドラゴンクエストVIII"
+        ]
+      },
+      {
+        "date": "2026-07-17",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "東京芸術劇場 コンサートホール",
+        "prefecture": "東京都",
+        "works": [
+          "ドラゴンクエストIV",
+          "ドラゴンクエストV",
+          "ドラゴンクエストVI"
+        ]
+      },
+      {
+        "date": "2026-08-08",
+        "start": "13:30",
+        "venue": "すみだトリフォニーホール",
+        "prefecture": "東京都",
+        "works": [
+          "ドラゴンクエストVII",
+          "ドラゴンクエストVIII",
+          "ドラゴンクエストIX"
+        ]
+      },
+      {
+        "date": "2026-09-23",
+        "start": "14:00",
+        "venue": "市川市文化会館 大ホール",
+        "prefecture": "千葉県",
+        "works": [
+          "ドラゴンクエストIV",
+          "ドラゴンクエストV",
+          "ドラゴンクエストVI"
+        ]
+      },
+      {
+        "date": "2026-10-12",
+        "start": "15:00",
+        "venue": "ホクト文化ホール（長野県県民文化会館）大ホール",
+        "prefecture": "長野県",
+        "works": [
+          "ドラゴンクエストI",
+          "ドラゴンクエストII",
+          "ドラゴンクエストIII"
+        ]
+      },
+      {
+        "date": "2026-10-15",
+        "start": "19:00",
+        "venue": "東京芸術劇場 コンサートホール",
+        "prefecture": "東京都",
+        "works": [
+          "ドラゴンクエストI",
+          "ドラゴンクエストII",
+          "ドラゴンクエストIII"
+        ]
+      },
+      {
+        "date": "2026-12-06",
+        "open": "14:15",
+        "start": "15:00",
+        "venue": "栃木県総合文化センター メインホール",
+        "prefecture": "栃木県",
+        "works": [
+          "ドラゴンクエストI",
+          "ドラゴンクエストII",
+          "ドラゴンクエストIII"
+        ]
+      },
+      {
+        "date": "2026-12-30",
+        "open": "12:30",
+        "start": "13:00",
+        "venue": "東京国際フォーラム・ホールC",
+        "prefecture": "東京都",
+        "works": [
+          "ドラゴンクエストIX"
+        ]
+      },
+      {
+        "date": "2026-12-30",
+        "open": "16:00",
+        "start": "16:30",
+        "venue": "東京国際フォーラム・ホールC",
+        "prefecture": "東京都",
+        "works": [
+          "ドラゴンクエストVII",
+          "ドラゴンクエストVIII"
+        ]
+      },
+      {
+        "date": "2027-01-01",
+        "open": "12:30",
+        "start": "13:00",
+        "venue": "東京国際フォーラム・ホールC",
+        "prefecture": "東京都",
+        "works": [
+          "ドラゴンクエストIV",
+          "ドラゴンクエストV",
+          "ドラゴンクエストVI"
+        ]
+      },
+      {
+        "date": "2027-01-01",
+        "open": "16:00",
+        "start": "16:30",
+        "venue": "東京国際フォーラム・ホールC",
+        "prefecture": "東京都",
+        "works": [
+          "ドラゴンクエストI",
+          "ドラゴンクエストII",
+          "ドラゴンクエストIII"
+        ]
+      },
+      {
+        "date": "2027-02-14",
+        "open": "15:15",
+        "start": "16:00",
+        "venue": "YCC県民文化ホール 大ホール",
+        "prefecture": "山梨県",
+        "works": [
+          "ドラゴンクエストIV",
+          "ドラゴンクエストV",
+          "ドラゴンクエストVI"
+        ]
+      },
+      {
+        "date": "2027-04-03",
+        "open": "13:00",
+        "start": "14:00",
+        "venue": "東京芸術劇場 コンサートホール",
+        "prefecture": "東京都",
+        "works": [
+          "ドラゴンクエストIV",
+          "ドラゴンクエストV",
+          "ドラゴンクエストVI"
+        ]
+      },
+      {
+        "date": "2027-04-24",
+        "open": "14:15",
+        "start": "15:00",
+        "venue": "水戸市民会館 グロービスホール",
+        "prefecture": "茨城県",
+        "works": [
+          "ドラゴンクエストVII",
+          "ドラゴンクエストVIII",
+          "ドラゴンクエストIX"
+        ]
+      }
+    ],
+    "url": "https://www.kyodotokyo.com/dqwo/",
+    "ticket_url": "https://www.kyodotokyo.com/dqwo/",
+    "notes": "すぎやまこういち作曲・真島俊夫吹奏楽編曲。",
+    "updated_at": "2026-12-05"
+  },
+  {
     "id": "2026-cityphil-dq6-tokyo",
     "title": "東京シティ・フィルのドラゴンクエスト すぎやまこういち 交響組曲「ドラゴンクエストVI」幻の大地",
     "franchise": "ドラゴンクエスト",
@@ -670,6 +862,25 @@
     "updated_at": "2026-12-05"
   },
   {
+    "id": "2026-uozu-game-day-for-music",
+    "title": "UOZU GAME DAY 2026 for MUSIC",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "series": [
+      "複数作品"
+    ],
+    "performances": [
+      {
+        "date": "2026-02-22",
+        "venue": "新川文化ホール",
+        "prefecture": "富山県"
+      }
+    ],
+    "url": "https://uozugameday.com/asset/file/UGD2026_%E4%BC%81%E7%94%BB%E8%B3%87%E6%96%99.pdf",
+    "notes": "ゲームイベント「UOZU GAME DAY 2026」（11:00～18:00）内の、全国のゲーム音楽演奏団体による演奏会・合同演奏。",
+    "updated_at": "2026-12-05"
+  },
+  {
     "id": "2026-nhkso-dq-concert-michibikareshi",
     "title": "N響 ドラゴンクエスト・コンサート ～導かれし者たち～",
     "franchise": "ドラゴンクエスト",
@@ -932,6 +1143,32 @@
     "updated_at": "2026-12-05"
   },
   {
+    "id": "2026-sonic-music-experience-tokyo",
+    "title": "SONIC MUSIC EXPERIENCE",
+    "franchise": "ソニック",
+    "format": "バンド",
+    "series": [
+      "ソニック・ザ・ヘッジホッグ"
+    ],
+    "performers": [
+      "Sonic Adventure Music Experience（瀬上純）",
+      "Tomoya Ohtani（DJ SET）"
+    ],
+    "performances": [
+      {
+        "date": "2026-03-15",
+        "open": "16:30",
+        "start": "17:30",
+        "venue": "渋谷ストリームホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://sonic.sega.jp/SonicChannel/topics/event/20260114_009188/",
+    "ticket_url": "https://eplus.jp/sonic-music-experience/",
+    "notes": "バンド演奏とDJセットによるライブ。",
+    "updated_at": "2026-12-05"
+  },
+  {
     "id": "2026-tmso-special-dq6",
     "title": "都響スペシャル「ドラゴンクエストの世界」ドラゴンクエストVI 幻の大地",
     "franchise": "ドラゴンクエスト",
@@ -1152,6 +1389,37 @@
     "updated_at": "2026-12-05"
   },
   {
+    "id": "2026-sega-crazy-notes",
+    "title": "SEGA Crazy Notes",
+    "franchise": "複数作品",
+    "format": "DJ",
+    "series": [
+      "CHUNITHM",
+      "プロジェクトセカイ カラフルステージ！ feat. 初音ミク"
+    ],
+    "performers": [
+      "Alicemetix",
+      "Capchii",
+      "DÉ DÉ MOUSE",
+      "Ponchi♪",
+      "s-don",
+      "水野健治",
+      "大国奏音"
+    ],
+    "performances": [
+      {
+        "date": "2026-04-05",
+        "start": "14:30",
+        "venue": "HARLEM（渋谷）",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://prtimes.jp/main/html/rd/p/000000692.000016101.html",
+    "ticket_url": "https://d.pass-store.jp/products/segacrazynotes-ticket-0405",
+    "notes": "セガのゲーム音楽をクラブミュージックで届けるDJイベント。18:00終演予定。",
+    "updated_at": "2026-12-05"
+  },
+  {
     "id": "2026-persona-30th-symphonic-concert",
     "title": "Persona 30th Anniversary Symphonic Concert（ペルソナ30周年シンフォニックコンサート）",
     "franchise": "ペルソナ",
@@ -1270,161 +1538,6 @@
     ],
     "url": "https://www.cityphil.jp/concert/detail.php?id=702",
     "notes": "曲目：すぎやまこういち／交響組曲「ドラゴンクエストⅦ」エデンの戦士たち。主催：一般社団法人東京シティ・フィルハーモニック管弦楽団。",
-    "updated_at": "2026-12-05"
-  },
-  {
-    "id": "2026-dq-wind-orchestra-concert-tkwo",
-    "title": "「ドラゴンクエスト」ウインドオーケストラコンサート",
-    "franchise": "ドラゴンクエスト",
-    "format": "吹奏楽",
-    "series": [
-      "ドラゴンクエスト"
-    ],
-    "performers": [
-      "大井剛史（指揮）",
-      "東京佼成ウインドオーケストラ"
-    ],
-    "performances": [
-      {
-        "date": "2026-04-17",
-        "open": "18:15",
-        "start": "19:00",
-        "venue": "ミューザ川崎シンフォニーホール",
-        "prefecture": "神奈川県",
-        "works": [
-          "ドラゴンクエストVII",
-          "ドラゴンクエストVIII"
-        ]
-      },
-      {
-        "date": "2026-08-08",
-        "start": "13:30",
-        "venue": "すみだトリフォニーホール",
-        "prefecture": "東京都",
-        "works": [
-          "ドラゴンクエストVII",
-          "ドラゴンクエストVIII",
-          "ドラゴンクエストIX"
-        ]
-      },
-      {
-        "date": "2026-09-23",
-        "start": "14:00",
-        "venue": "市川市文化会館 大ホール",
-        "prefecture": "千葉県",
-        "works": [
-          "ドラゴンクエストIV",
-          "ドラゴンクエストV",
-          "ドラゴンクエストVI"
-        ]
-      },
-      {
-        "date": "2026-10-12",
-        "start": "15:00",
-        "venue": "ホクト文化ホール（長野県県民文化会館）大ホール",
-        "prefecture": "長野県",
-        "works": [
-          "ドラゴンクエストI",
-          "ドラゴンクエストII",
-          "ドラゴンクエストIII"
-        ]
-      },
-      {
-        "date": "2026-10-15",
-        "start": "19:00",
-        "venue": "東京芸術劇場 コンサートホール",
-        "prefecture": "東京都",
-        "works": [
-          "ドラゴンクエストI",
-          "ドラゴンクエストII",
-          "ドラゴンクエストIII"
-        ]
-      },
-      {
-        "date": "2026-12-06",
-        "open": "14:15",
-        "start": "15:00",
-        "venue": "栃木県総合文化センター メインホール",
-        "prefecture": "栃木県",
-        "works": [
-          "ドラゴンクエストI",
-          "ドラゴンクエストII",
-          "ドラゴンクエストIII"
-        ]
-      },
-      {
-        "date": "2026-12-30",
-        "open": "12:30",
-        "start": "13:00",
-        "venue": "東京国際フォーラム・ホールC",
-        "prefecture": "東京都",
-        "works": [
-          "ドラゴンクエストIX"
-        ]
-      },
-      {
-        "date": "2026-12-30",
-        "open": "16:00",
-        "start": "16:30",
-        "venue": "東京国際フォーラム・ホールC",
-        "prefecture": "東京都",
-        "works": [
-          "ドラゴンクエストVII",
-          "ドラゴンクエストVIII"
-        ]
-      },
-      {
-        "date": "2027-01-01",
-        "open": "12:30",
-        "start": "13:00",
-        "venue": "東京国際フォーラム・ホールC",
-        "prefecture": "東京都",
-        "works": [
-          "ドラゴンクエストIV",
-          "ドラゴンクエストV",
-          "ドラゴンクエストVI"
-        ]
-      },
-      {
-        "date": "2027-01-01",
-        "open": "16:00",
-        "start": "16:30",
-        "venue": "東京国際フォーラム・ホールC",
-        "prefecture": "東京都",
-        "works": [
-          "ドラゴンクエストI",
-          "ドラゴンクエストII",
-          "ドラゴンクエストIII"
-        ]
-      },
-      {
-        "date": "2027-04-03",
-        "open": "13:00",
-        "start": "14:00",
-        "venue": "東京芸術劇場 コンサートホール",
-        "prefecture": "東京都",
-        "works": [
-          "ドラゴンクエストIV",
-          "ドラゴンクエストV",
-          "ドラゴンクエストVI"
-        ]
-      },
-      {
-        "date": "2027-04-24",
-        "open": "14:15",
-        "start": "15:00",
-        "venue": "水戸市民会館 グロービスホール",
-        "prefecture": "茨城県",
-        "works": [
-          "ドラゴンクエストVII",
-          "ドラゴンクエストVIII",
-          "ドラゴンクエストIX"
-        ]
-      }
-    ],
-    "url": "https://www.kyodotokyo.com/dqwo/",
-    "ticket_url": "https://www.kyodotokyo.com/dqwo/",
-    "notes": "すぎやまこういち作曲・真島俊夫吹奏楽編曲。",
     "updated_at": "2026-12-05"
   },
   {
@@ -1662,6 +1775,49 @@
     "url": "https://ryu-ga-gotoku-live.com/",
     "ticket_url": "https://w.pia.jp/t/ryu-ga-gotoku-the-live/",
     "notes": "シリーズ初の音楽ライブ。バンド生演奏。5/17夜公演にファーストサマーウイカがスペシャルゲスト出演と報じられている。",
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-steins-gate-inga-senritsu-symphony",
+    "title": "STEINS;GATE 因果旋律のシンフォニー",
+    "franchise": "STEINS;GATE",
+    "format": "オーケストラ",
+    "series": [
+      "STEINS;GATE"
+    ],
+    "performers": [
+      "志村健一（指揮）",
+      "東京日本橋交響楽団（松戸公演）",
+      "中部フィルハーモニー交響楽団（名古屋公演）",
+      "今井麻美（MC）",
+      "いとうかなこ",
+      "Ayumu（Zwei）"
+    ],
+    "performances": [
+      {
+        "date": "2026-05-31",
+        "open": "13:00",
+        "start": "14:00",
+        "venue": "森のホール21（松戸市文化会館）",
+        "prefecture": "千葉県"
+      },
+      {
+        "date": "2026-05-31",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "森のホール21（松戸市文化会館）",
+        "prefecture": "千葉県"
+      },
+      {
+        "date": "2026-07-05",
+        "open": "14:00",
+        "start": "15:00",
+        "venue": "愛知県芸術劇場コンサートホール",
+        "prefecture": "愛知県"
+      }
+    ],
+    "url": "https://steinsgate-orchestra2026.com/",
+    "notes": "松戸公演は昼の部（β公演）・夜の部（α公演）の2回。名古屋公演は追加公演。",
     "updated_at": "2026-12-05"
   },
   {
@@ -1978,6 +2134,41 @@
     "updated_at": "2026-12-05"
   },
   {
+    "id": "2026-another-eden-verses-from-the-astral-archive",
+    "title": "アナザーエデン音楽の祭典2026 Verses from the Astral Archive",
+    "franchise": "アナザーエデン",
+    "format": "バンド",
+    "series": [
+      "アナザーエデン 時空を超える猫"
+    ],
+    "performers": [
+      "小寺可南子",
+      "吾龍",
+      "西沢幸奏",
+      "EDEN's CLINE",
+      "トキノワスレモノ"
+    ],
+    "performances": [
+      {
+        "date": "2026-07-18",
+        "open": "12:00",
+        "start": "12:30",
+        "venue": "パルテノン多摩",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2026-07-18",
+        "open": "16:30",
+        "start": "17:00",
+        "venue": "パルテノン多摩",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.jvcmusic.co.jp/another-eden/concert2026/",
+    "notes": "ビクターエンタテインメント関連のプロ公演（昼・夜の2回公演）。有料。マリアム・アボンナサーは体調不良で出演キャンセル。",
+    "updated_at": "2026-12-05"
+  },
+  {
     "id": "2026-game-music-jam-level1",
     "title": "GAME MUSIC JAM - Level 1",
     "franchise": "複数作品",
@@ -2028,6 +2219,91 @@
     "updated_at": "2026-12-05"
   },
   {
+    "id": "2026-sakura-taisen-manatsu-fes-hana-to-hoshi",
+    "title": "サクラ大戦 真夏のフェス　花と星、夢のステージ",
+    "franchise": "サクラ大戦",
+    "format": "バンド",
+    "series": [
+      "サクラ大戦"
+    ],
+    "performers": [
+      "横山智佐",
+      "伊倉一恵",
+      "陶山章央",
+      "西村陽一",
+      "Velo武田",
+      "武田丞"
+    ],
+    "performances": [
+      {
+        "date": "2026-07-18",
+        "open": "17:15",
+        "start": "18:00",
+        "venue": "上野恩賜公園野外ステージ（水上音楽堂）",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://sakura-taisen.com/info/2026/20260415_01.html",
+    "ticket_url": "https://www.animate-onlineshop.jp/",
+    "notes": "チケットはアニメイト通販で販売。",
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-sakura-taisen-105-kyoku-live",
+    "title": "サクラ大戦 全曲ライブの半曲ライブ＝105曲ライブ",
+    "franchise": "サクラ大戦",
+    "format": "バンド",
+    "series": [
+      "サクラ大戦"
+    ],
+    "performers": [
+      "横山智佐",
+      "高乃麗",
+      "伊倉一恵",
+      "西村陽一",
+      "Velo武田"
+    ],
+    "performances": [
+      {
+        "date": "2026-07-19",
+        "open": "17:15",
+        "start": "18:00",
+        "venue": "上野恩賜公園野外ステージ（水上音楽堂）",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://sakura-taisen.com/info/2026/20260415_01.html",
+    "ticket_url": "https://www.animate-onlineshop.jp/",
+    "notes": "チケットはアニメイト通販で販売。",
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-kanto-symphony-6th",
+    "title": "カントー交響楽団 第6回公演",
+    "franchise": "ポケットモンスター",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ポケットモンスター"
+    ],
+    "performers": [
+      "カントー交響楽団"
+    ],
+    "performances": [
+      {
+        "date": "2026-07-20",
+        "open": "14:00",
+        "start": "15:00",
+        "venue": "ウェスタ川越 大ホール",
+        "prefecture": "埼玉県"
+      }
+    ],
+    "url": "https://x.com/kanto_symphony/status/2005217186923900948",
+    "ticket_url": "https://teket.jp/2389/68453",
+    "notes": "ポケモンの楽曲を演奏。入場無料・全席指定、完全事前予約制（teket）。",
+    "updated_at": "2026-12-05"
+  },
+  {
     "id": "2026-njbp-live-18-sega-golden-80s",
     "title": "NJBP Live! #18 “セガ・ゴールデン80's”",
     "franchise": "複数作品",
@@ -2060,6 +2336,34 @@
     ],
     "url": "https://njbp.org/concert/live18/",
     "notes": "主催：新日本BGMフィルハーモニー管弦楽団。第57回主催公演。協力：セガ。",
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-famikoto-5th",
+    "title": "ファミ箏 第5回演奏会",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "series": [
+      "天穂のサクナヒメ",
+      "不思議のダンジョン 風来のシレン6 とぐろ島探検録",
+      "アナザーエデン 時空を超える猫",
+      "ファイナルファンタジーVI"
+    ],
+    "performers": [
+      "ファミ箏"
+    ],
+    "performances": [
+      {
+        "date": "2026-08-07",
+        "open": "18:30",
+        "start": "19:00",
+        "venue": "かつしかシンフォニーヒルズ アイリスホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://okimasa.sakura.ne.jp/famikoto/2026/04/24/post-283/",
+    "notes": "和楽器によるゲーム音楽演奏。一般5,500円、学割2,000円。公式告知では8月7日（金）（まとめサイトの8月8日とは異なる）。",
     "updated_at": "2026-12-05"
   },
   {
@@ -2319,6 +2623,98 @@
     "updated_at": "2026-12-05"
   },
   {
+    "id": "2026-fukujiteki-bunkakei-kigakusai",
+    "title": "副次的文化系器楽祭",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ロマンシング サ・ガ",
+      "ドラゴンクエストIII",
+      "ファイナルファンタジー",
+      "ポケモン不思議のダンジョン",
+      "星のカービィ",
+      "スターフォックス64",
+      "スターフォックスアサルト"
+    ],
+    "performers": [
+      "Star Dust Strings Orchestra",
+      "315プロ演奏企画",
+      "東京ファンタジックブラスバンド",
+      "Nimrods' Wind Orchestra",
+      "L.S. Philharmonic Orchestra"
+    ],
+    "performances": [
+      {
+        "date": "2026-08-30",
+        "open": "14:00",
+        "start": "14:30",
+        "venue": "多摩市民館 大ホール",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "url": "https://hukuzikigakuinfo.wixsite.com/my-site-1",
+    "ticket_url": "https://teket.jp/17625/66482",
+    "notes": "5団体が出演する合同演奏会（アニメ・ゲームなどのサブカルチャー楽曲）。全席指定・完全予約制。",
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-players-wind-hiroshima-lobby-game",
+    "title": "プレイヤーズウインド広島 まちづくり市民交流プラザ ロビーコンサート「吹奏楽で奏でるゲームの世界」",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "ゼルダの伝説",
+      "あつまれ どうぶつの森",
+      "ポケットモンスター 赤・緑",
+      "マリオカート",
+      "ファイナルファンタジーV"
+    ],
+    "performers": [
+      "プレイヤーズウインド広島"
+    ],
+    "performances": [
+      {
+        "date": "2026-08-30",
+        "open": "13:00",
+        "start": "13:30",
+        "venue": "合人社ウェンディひと・まちプラザ 南棟1階ロビー",
+        "prefecture": "広島県"
+      }
+    ],
+    "url": "https://playerswindhiroshima.online/stage/stage-666/",
+    "notes": "参加無料・申込不要。",
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-game-echo-summer",
+    "title": "GAME ECHO サマーコンサート2026",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "スーパーマリオギャラクシー",
+      "スーパーマリオギャラクシー2",
+      "ゼルダの伝説 時のオカリナ"
+    ],
+    "performers": [
+      "GAME ECHO"
+    ],
+    "performances": [
+      {
+        "date": "2026-09-05",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "東大和市民会館ハミングホール 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://teket.jp/6609/73523",
+    "notes": "入場無料・全席自由。",
+    "updated_at": "2026-12-05"
+  },
+  {
     "id": "2026-dq9-special-concert-kyoto",
     "title": "トーセプレゼンツ ドラゴンクエスト スペシャルコンサート すぎやまこういち：交響組曲「ドラゴンクエストⅨ」星空の守り人",
     "franchise": "ドラゴンクエスト",
@@ -2344,6 +2740,37 @@
     ],
     "url": "http://sugimania.com/concert/2026.html",
     "notes": "主催：スギヤマ工房有限会社／エラート音楽事務所。協賛：株式会社トーセ。",
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-puyopuyo-35th-live-dairensa",
+    "title": "Puyo Puyo - 35th Anniversary LIVE - DAIRENSA ! -",
+    "franchise": "ぷよぷよ",
+    "format": "バンド",
+    "series": [
+      "ぷよぷよ"
+    ],
+    "performers": [
+      "園崎未恵",
+      "佐倉薫",
+      "ぷにぷに電機",
+      "PARKGOLF",
+      "スペシャルバンド",
+      "細山田水紀（トークのみ）",
+      "安倍栄基（トークのみ）"
+    ],
+    "performances": [
+      {
+        "date": "2026-09-06",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "大塚Hearts Next",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://puyo.sega.jp/portal/topics/event/20260730_009060/",
+    "ticket_url": "https://eplus.jp/puyopuyo-35th/",
+    "notes": "「ぷよぷよ」35周年記念ライブ。",
     "updated_at": "2026-12-05"
   },
   {
@@ -2405,6 +2832,57 @@
     "url": "https://www.jvcmusic.co.jp/plt2026/",
     "ticket_url": "https://w.pia.jp/t/persona-livetour2026/",
     "notes": "大阪昼公演は追加公演。高橋あず美は福岡公演以外に出演。ソウル・台北公演もあり（国外のため除外）。",
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-taisho-roman-so",
+    "title": "太正浪漫交響楽団 演奏会",
+    "franchise": "サクラ大戦",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "サクラ大戦"
+    ],
+    "performers": [
+      "太正浪漫交響楽団"
+    ],
+    "performances": [
+      {
+        "date": "2026-09-12",
+        "start": "14:00",
+        "venue": "茨木市文化・子育て複合施設 おにクル ゴウダホール",
+        "prefecture": "大阪府"
+      }
+    ],
+    "url": "https://x.com/TRS_SakuraWars/status/2009596014567518428",
+    "ticket_url": "https://teket.jp/16293/60073",
+    "notes": "サクラ大戦ファンによるオーケストラコンサート（「サクラ大戦1～5」の楽曲）。入場無料・全席自由（teket予約必要）。",
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-little-jack-21st",
+    "title": "リトルジャックオーケストラ 第21回定期演奏会 FINAL FANTASY IX",
+    "franchise": "ファイナルファンタジー",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーIX"
+    ],
+    "performers": [
+      "リトルジャックオーケストラ",
+      "志村健一（指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2026-09-13",
+        "open": "12:30",
+        "start": "13:30",
+        "venue": "ミューザ川崎シンフォニーホール",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "url": "https://www.littlejack.jp/concert/concert-21st/",
+    "notes": "FINAL FANTASY IXを演奏。入場無料・全席指定。",
     "updated_at": "2026-12-05"
   },
   {
@@ -2520,6 +2998,43 @@
     ],
     "url": "http://sugimania.com/concert/2026.html",
     "notes": "曲目：すぎやまこういち／交響組曲「ドラゴンクエストⅦ」エデンの戦士たち。主催：スギヤマ工房有限会社。",
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-inishie-no-hibiki",
+    "title": "いにしえのひびき ― 古楽器でめぐる、冒険と幻想のゲーム音楽 ―",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "series": [
+      "イース",
+      "ぽっぷるメイル",
+      "ドラゴンスレイヤー",
+      "英雄伝説"
+    ],
+    "performers": [
+      "坂本卓也（ヴィエール他）",
+      "久野幹史（ハーディ・ガーディ他）",
+      "志村樺奈（ショーム他）",
+      "ルドン絢子（クラヴィシテリウム、歌）"
+    ],
+    "performances": [
+      {
+        "date": "2026-09-22",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "スタジオヴィルトゥオージ",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2026-09-22",
+        "open": "18:00",
+        "start": "18:30",
+        "venue": "スタジオヴィルトゥオージ",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.enjoytokyo.jp/event/2081926/",
+    "notes": "日本ファルコム作品の楽曲を中世・ルネサンス音楽とともに古楽器で演奏。",
     "updated_at": "2026-12-05"
   },
   {
@@ -2707,6 +3222,233 @@
     "updated_at": "2026-12-05"
   },
   {
+    "id": "2026-ensemble-flamme",
+    "title": "アンサンブル・フラム演奏会",
+    "franchise": "ファイアーエムブレム",
+    "format": "アンサンブル",
+    "amateur": true,
+    "series": [
+      "ファイアーエムブレム"
+    ],
+    "performers": [
+      "アンサンブル・フラム"
+    ],
+    "performances": [
+      {
+        "date": "2026-10-04",
+        "open": "13:00",
+        "start": "14:00",
+        "venue": "文化パルク城陽 ふれあいホール",
+        "prefecture": "京都府"
+      }
+    ],
+    "url": "https://teket.jp/17891/69695",
+    "notes": "ファイアーエムブレムシリーズの楽曲を演奏。入場無料・全席指定。",
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-toho-wind-osaka-ensemble",
+    "title": "東方吹奏楽団大阪支部 アンサンブルコンサート2026",
+    "franchise": "東方Project",
+    "format": "アンサンブル",
+    "amateur": true,
+    "series": [
+      "東方Project"
+    ],
+    "performers": [
+      "東方吹奏楽団大阪支部"
+    ],
+    "performances": [
+      {
+        "date": "2026-10-10",
+        "open": "13:00",
+        "start": "13:30",
+        "venue": "大阪市東成区民センター 小ホール",
+        "prefecture": "大阪府"
+      }
+    ],
+    "url": "https://teket.jp/18195/69410",
+    "notes": "東方Projectの楽曲を管楽器アンサンブル（木管3重奏・木管5重奏・金管6重奏など）で演奏。入場無料・全席自由。",
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-autumn-leaf-21st",
+    "title": "オータムリーフ管弦楽団 第21回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "Rewrite",
+      "Pure Heart ～世界で一番アナタが好き～",
+      "リトルウィッチ パルフェ",
+      "ハピメア",
+      "MUSICUS!",
+      "キラ☆キラ",
+      "DEARDROPS",
+      "ヘブンバーンズレッド"
+    ],
+    "performers": [
+      "オータムリーフ管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2026-10-11",
+        "open": "13:00",
+        "start": "13:30",
+        "venue": "かつしかシンフォニーヒルズ モーツァルトホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://autumn-leaf.org/第21回定期演奏会/",
+    "ticket_url": "https://teket.jp/14081/71064",
+    "notes": "前売1,500円・全席指定。",
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-tonnura-wind-lv3",
+    "title": "トンヌラウインドオーケストラ えんそうかいLv.3",
+    "franchise": "ドラゴンクエスト",
+    "format": "吹奏楽",
+    "amateur": true,
+    "works": [
+      "ドラゴンクエストI",
+      "ドラゴンクエストIII",
+      "ドラゴンクエストV",
+      "ドラゴンクエストVI",
+      "ドラゴンクエストVII"
+    ],
+    "series": [
+      "ドラゴンクエスト"
+    ],
+    "performers": [
+      "トンヌラウインドオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2026-10-11",
+        "venue": "蕨市民会館 コンクレレホール",
+        "prefecture": "埼玉県"
+      }
+    ],
+    "url": "https://x.com/tonnura_wind/status/2044278725722943733",
+    "ticket_url": "https://teket.jp/19431/75875",
+    "notes": "「吹奏楽のためのドラゴンクエスト」を演奏（第1部は交響組曲「ドラゴンクエストVI」）。入場無料・全席自由。",
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-gunkyo-dragonquest5-fujioka",
+    "title": "第50回県民芸術祭参加事業　群馬交響楽団シンフォニックコンサート 交響組曲「ドラゴンクエストⅤ」天空の花嫁",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
+    "works": [
+      "ドラゴンクエストV"
+    ],
+    "series": [
+      "ドラゴンクエスト"
+    ],
+    "performers": [
+      "渡邊一正（指揮）",
+      "群馬交響楽団"
+    ],
+    "performances": [
+      {
+        "date": "2026-10-12",
+        "open": "13:15",
+        "start": "14:00",
+        "venue": "藤岡市みかぼみらい館 大ホール",
+        "prefecture": "群馬県"
+      }
+    ],
+    "url": "https://www.gunkyo.com/concerts/3884/",
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-mgnt-1st",
+    "title": "吹奏楽団MGNT 第1回演奏会",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "ドラゴンクエスト",
+      "パネルでポン",
+      "アクトレイザー"
+    ],
+    "performers": [
+      "吹奏楽団MGNT"
+    ],
+    "performances": [
+      {
+        "date": "2026-10-12",
+        "venue": "大阪市立城東区民センター ホール",
+        "prefecture": "大阪府"
+      }
+    ],
+    "url": "https://x.com/wo_megante/status/2100186519302725791",
+    "notes": "入場無料。",
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-atlas-phil-8th",
+    "title": "フィルハーモニア・アンサンブル・アトラース 第8回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "NieR Replicant",
+      "NieR:Automata",
+      "ファイナルファンタジーXIV",
+      "モンスターハンター：ワールド",
+      "ゼルダの伝説 ブレス オブ ザ ワイルド"
+    ],
+    "performers": [
+      "フィルハーモニア・アンサンブル・アトラース"
+    ],
+    "performances": [
+      {
+        "date": "2026-10-18",
+        "open": "13:00",
+        "start": "13:45",
+        "venue": "福岡市立南市民センター 文化ホール",
+        "prefecture": "福岡県"
+      }
+    ],
+    "url": "https://atlas-phil.info/concertinfo/",
+    "ticket_url": "https://teket.jp/3798/72045",
+    "notes": "入場無料・全席指定。",
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-ngms-12th",
+    "title": "名古屋ゲームミュージックストリングス 第12回演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ゼノブレイド",
+      "ポケモン不思議のダンジョン 青の救助隊・赤の救助隊",
+      "ファイナルファンタジーIII",
+      "ユミアのアトリエ",
+      "リズム天国",
+      "トライアングルストラテジー"
+    ],
+    "performers": [
+      "名古屋ゲームミュージックストリングス"
+    ],
+    "performances": [
+      {
+        "date": "2026-10-18",
+        "open": "13:15",
+        "start": "14:00",
+        "venue": "東海市芸術劇場 大ホール",
+        "prefecture": "愛知県"
+      }
+    ],
+    "url": "https://ngmstrings.org/",
+    "ticket_url": "https://teket.jp/7089/65503",
+    "notes": "弦楽合奏。メインはゼノブレイド。入場無料・全席指定。",
+    "updated_at": "2026-12-05"
+  },
+  {
     "id": "2026-ninja-brass-oto-no-oshiro-meguri",
     "title": "音のお城巡り 戦国時代×ドラゴンクエスト",
     "franchise": "ドラゴンクエスト",
@@ -2788,6 +3530,124 @@
     "updated_at": "2026-12-05"
   },
   {
+    "id": "2026-lounge-jam-square-enix-sessions-kujenger",
+    "title": "LOUNGE JAM – SQUARE ENIX Sessions with Ryo Miyachi the KuJenger",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "series": [
+      "スクウェア・エニックス作品"
+    ],
+    "performers": [
+      "宮地遼（ベース）",
+      "石川広行（トランペット）",
+      "朝田拓馬（ギター）",
+      "海堀弘太（ピアノ）",
+      "井口なつみ（ドラムス）",
+      "Kan（パーカッション）"
+    ],
+    "performances": [
+      {
+        "date": "2026-11-07",
+        "open": "17:15",
+        "start": "18:00",
+        "venue": "BLUE NOTE PLACE",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2026-11-07",
+        "open": "19:45",
+        "start": "20:30",
+        "venue": "BLUE NOTE PLACE",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.bluenoteplace.jp/live/lounge-jam-square-enix-261107/",
+    "ticket_url": "https://www.bluenoteplace.jp/live/lounge-jam-square-enix-261107/",
+    "notes": "入れ替え制の2ステージ（各60分）。",
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-luida-13th",
+    "title": "Mandolin Ensemble LUIDA 13th Concert",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "series": [
+      "ゼルダの伝説 ブレス オブ ザ ワイルド",
+      "ゼルダの伝説 ティアーズ オブ ザ キングダム",
+      "聖剣伝説 VISIONS of MANA",
+      "ファイアーエムブレム 風花雪月",
+      "風来のシレン6",
+      "ゼノブレイド2"
+    ],
+    "performers": [
+      "Mandolin Ensemble LUIDA"
+    ],
+    "performances": [
+      {
+        "date": "2026-11-07",
+        "open": "14:45",
+        "start": "15:30",
+        "venue": "静岡市清水文化会館マリナート 小ホール",
+        "prefecture": "静岡県"
+      }
+    ],
+    "url": "https://www.marinart.jp/event/index.html?h=1&m=2611",
+    "ticket_url": "https://teket.jp/7803/71260",
+    "notes": "マンドリンアンサンブル。入場無料・自由席、要事前予約。",
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-serendipity-wo-8th",
+    "title": "セレンディピティ・ウィンドオーケストラ 第8回定期演奏会",
+    "franchise": "ポケットモンスター",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "ポケットモンスター サン・ムーン",
+      "ポケットモンスター ダイヤモンド・パール",
+      "ポケットモンスター 赤・緑"
+    ],
+    "performers": [
+      "セレンディピティ・ウィンドオーケストラ",
+      "山田雅彦（指揮）",
+      "竹内健人（指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2026-11-08",
+        "open": "12:10",
+        "start": "13:30",
+        "venue": "J:COMホール八王子",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://serendipity-windorchestra.jp/wordpress/最新の演奏会/",
+    "ticket_url": "https://teket.jp/4497/65460",
+    "notes": "入場無料・予約制（全席指定）。予約数増加のため開場を12:10に前倒し。",
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-gameband-10th",
+    "title": "楽団設立20周年記念 Game Addict's Music Ensemble 10th Concert ～Music Expo～",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "performers": [
+      "GAMEバンド（Game Addict's Music Ensemble）"
+    ],
+    "performances": [
+      {
+        "date": "2026-11-14",
+        "venue": "パルテノン多摩",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.gameband.net/",
+    "notes": "入場無料（要予約）。",
+    "updated_at": "2026-12-05"
+  },
+  {
     "id": "2026-cityphil-dq3-koshigaya",
     "title": "東京シティ・フィル Presents すぎやまこういち／交響組曲「ドラゴンクエストⅢ」そして伝説へ…",
     "franchise": "ドラゴンクエスト",
@@ -2813,6 +3673,36 @@
     ],
     "url": "https://www.cityphil.jp/concert/detail.php?id=739",
     "notes": "曲目：すぎやまこういち／交響組曲「ドラゴンクエストⅢ」そして伝説へ…。主催：一般社団法人東京シティ・フィルハーモニック管弦楽団。",
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-lewo-20th",
+    "title": "ラストエリクサーウィンドオーケストラ 20周年記念演奏会「これがぼくらの物語」",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "モンスターハンターワイルズ",
+      "スーパーマリオ",
+      "MOTHER3",
+      "ゼルダの伝説 ティアーズ オブ ザ キングダム",
+      "ファイナルファンタジーX"
+    ],
+    "performers": [
+      "ラストエリクサーウィンドオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2026-11-15",
+        "open": "12:00",
+        "start": "13:00",
+        "venue": "高槻城公園芸術文化劇場 トリシマホール",
+        "prefecture": "大阪府"
+      }
+    ],
+    "url": "https://lewo.osaka.jp/concert-info/concert/20thanniv-concert/",
+    "ticket_url": "https://teket.jp/926/61924",
+    "notes": "入場無料（整理券制）。",
     "updated_at": "2026-12-05"
   },
   {
@@ -2858,6 +3748,28 @@
     "updated_at": "2026-12-05"
   },
   {
+    "id": "2026-musicacrois-popolocrois-30th",
+    "title": "MusicaCrois演奏会 ゲーム『ポポロクロイス物語』30周年によせて",
+    "franchise": "ポポロクロイス物語",
+    "format": "アンサンブル",
+    "series": [
+      "ポポロクロイス物語"
+    ],
+    "performers": [
+      "MusicaCrois"
+    ],
+    "performances": [
+      {
+        "date": "2026-11-22",
+        "venue": "府中の森芸術劇場 ウィーンホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.youtube.com/channel/UCDfME3b45sh5XhUXrAKrwaw/about",
+    "notes": "「ポポロクロイス物語」シリーズの曲を演奏する合唱団の演奏会。",
+    "updated_at": "2026-12-05"
+  },
+  {
     "id": "2026-brass-exceed-tokyo-game-music-on-brass",
     "title": "GAME MUSIC on BRASS ～遥かなる冒険の世界へ～",
     "franchise": "複数作品",
@@ -2881,6 +3793,26 @@
     ],
     "url": "https://koganei-civic-center.jp/calendar/2026/11/074341.html",
     "notes": "終演16:00予定。",
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-iwadare-noriyuki-game-music-world-part1",
+    "title": "岩垂徳行のゲームミュージックの世界（第一部）",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "series": [
+      "岩垂徳行作品"
+    ],
+    "performances": [
+      {
+        "date": "2026-11-23",
+        "start": "13:00",
+        "venue": "海田悠写真事務所",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.shaunoisomura.com/event-details/iwadarenoriyukinogemumyujikkunosekai-daiichibu",
+    "notes": "13:45終了予定。",
     "updated_at": "2026-12-05"
   },
   {
@@ -2939,6 +3871,32 @@
     "url": "https://eplus.jp/sugimania-dragonquest/",
     "ticket_url": "https://eplus.jp/sugimania-dragonquest/",
     "notes": "主催：WOWOWプラス。",
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-sonic-music-experience-osaka",
+    "title": "SONIC MUSIC EXPERIENCE 大阪公演",
+    "franchise": "ソニック",
+    "format": "バンド",
+    "series": [
+      "ソニック・ザ・ヘッジホッグ"
+    ],
+    "performers": [
+      "Sonic Adventure Music Experience（瀬上純）",
+      "Tomoya Ohtani（DJ SET）"
+    ],
+    "performances": [
+      {
+        "date": "2026-12-04",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "大阪・バナナホール",
+        "prefecture": "大阪府"
+      }
+    ],
+    "url": "https://dengekionline.com/article/202610/90809",
+    "ticket_url": "https://eplus.jp/sonic-music-experience/",
+    "notes": "バンド演奏とDJセットによるライブ。",
     "updated_at": "2026-12-05"
   },
   {
@@ -3001,6 +3959,30 @@
     "updated_at": "2026-12-05"
   },
   {
+    "id": "2026-sangokushi-40th-concert",
+    "title": "「三國志」40周年記念コンサート ～シブサワ・コウ45周年のしらべ～",
+    "franchise": "三國志",
+    "format": "オーケストラ",
+    "series": [
+      "三國志"
+    ],
+    "performers": [
+      "志村健一（指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2026-12-12",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "KT Zepp Yokohama",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "url": "https://www.gamecity.ne.jp/sangokushi40th/jp/concert/",
+    "notes": "無料招待制（抽選、応募受付は2026年8月31日で終了）。オンライン同時配信あり。",
+    "updated_at": "2026-12-05"
+  },
+  {
     "id": "2026-nagoya-phil-winter-casual-dq11",
     "title": "名古屋フィルハーモニー交響楽団 ウィンター・カジュアル・コンサート 交響組曲「ドラゴンクエストXI」過ぎ去りし時を求めて",
     "franchise": "ドラゴンクエスト",
@@ -3057,6 +4039,61 @@
     "url": "http://sugimania.com/concert.html",
     "ticket_url": "https://hirokyo.or.jp/concert/ticket",
     "notes": "主催：公益社団法人広島交響楽協会／中国新聞社。",
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-lapis-dream-15th",
+    "title": "ラピスドリームオーケストラ 第15回定期演奏会",
+    "franchise": "オクトパストラベラー",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "OCTOPATH TRAVELER",
+      "OCTOPATH TRAVELER II"
+    ],
+    "performers": [
+      "ラピスドリームオーケストラ",
+      "佐々木宏（指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2026-12-27",
+        "open": "13:30",
+        "start": "14:30",
+        "venue": "京都コンサートホール 大ホール",
+        "prefecture": "京都府"
+      }
+    ],
+    "url": "https://www.lapisdream.org/?page_id=46",
+    "notes": "入場無料・全席指定、要事前申込。",
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-toyama-tps-1st",
+    "title": "Toyama Play a game Sounds orchestra 第1回演奏会 ～To Press Start～",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "妖怪ウォッチ",
+      "ポケットモンスター ダイヤモンド・パール",
+      "すれちがい伝説",
+      "モンスターハンター"
+    ],
+    "performers": [
+      "Toyama Play a game Sounds orchestra"
+    ],
+    "performances": [
+      {
+        "date": "2026-12-27",
+        "open": "12:30",
+        "start": "13:00",
+        "venue": "新川文化ホール",
+        "prefecture": "富山県"
+      }
+    ],
+    "url": "https://toyama-tps.com/index.html",
+    "notes": "チケットはteketで販売予定（teketのサービス停止に伴い、販売再開は公式の続報を確認）。",
     "updated_at": "2026-12-05"
   },
   {
@@ -3839,6 +4876,34 @@
     "url": "https://www.jp.square-enix.com/music/sem/page/distant_worlds/eternal/",
     "ticket_url": "https://store.jp.square-enix.com/estore/pages/sp_distant_worlds_eternal.aspx",
     "notes": "FF40周年記念ワールドツアーの日本公演。日曜公演（3/21・3/28）の時刻は公式サイトでは11:00開場／12:00開演だが、12:00開場／13:00開演とする報道もある。",
+    "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2027-tmso-special-dq9",
+    "title": "都響スペシャル「ドラゴンクエストの世界」ドラゴンクエストIX 星空の守り人",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
+    "works": [
+      "ドラゴンクエストIX"
+    ],
+    "series": [
+      "ドラゴンクエストIX"
+    ],
+    "performers": [
+      "大井剛史（指揮）",
+      "東京都交響楽団"
+    ],
+    "performances": [
+      {
+        "date": "2027-04-02",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "ミューザ川崎シンフォニーホール",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "url": "https://www.tmso.or.jp/j/concert/detail/detail.php?id=4249",
+    "notes": "一般発売は2026年12月16日。",
     "updated_at": "2026-12-05"
   },
   {
