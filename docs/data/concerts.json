@@ -1162,6 +1162,36 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2024-nippon-ichi-30th-concert",
+    "title": "日本一ソフトウェア30周年記念コンサート",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "series": [
+      "魔界戦記ディスガイア",
+      "魔女ノ旅団",
+      "マール王国の人形姫",
+      "夜廻",
+      "MAD RAT DEAD",
+      "嘘つき姫と盲目王子"
+    ],
+    "performers": [
+      "坂本和彦（指揮）",
+      "G・Dream21 レディースオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2024-06-23",
+        "open": "16:00",
+        "start": "17:00",
+        "venue": "銀座ブロッサム 中央会館",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://dengekionline.com/article/202405/6030",
+    "notes": "日本一ソフトウェア作品の楽曲を演奏。佐藤天平作曲の楽曲が中心。",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "2024-gunkyo-dq11-fujioka",
     "title": "藤岡市制施行70周年記念事業 シンフォニックコンサート 交響組曲「ドラゴンクエストXI」過ぎ去りし時を求めて",
     "franchise": "ドラゴンクエスト",
@@ -1219,6 +1249,33 @@
     ],
     "url": "https://playerspt.jimdofree.com/%E6%BC%94%E5%A5%8F%E4%BC%9A%E6%83%85%E5%A0%B1/",
     "notes": "第2部はモンスターハンター特集。",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-medieval-game-fantasy",
+    "title": "メディェヴァル･ゲーム･ファンタジー",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "series": [
+      "スペースハリアー",
+      "アウトラン",
+      "ファンタジーゾーン",
+      "世界樹の迷宮"
+    ],
+    "performers": [
+      "坂本卓也（ヴィエール、バロックヴァイオリン）"
+    ],
+    "performances": [
+      {
+        "date": "2024-07-05",
+        "open": "18:30",
+        "start": "19:00",
+        "venue": "かつしかシンフォニーヒルズ アイリスホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.concertsquare.jp/blog/2024/2024051530.html",
+    "notes": "中世・ルネサンス期の古楽器でゲーム音楽を演奏するチャリティーコンサート。収益の一部をゲーム保存協会に寄付。",
     "updated_at": "2026-12-06"
   },
   {
@@ -1650,6 +1707,52 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2024-granblue-fantasy-orchestra-symphony-in-blue",
+    "title": "GRANBLUE FANTASY ORCHESTRA -SYMPHONY IN BLUE-",
+    "franchise": "グランブルーファンタジー",
+    "format": "オーケストラ",
+    "series": [
+      "グランブルーファンタジー"
+    ],
+    "performers": [
+      "栗田博文（指揮）",
+      "東京フィルハーモニー交響楽団"
+    ],
+    "performances": [
+      {
+        "date": "2024-09-21",
+        "open": "10:30",
+        "start": "12:00",
+        "venue": "東京ガーデンシアター",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2024-09-21",
+        "open": "17:00",
+        "start": "18:30",
+        "venue": "東京ガーデンシアター",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2024-09-22",
+        "open": "10:30",
+        "start": "12:00",
+        "venue": "東京ガーデンシアター",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2024-09-22",
+        "open": "17:00",
+        "start": "18:30",
+        "venue": "東京ガーデンシアター",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.famitsu.com/article/202406/6824",
+    "notes": "『グランブルーファンタジー』10周年記念のオーケストラコンサート（8年ぶり2度目）。各日、昼・夜の2回公演。",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "2024-cityphil-dq10-koto",
     "title": "東京シティ・フィルのドラゴンクエスト すぎやまこういち 交響組曲「ドラゴンクエストⅩ」目覚めし五つの種族",
     "franchise": "ドラゴンクエスト",
@@ -1678,6 +1781,47 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2024-pianoschlacht-iv-tokyo",
+    "title": "Pianoschlacht IV mit Kammermusik 〜浜渦正志作品集〜 東京公演",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "performers": [
+      "ベンヤミン・ヌス（ピアノ）",
+      "室屋光一郎（ヴァイオリン）",
+      "結城貴弘（チェロ）"
+    ],
+    "performances": [
+      {
+        "date": "2024-09-23",
+        "start": "17:00",
+        "venue": "サントリーホール ブルーローズ（小ホール）",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.suntory.com/culture-sports/suntoryhall/schedule/detail/20240923_S_3.html",
+    "notes": "作曲家・浜渦正志の作品によるピアノトリオコンサート（公開収録）。",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-windboys-concert-tokyo",
+    "title": "能登復興支援のための「ウインドボーイズ！」コンサートin東京",
+    "franchise": "ウインドボーイズ！",
+    "format": "吹奏楽",
+    "amateur": true,
+    "performers": [
+      "Arc-hive Philharmonic Winds"
+    ],
+    "performances": [
+      {
+        "date": "2024-09-23",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://dengekionline.com/article/202408/16278",
+    "notes": "石川県の高校吹奏楽部を舞台にしたゲーム『ウインドボーイズ！』の楽曲による、能登復興支援のチャリティーコンサート。武蔵野市で開催。",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "2024-cityphil-dq10-mito",
     "title": "東京シティ・フィルのドラゴンクエスト すぎやまこういち 交響組曲「ドラゴンクエストⅩ」目覚めし五つの種族",
     "franchise": "ドラゴンクエスト",
@@ -1703,6 +1847,34 @@
     ],
     "url": "http://sugimania.com/concert/2024.html",
     "notes": "曲目：すぎやまこういち／交響組曲「ドラゴンクエストⅩ」目覚めし五つの種族。主催：一般社団法人東京シティ・フィルハーモニック管弦楽団。",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-uematsu-con-tiki-show",
+    "title": "植松伸夫 con TIKI SHOW 2024",
+    "franchise": "ファイナルファンタジー",
+    "format": "バンド",
+    "series": [
+      "ファイナルファンタジー シリーズ"
+    ],
+    "performers": [
+      "植松伸夫",
+      "植松伸夫 con TIKI"
+    ],
+    "performances": [
+      {
+        "date": "2024-10-05",
+        "venue": "大手町三井ホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2024-10-06",
+        "venue": "大手町三井ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://gamebiz.jp/news/391049",
+    "notes": "植松伸夫のソロ演奏、5人編成バンド「con TIKI」の演奏、朗読ライブ「アカリガタリ」の3部構成。",
     "updated_at": "2026-12-06"
   },
   {
@@ -1950,6 +2122,35 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2024-another-eden-concert-records-for-a-forged-future",
+    "title": "アナザーエデン コンサート2024『Records for a Forged Future』",
+    "franchise": "アナザーエデン",
+    "format": "バンド",
+    "series": [
+      "アナザーエデン 時空を超える猫"
+    ],
+    "performers": [
+      "ホシノオトシモノ",
+      "小寺可南子",
+      "吾龍",
+      "園崎未恵",
+      "香里有佐",
+      "MoeMi",
+      "内山昂輝（朗読）",
+      "米澤円（朗読）"
+    ],
+    "performances": [
+      {
+        "date": "2024-10-27",
+        "venue": "なかのZERO 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.inside-games.jp/article/2024/10/29/160933.html",
+    "notes": "公式バンドによる生演奏と朗読劇を組み合わせた公演。昼・夜の2回公演。",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "2024-atlas-phil-6th",
     "title": "フィルハーモニア・アンサンブル・アトラース 第6回定期演奏会",
     "franchise": "複数作品",
@@ -2118,6 +2319,56 @@
     ],
     "url": "https://njbp.org/concert/live14/",
     "notes": "「イース」（初代）の楽曲を演奏する2回シリーズの前編。",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-genso-suikoden-acoustic-live",
+    "title": "幻想水滸伝 Acoustic Live 〜古楽器の調べ〜",
+    "franchise": "幻想水滸伝",
+    "format": "アンサンブル",
+    "series": [
+      "幻想水滸伝",
+      "幻想水滸伝II"
+    ],
+    "performers": [
+      "MUSICエンジン",
+      "カテリーナ古楽合奏団"
+    ],
+    "performances": [
+      {
+        "date": "2024-12-14",
+        "venue": "スパイラルホール（スパイラル3F）",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.4gamer.net/games/659/G065911/20241217041/",
+    "notes": "『幻想水滸伝 I&II HDリマスター』の楽曲を、古楽器とクラシック楽器で演奏。昼・夜の2回公演。主催：MUSICエンジン。",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-brass-exceed-tokyo-game-music-on-brass-granship",
+    "title": "GAME MUSIC on BRASS in グランシップ ～吹奏楽で楽しむ名作ゲーム音楽～",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "series": [
+      "ドラゴンクエスト",
+      "ファイナルファンタジー"
+    ],
+    "performers": [
+      "ブラスエクシードトウキョウ",
+      "大滝実（指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2024-12-14",
+        "open": "14:15",
+        "start": "15:00",
+        "venue": "コンベンションアーツセンター（グランシップ）大ホール",
+        "prefecture": "静岡県"
+      }
+    ],
+    "url": "https://www.concertsquare.jp/blog/2024/2024112311.html",
+    "notes": "主催：公益財団法人静岡県文化財団・グランシップ。",
     "updated_at": "2026-12-06"
   },
   {
