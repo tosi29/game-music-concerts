@@ -10716,6 +10716,31 @@
     "updated_at": "2026-12-05"
   },
   {
+    "id": "2026-shinepost-orchestra-live",
+    "title": "シャインポスト Orchestra LIVE",
+    "franchise": "シャインポスト",
+    "format": "歌唱",
+    "series": [
+      "シャインポスト"
+    ],
+    "performers": [
+      "鈴木杏奈",
+      "熊沢世莉奈",
+      "白河みずな",
+      "木戸衣吹"
+    ],
+    "performances": [
+      {
+        "date": "2026-06-06",
+        "venue": "大田区民ホール アプリコ 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://news.denfaminicogamer.jp/news/2603262x",
+    "notes": "『シャインポスト』初のオーケストラコンサート。「LAUGH DiAMOND」の4人が出演。",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "2026-osaka-phil-dq7-kawachinagano",
     "title": "ドラゴンクエスト スペシャルコンサート 交響組曲「ドラゴンクエストⅦ」エデンの戦士たち",
     "franchise": "ドラゴンクエスト",
@@ -12342,6 +12367,28 @@
     "updated_at": "2026-12-05"
   },
   {
+    "id": "2026-ksl-live-world",
+    "title": "KSL Live World 2026",
+    "franchise": "Key作品",
+    "format": "歌唱",
+    "performers": [
+      "ASCA",
+      "大原ゆい子",
+      "鈴木このみ",
+      "fhána"
+    ],
+    "performances": [
+      {
+        "date": "2026-09-26",
+        "venue": "豊洲PIT",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://koubo.jp/article/52135",
+    "notes": "ゲームブランド「Key」のレーベル Key Sounds Label のアーティストによるライブ。",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "2026-falcom-jdk-band-live-osaka",
     "title": "Falcom jdk BAND LIVE 2026 OSAKA",
     "franchise": "イース・軌跡（ファルコム）",
@@ -13667,6 +13714,43 @@
     "updated_at": "2026-12-05"
   },
   {
+    "id": "2027-popn-music-artist-daiparty",
+    "title": "pop'n music アーティスト大パーティー！",
+    "franchise": "pop'n music",
+    "format": "歌唱",
+    "series": [
+      "pop'n music"
+    ],
+    "performers": [
+      "PON",
+      "wac",
+      "Des-ROW",
+      "村井聖夜",
+      "TOMOSUKE",
+      "猫叉Master",
+      "劇団レコード",
+      "dj TAKA",
+      "DJ YOSHITAKA",
+      "Sota Fujimori",
+      "L.E.D.",
+      "kors k",
+      "Ryu☆",
+      "Sana",
+      "NU-KO",
+      "mami"
+    ],
+    "performances": [
+      {
+        "date": "2027-01-23",
+        "venue": "立川ステージガーデン",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.enjoytokyo.jp/event/2092136/",
+    "notes": "音楽ゲーム『pop'n music』の楽曲を手がけてきたアーティストが集まるライブ。",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "2027-witcher-in-concert",
     "title": "「ウィッチャー」IN コンサート",
     "franchise": "ウィッチャー",
@@ -14195,6 +14279,37 @@
     "ticket_url": "https://store.jp.square-enix.com/estore/pages/sp_distant_worlds_eternal.aspx",
     "notes": "FF40周年記念ワールドツアーの日本公演。日曜公演（3/21・3/28）の時刻は公式サイトでは11:00開場／12:00開演だが、12:00開場／13:00開演とする報道もある。",
     "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2027-shinycolors-orchestra-concert-radiant-chord",
+    "title": "THE IDOLM@STER SHINY COLORS ORCHESTRA CONCERT -Radiant Chord-",
+    "franchise": "アイドルマスター",
+    "format": "オーケストラ",
+    "works": [
+      "アイドルマスター シャイニーカラーズ"
+    ],
+    "series": [
+      "アイドルマスター シャイニーカラーズ"
+    ],
+    "performances": [
+      {
+        "date": "2027-03-22",
+        "open": "12:00",
+        "start": "13:00",
+        "venue": "パシフィコ横浜 国立大ホール",
+        "prefecture": "神奈川県"
+      },
+      {
+        "date": "2027-03-22",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "パシフィコ横浜 国立大ホール",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "url": "https://www.famitsu.com/article/202609/89236",
+    "notes": "『アイドルマスター シャイニーカラーズ』初の単独オーケストラコンサート。昼夜2公演。",
+    "updated_at": "2026-12-06"
   },
   {
     "id": "2027-tmso-special-dq9",
