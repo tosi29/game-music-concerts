@@ -42,7 +42,6 @@
 - [ ] Falcom jdk BAND LIVE 2027 TOKYO（2027/1/17）：会場と時刻の情報源がイープラスだけ（`2027-falcom-jdk-band-live-tokyo`）
 - [ ] 東吹 meets ドラゴンクエスト（2025/1・5月の4公演）：日付・会場の情報源がぶらあぼのコンサート検索だけ。公式の案内ページは消えている（`2025-tousui-meets-dq`）
 - [ ] プロ／アマの根拠が弱い：2 Dimension Ensemble（`2025-2-dimension-ensemble-concert`、アマと判断）、Game Musica Jake（`2025-game-musica-jake-vol16`、不明のため省略）、洗足ゲーム音楽ブラス（`2025-senzoku-gmb-7th`、音大の在学生・卒業生による有志団体。アマと判断）
-- [ ] 新日本BGMフィルハーモニー管弦楽団（NJBP）：既存データでは `amateur: true` だが、公式サイトでは「日本初のゲーム音楽プロオーケストラ」と名乗っている。NJBP の全エントリでどちらかに揃える
 - [ ] THE MUSIC MAGES 8th STAGE（2022/12/18）：エレクトーンの有志団体とみてアマ・アンサンブルで掲載している（`2022-the-music-mages-8th`）
 - [ ] NHK音楽祭2022 特別公演（2022/10/19）：ドラゴンクエストの曲目（どのナンバリングか）を確認できず、`works` を省いている（`2022-nhk-music-festival-tmso-dq`）
 
