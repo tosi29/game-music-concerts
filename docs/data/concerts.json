@@ -1411,6 +1411,30 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2024-lightflyer-studio-10th-fes",
+    "title": "ライトフライヤースタジオ10周年記念フェス",
+    "franchise": "複数作品",
+    "format": "歌唱",
+    "series": [
+      "アナザーエデン 時空を超える猫",
+      "消滅都市",
+      "ヘブンバーンズレッド"
+    ],
+    "performers": [
+      "She is Legend（XAI、鈴木このみ）"
+    ],
+    "performances": [
+      {
+        "date": "2024-06-01",
+        "venue": "ベルサール秋葉原",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://dengekionline.com/article/202406/6982",
+    "notes": "WFS設立10周年記念イベント内の音楽ライブ。『アナザーエデン』『消滅都市』『ヘブンバーンズレッド』の3部構成。",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "2024-osaka-phil-dq5-kawachinagano",
     "title": "ドラゴンクエスト スペシャルコンサート 交響組曲「ドラゴンクエストⅤ」天空の花嫁",
     "franchise": "ドラゴンクエスト",
@@ -1678,6 +1702,27 @@
     ],
     "url": "https://dengekionline.com/article/202407/10953",
     "notes": "ゲーム音楽専門の吹奏楽団によるアンサンブル演奏会。入場無料（事前申込制）。",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-ridge-racer-night",
+    "title": "RIDGE RACER NIGHT 2024",
+    "franchise": "リッジレーサー",
+    "format": "DJ",
+    "series": [
+      "リッジレーサー"
+    ],
+    "performances": [
+      {
+        "date": "2024-07-07",
+        "open": "12:30",
+        "start": "14:00",
+        "venue": "WOMBLIVE",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.famitsu.com/article/202407/12153",
+    "notes": "『リッジレーサー』30周年記念のDJイベント。シリーズのコンポーザーらが出演。",
     "updated_at": "2026-12-06"
   },
   {
@@ -2859,6 +2904,31 @@
     ],
     "url": "http://sugimania.com/concert/2024.html",
     "notes": "公演名はそれぞれ「山形交響楽団『ドラゴンクエストの世界』in由利本荘」「同 in一関」。主催：AKT秋田テレビ・ニイタカプラス（由利本荘）、めんこいテレビ・ニイタカプラス（一関）。",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-amusement-music-fes",
+    "title": "AMUSEMENT MUSIC FES 2024",
+    "franchise": "複数作品",
+    "format": "歌唱",
+    "performers": [
+      "豊田萌絵",
+      "河上英里子",
+      "小田果林",
+      "高槻みゆう",
+      "ビートまりお",
+      "まろん",
+      "MASAKI（ZUNTATA）"
+    ],
+    "performances": [
+      {
+        "date": "2024-11-16",
+        "venue": "東京ビッグサイト 東5・6ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://game.watch.impress.co.jp/docs/news/1627899.html",
+    "notes": "アミューズメント エキスポ 2024 内の音楽ゲームライブ。コナミアミューズメント、セガ フェイブ、タイトー、バンダイナムコの楽曲が競演。",
     "updated_at": "2026-12-06"
   },
   {
@@ -8943,6 +9013,40 @@
     "url": "https://www.dragonquest.jp/news/detail/4180/",
     "notes": "公演名はそれぞれ「山形交響楽団『ドラゴンクエストの世界』in大舘」「同 in盛岡」。",
     "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-ridge-racer-night-2025",
+    "title": "RIDGE RACER NIGHT 2025",
+    "franchise": "リッジレーサー",
+    "format": "DJ",
+    "works": [
+      "レイブレーサー"
+    ],
+    "series": [
+      "レイブレーサー"
+    ],
+    "performers": [
+      "Sampling Masters MEGA",
+      "AYA",
+      "sanodg",
+      "J99",
+      "大久保博",
+      "三宅優",
+      "渡辺量",
+      "岡田翔"
+    ],
+    "performances": [
+      {
+        "date": "2026-02-21",
+        "open": "12:30",
+        "start": "14:30",
+        "venue": "T2 SHINJUKU",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.famitsu.com/article/202510/54671",
+    "notes": "アーケード版『レイブレーサー』30周年を記念したDJイベント。18歳以上限定、オールスタンディング。",
+    "updated_at": "2026-12-06"
   },
   {
     "id": "2026-players-party-ensemble",
