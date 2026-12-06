@@ -12,7 +12,8 @@
   --f2: #0f766e; /* アンサンブル */
   --f3: #7e22ce; /* ピアノ */
   --f4: #be185d; /* バンド */
-  --f5: #4d7c0f; /* DJ */
+  --f5: #a16207; /* 歌唱 */
+  --f6: #4d7c0f; /* DJ */
   color-scheme: light dark;
 }
 
@@ -31,7 +32,8 @@
     --f2: #2dd4bf;
     --f3: #c084fc;
     --f4: #f472b6;
-    --f5: #a3e635;
+    --f5: #facc15;
+    --f6: #a3e635;
   }
 }
 
@@ -192,6 +194,7 @@ a { color: var(--accent); }
 
 .f-0 { color: var(--f0); } .f-1 { color: var(--f1); } .f-2 { color: var(--f2); }
 .f-3 { color: var(--f3); } .f-4 { color: var(--f4); } .f-5 { color: var(--f5); }
+.f-6 { color: var(--f6); }
 .is-past .r-format { color: var(--past); }
 
 .detail { padding: 4px 14px 14px calc(9.5em + 26px); font-size: 0.85rem; }

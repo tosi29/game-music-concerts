@@ -3,7 +3,7 @@
 
   const DATA_URL = 'data/concerts.json';
   const WEEKDAYS = ['日', '月', '火', '水', '木', '金', '土'];
-  const FORMATS = ['オーケストラ', '吹奏楽', 'アンサンブル', 'ピアノ', 'バンド', 'DJ'];
+  const FORMATS = ['オーケストラ', '吹奏楽', 'アンサンブル', 'ピアノ', 'バンド', '歌唱', 'DJ'];
   const MULTI = '複数作品';
   const ORGANIZERS = ['プロ・公式', 'アマチュア'];
   const OTHER_WORK = 'シリーズ全般・その他';

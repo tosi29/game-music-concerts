@@ -62,12 +62,12 @@
   - 情報自体が見つからない：リリア・ゲームミュージック・セレクション vol.2（2/3）、SGMFes.2024（3/10）、シンフォニック・ゲーム・ミュージック・コンサート feat. Kenji Hiramatsu（5/3）、橘麻美×白夜極光3周年記念コンサート（5/27）、PWHサマーコンサート2024（6/30）、OMORIコンサート in 仙台（7/27）、MUSICエンジン 第12回（9/7、公式サイトがボット確認で読めない）、GAME ECHO サマーコンサート2024（9/8、団体は teket で告知している）、ポケすいBBジョウト（9/21）、モント・トレーネン・フィルハルモニカー（10/13）、DK ORCHESTRA（10/26）、西美濃八十八人衆（11/1）、ガイア吹奏楽団 第4回（11/17）、AWF吹奏楽団 第四回（11/30）、Star Dust Strings Orchestra 4th（12/21）、鷲と獅子と鹿の音楽会（12/21）、スターデューバレー公式コンサート日本公演（2024年予定、日付不明）
   - ゲーム音楽の公演か確認できない：劇Bang!!JAPAN 2024（5/6、江戸川区総合文化センター）、ブラスエクシードトウキョウ 第23回（4/30、めぐろパーシモンホール）
   - 未調査：沖縄ゲームタクト（2024/3、提供されたリスト外）、TKWO「ドラゴンクエスト」の年末公演（2024年、掲載済みの4公演以外）
+- [ ] 歌唱・DJ系として掲載を見送っていたもの（2026-12 に掲載する方針に決定。日付・会場を確認して追加する）
+  - 2024年：She is Legend（1/21）、ガスト30周年記念プレミアムライブ（1/14）、HEAVEN BURNS RED LIVE 2024（2/12）、トワツガイコンサート2024（5/11・12）、She is Legend「We are 春眠旅団」Zeppツアー（5〜6月）、ときめきメモリアル 30th LIVE（5/18）、PERSONA LIVETOUR 2024（5/31〜）、ライトフライヤースタジオ10周年記念フェス（6/1）、薄桜鬼 紫蘭管弦宴（6/8）、RIDGE RACER NIGHT 2024（7/7）、パワフルプロ野球30周年記念コンサート（10/14）、STEINS;GATE 15th LIVE（10/27）、AMUSEMENT MUSIC FES 2024（11/16）
+  - 2025年以降：HEAVEN BURNS RED LIVE 2025（2/12）、GUILTY GEAR -STRIVE- MUSIC LIVE、CHUNITHM 10周年ライブ、AMUSEMENT MUSIC FES 2025、避弾祭、GAME MUSIC CROSSING TOKYO、ブルアカみゅーじっく 3D LIVE、ブルアカDJふぇす、SEGA MUSIC GAMES DJ LIVE、WHITE ALBUM2 Live Fes、KSL Live World、小寺可南子 20th ワンマンライブ、maimai でらっくす MUSiC LiVE、pop'n music 単独ライブ、シャインポスト Orchestra LIVE、シャニマス ORCHESTRA CONCERT、Get Our MIRAI!!!!!!!!!!!!!!
+  - ゲーム発のアイドル・声優ユニットのライブに当たるものは、確認したうえで載せない（AGENTS.md の掲載範囲）
 
 ## 方針を決めていないもの
 
-- [ ] 歌唱・DJ系のライブを載せるか。今は外しているもの：She is Legend、HEAVEN BURNS RED LIVE、ときめきメモリアル 30th ANNIVERSARY LIVE、GUILTY GEAR -STRIVE- MUSIC LIVE、CHUNITHM 10周年ライブ、AMUSEMENT MUSIC FES 2025、避弾祭、GAME MUSIC CROSSING TOKYO、ブルアカみゅーじっく 3D LIVE、ブルアカDJふぇす、SEGA MUSIC GAMES DJ LIVE、RIDGE RACER NIGHT、WHITE ALBUM2 Live Fes、KSL Live World、小寺可南子 20th ワンマンライブ、maimai でらっくす MUSiC LiVE、pop'n music 単独ライブ、シャインポスト Orchestra LIVE、シャニマス ORCHESTRA CONCERT、Get Our MIRAI!!!!!!!!!!!!!!
-  - 2024年分で外しているもの：ガスト30周年記念プレミアムライブ（1/14）、HEAVEN BURNS RED LIVE 2024・2025、She is Legend「We are 春眠旅団」Zeppツアー（5〜6月）、トワツガイコンサート2024（5/11・12）、ときめきメモリアル 30th LIVE（5/18）、PERSONA LIVETOUR 2024（5/31〜）、ライトフライヤースタジオ10周年記念フェス（6/1）、薄桜鬼 紫蘭管弦宴（6/8）、パワフルプロ野球30周年記念コンサート（10/14）、STEINS;GATE 15th LIVE（10/27）、AMUSEMENT MUSIC FES 2024（11/16）
-  - 一方で、セカイシンフォニーとゼンレスゾーンゼロのDJライブ、AMUSEMENT MUSIC FES 2026（DJ・歌唱中心で2025年と同じ形式）は掲載している。線引きがあいまいなので、どちらかに揃えたい
-  - 合唱団の演奏会（Chor Crystal Mana）は、声優・アーティストのライブとは別と考えて掲載している
 - [ ] JAGMO：公式サイトのドメインが別の会社のサイトに転送されており、活動しているか不明
 - [ ] コンサート以外の形の公演を載せるか：バレエ・ドラゴンクエスト（2025/8/23・24、都響の生演奏）、メタファー：リファンタジオ リーディングライブステージ（2025/11/15・16、朗読と生演奏）、ジャズフェス内の出演枠（ペルソナ5 スペシャル・ビッグバンド、MONTREUX JAZZ FESTIVAL JAPAN 2025、12/7）、競馬場のステージイベント（NJBP、2025/7/27）、トークライブ（ピコから生演奏まで ゲーム音楽語りまSHOW！3、2025/3/22）、バレエ・ドラゴンクエスト（2024/1/6 フェニーチェ堺、1/14 やまぎん県民ホール）、LIVE A LIVE 30周年大感謝祭（2024/8/25、トークと演奏）、ゲームイベント内のステージ（Nintendo Live 2024 TOKYO、FINAL FANTASY XIV FAN FESTIVAL 2024 TOKYO のTHE PRIMALS公演、いずれも2024/1）
