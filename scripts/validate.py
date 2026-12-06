@@ -24,7 +24,7 @@ FORMATS = {"オーケストラ", "吹奏楽", "アンサンブル", "ピアノ",
 REQUIRED = ["id", "title", "franchise", "format", "performances", "url"]
 KEYS = {"id", "title", "franchise", "format", "amateur", "works", "series", "performers",
         "performances", "url", "ticket_url", "notes", "updated_at"}
-PERF_KEYS = {"date", "open", "start", "venue", "prefecture", "works"}
+PERF_KEYS = {"date", "open", "start", "venue", "prefecture", "works", "source"}
 # notes は閲覧者向け。作業メモらしい言い回しを警告する
 MEMO_WORDS = ["担当", "要判断", "確認時", "重複の可能性", "確認できず", "確認できた", "未掲載", "エージェント"]
 
@@ -116,6 +116,8 @@ def main():
             if (d, p.get("start", "")) < prev:
                 warn(f"{ptag}: 日程が日付・開演時刻の順に並んでいない")
             prev = (d, p.get("start", "")) if d else prev
+            if p.get("source") and not re.match(r"https?://", p["source"]):
+                err(f"{ptag}: source が http(s) で始まっていない")
             for k in ("open", "start"):
                 if k in p and not re.fullmatch(r"\d{1,2}:\d{2}", str(p[k])):
                     err(f"{ptag}: {k} は HH:MM にする")
