@@ -1699,6 +1699,26 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2024-cosmosky-11th",
+    "title": "コスモスカイオーケストラ 第11回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "performers": [
+      "コスモスカイオーケストラ",
+      "Voces Tokyo（合唱）"
+    ],
+    "performances": [
+      {
+        "date": "2024-08-31",
+        "venue": "さいたま市文化センター 大ホール",
+        "prefecture": "埼玉県"
+      }
+    ],
+    "url": "https://cosmosky.jp/history",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "2024-little-jack-19th",
     "title": "リトルジャックオーケストラ 第19回定期演奏会 任天堂アラカルト",
     "franchise": "複数作品",
@@ -1883,6 +1903,36 @@
     ],
     "url": "https://www.famitsu.com/article/202406/6824",
     "notes": "『グランブルーファンタジー』10周年記念のオーケストラコンサート（8年ぶり2度目）。各日、昼・夜の2回公演。",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-the-primals-darkest-before-dawn",
+    "title": "THE PRIMALS Live in Japan - Darkest Before Dawn",
+    "franchise": "ファイナルファンタジー",
+    "format": "バンド",
+    "works": [
+      "ファイナルファンタジーXIV"
+    ],
+    "series": [
+      "ファイナルファンタジーXIV"
+    ],
+    "performers": [
+      "THE PRIMALS"
+    ],
+    "performances": [
+      {
+        "date": "2024-09-21",
+        "venue": "横浜アリーナ",
+        "prefecture": "神奈川県"
+      },
+      {
+        "date": "2024-09-22",
+        "venue": "横浜アリーナ",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "url": "https://game.watch.impress.co.jp/docs/kikaku/1625679.html",
+    "notes": "『ファイナルファンタジーXIV』の公式バンドによる単独ライブ。",
     "updated_at": "2026-12-06"
   },
   {
