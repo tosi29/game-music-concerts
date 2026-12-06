@@ -1,5 +1,31 @@
 [
   {
+    "id": "2024-ritter-der-musik-6th",
+    "title": "Ritter der Musik 第6回演奏会",
+    "franchise": "ファイアーエムブレム",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ファイアーエムブレム 風花雪月",
+      "ファイアーエムブレム無双 風花雪月"
+    ],
+    "performers": [
+      "Ritter der Musik"
+    ],
+    "performances": [
+      {
+        "date": "2024-01-20",
+        "open": "14:00",
+        "start": "15:00",
+        "venue": "所沢市民文化センターミューズ マーキーホール（中ホール）",
+        "prefecture": "埼玉県"
+      }
+    ],
+    "url": "https://rdmwebpage.sonnabakana.com/history.html",
+    "notes": "『ファイアーエムブレム 風花雪月』を中心に演奏。",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "2024-falcom-jdk-band-live",
     "title": "Falcom jdk BAND LIVE 2024",
     "franchise": "イース・軌跡（ファルコム）",
@@ -290,6 +316,40 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2024-njbp-planetarium-2",
+    "title": "プラネタリウムでゲーム音楽をⅡ チチェン・イッツァで星をみるひと",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "series": [
+      "太陽の神殿 -ASTEKA II-",
+      "イース",
+      "星をみるひと"
+    ],
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団（弦楽五重奏）"
+    ],
+    "performances": [
+      {
+        "date": "2024-02-11",
+        "open": "13:45",
+        "start": "14:00",
+        "venue": "板橋区立教育科学館 プラネタリウム",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2024-02-11",
+        "open": "17:45",
+        "start": "18:00",
+        "venue": "板橋区立教育科学館 プラネタリウム",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://njbp.org/concert/planetarium2/",
+    "notes": "プラネタリウムでの弦楽五重奏による公演。2回公演。",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "2024-13sentinels-orchestra-concert-restart",
     "title": "十三機兵防衛圏オーケストラコンサート2024 -ReSTART-",
     "franchise": "十三機兵防衛圏",
@@ -343,6 +403,31 @@
     ],
     "url": "http://sugimania.com/concert/2024.html",
     "notes": "曲目：すぎやまこういち／交響組曲「ドラゴンクエスト」Ⅰ～Ⅲベストセレクション。主催：一般社団法人東京シティ・フィルハーモニック管弦楽団。",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-njbp-narikiyo-trio-2",
+    "title": "ナリキヨトリオ×新日本BGMフィル ゲーム音楽の競演vol.2 星とダイヤモンド",
+    "franchise": "星をみるひと",
+    "format": "アンサンブル",
+    "amateur": true,
+    "series": [
+      "星をみるひと"
+    ],
+    "performers": [
+      "トリオ・ダンシュ（ナリキヨトリオ）",
+      "新日本BGMフィルハーモニー管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2024-02-25",
+        "open": "14:00",
+        "start": "14:30",
+        "venue": "立川サロンスタジオFIX",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://njbp.org/concert/narikiyo2/",
     "updated_at": "2026-12-06"
   },
   {
@@ -929,6 +1014,36 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2024-njbp-arcade-archives-10th",
+    "title": "アーケードアーカイブス10周年記念イベント",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "テラクレスタ",
+      "グラディウス",
+      "源平討魔伝",
+      "魂斗羅",
+      "忍者龍剣伝",
+      "ワルキューレの伝説"
+    ],
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2024-05-18",
+        "open": "15:00",
+        "start": "16:00",
+        "venue": "二子玉川ライズホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://njbp.org/concert/akeaka10/",
+    "notes": "アーケードゲーム復刻シリーズ「アーケードアーカイブス」の10周年記念イベントでの演奏。入場無料。",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "2024-cityphil-dq3-suntory",
     "title": "東京シティ・フィルのドラゴンクエスト すぎやまこういち 交響組曲「ドラゴンクエストⅢ」そして伝説へ…",
     "franchise": "ドラゴンクエスト",
@@ -1481,6 +1596,32 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2024-njbp-live-13-okhotsk",
+    "title": "NJBP Live! #13 下丸子全曲演奏 オホーツクに聴ゆ",
+    "franchise": "北海道連鎖殺人 オホーツクに消ゆ",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "北海道連鎖殺人 オホーツクに消ゆ"
+    ],
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団",
+      "市原雄亮（指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2024-09-15",
+        "open": "18:30",
+        "start": "19:00",
+        "venue": "大田区民プラザ 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://njbp.org/concert/live13/",
+    "notes": "「北海道連鎖殺人 オホーツクに消ゆ」の楽曲を全曲演奏。",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "2024-yamakyo-dq11-niigata",
     "title": "壮大なオーケストラで聴く ドラゴンクエストの世界 すぎやまこういち 交響組曲「ドラゴンクエストXI」過ぎ去りし時を求めて",
     "franchise": "ドラゴンクエスト",
@@ -1565,6 +1706,125 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2024-shikashi-mp-13th",
+    "title": "ゲーム音楽吹奏楽団 しかしMPがたりない 第13回演奏会「MPのない音楽会13 今年も だいたい3時間SP〜！」",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "performers": [
+      "ゲーム音楽吹奏楽団 しかしMPがたりない"
+    ],
+    "series": [
+      "スーパーマリオブラザーズ",
+      "妖怪ウォッチ2",
+      "ニーア"
+    ],
+    "performances": [
+      {
+        "date": "2024-10-06",
+        "open": "13:00",
+        "start": "14:00",
+        "venue": "東北大学百周年記念会館 川内萩ホール",
+        "prefecture": "宮城県"
+      }
+    ],
+    "url": "https://lackofmp.com/about.html",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-tokyo-fantastic-brass-11th",
+    "title": "東京ファンタジックブラスバンド 第11回演奏会",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "performers": [
+      "東京ファンタジックブラスバンド"
+    ],
+    "series": [
+      "ライザのアトリエ",
+      "ゼルダの伝説 ティアーズ オブ ザ キングダム",
+      "ゼルダの伝説 ムジュラの仮面",
+      "聖剣伝説2",
+      "風のクロノア"
+    ],
+    "performances": [
+      {
+        "date": "2024-10-06",
+        "open": "12:00",
+        "start": "13:00",
+        "venue": "パルテノン多摩 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.famitsu.com/article/202408/14630",
+    "notes": "入場無料（事前申込制）。",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-ngms-10th",
+    "title": "名古屋ゲームミュージックストリングス 第10回演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "performers": [
+      "名古屋ゲームミュージックストリングス"
+    ],
+    "series": [
+      "大乱闘スマッシュブラザーズ",
+      "テイルズ オブ ゼスティリア",
+      "メグとばけもの",
+      "艦隊これくしょん -艦これ-",
+      "サクラ大戦",
+      "カービィのエアライド"
+    ],
+    "performances": [
+      {
+        "date": "2024-10-13",
+        "open": "13:15",
+        "start": "14:00",
+        "venue": "東海市芸術劇場 大ホール",
+        "prefecture": "愛知県"
+      }
+    ],
+    "url": "https://ngmstrings.org/concert/concert-info.html",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-autumn-leaf-19th",
+    "title": "オータムリーフ管弦楽団 第19回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "performers": [
+      "オータムリーフ管弦楽団"
+    ],
+    "series": [
+      "花咲ワークスプリング！",
+      "Quartett!",
+      "ユメミルクスリ",
+      "痕 ―きずあと―",
+      "白詰草話 ―Episode of the Clovers―",
+      "Summer Pockets REFLECTION BLUE",
+      "夏空カナタ",
+      "穢翼のユースティア",
+      "美少女万華鏡",
+      "さくら、もゆ。 -as the Night's, Reincarnation-",
+      "星空のメモリア"
+    ],
+    "performances": [
+      {
+        "date": "2024-10-13",
+        "open": "13:00",
+        "start": "13:30",
+        "venue": "大田区民ホール アプリコ 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://autumn-leaf.org/第19回定期演奏会/",
+    "notes": "PCゲームを中心とした楽曲を演奏。",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "2024-cityphil-dq1-2-suntory",
     "title": "東京シティ・フィルのドラゴンクエスト すぎやまこういち 交響組曲「ドラゴンクエストⅠ」、交響組曲「ドラゴンクエストⅡ」悪霊の神々",
     "franchise": "ドラゴンクエスト",
@@ -1628,6 +1888,86 @@
     ],
     "url": "http://sugimania.com/concert/2024.html",
     "notes": "曲目：すぎやまこういち：交響組曲「ドラゴンクエスト」より（各作品の交響組曲から選曲）。",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-njbp-planetarium-3",
+    "title": "プラネタリウムでゲーム音楽をⅢ チチェン・イッツァの栄光",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "series": [
+      "太陽の神殿 ～ASTEKA II～",
+      "イース",
+      "闘人魔境伝 ヘラクレスの栄光"
+    ],
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団（弦楽五重奏）"
+    ],
+    "performances": [
+      {
+        "date": "2024-10-19",
+        "open": "13:45",
+        "start": "14:00",
+        "venue": "板橋区立教育科学館 プラネタリウム",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2024-10-19",
+        "open": "17:45",
+        "start": "18:00",
+        "venue": "板橋区立教育科学館 プラネタリウム",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://njbp.org/concert/planetarium3/",
+    "notes": "プラネタリウムでの弦楽五重奏による公演。2回公演。",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-recette-amuze-10th",
+    "title": "ルセッタアミュゼ吹奏楽団 第10回定期演奏会",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "performers": [
+      "ルセッタアミュゼ吹奏楽団"
+    ],
+    "series": [
+      "スプラトゥーン3"
+    ],
+    "performances": [
+      {
+        "date": "2024-10-20",
+        "open": "14:30",
+        "start": "15:00",
+        "venue": "ウェスタ川越 大ホール",
+        "prefecture": "埼玉県"
+      }
+    ],
+    "url": "https://recette-amuze.jp/concert/10th_concert.html",
+    "notes": "アニメ・ゲーム音楽を演奏。ゲーム音楽は『スプラトゥーン3』のメドレーなど。",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-atlas-phil-6th",
+    "title": "フィルハーモニア・アンサンブル・アトラース 第6回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "performers": [
+      "フィルハーモニア・アンサンブル・アトラース"
+    ],
+    "performances": [
+      {
+        "date": "2024-11-04",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "なみきスクエア なみきホール",
+        "prefecture": "福岡県"
+      }
+    ],
+    "url": "https://atlas-phil.info/concertinfo/",
     "updated_at": "2026-12-06"
   },
   {
@@ -1752,6 +2092,32 @@
     ],
     "url": "http://sugimania.com/concert/2024.html",
     "notes": "主催：公益財団法人宮城県文化振興財団・tbc東北放送。",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-njbp-live-14-ys1-part1",
+    "title": "NJBP Live! #14 Ys I all in I（前編）",
+    "franchise": "イース・軌跡（ファルコム）",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "イース"
+    ],
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団",
+      "市原雄亮（指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2024-12-14",
+        "open": "18:30",
+        "start": "19:00",
+        "venue": "北とぴあ つつじホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://njbp.org/concert/live14/",
+    "notes": "「イース」（初代）の楽曲を演奏する2回シリーズの前編。",
     "updated_at": "2026-12-06"
   },
   {
