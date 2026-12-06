@@ -1311,6 +1311,9 @@
     "title": "バロン王立吹奏楽団",
     "franchise": "ファイナルファンタジー",
     "format": "吹奏楽",
+    "works": [
+      "ファイナルファンタジーIV"
+    ],
     "amateur": true,
     "series": [
       "ファイナルファンタジーIV"
@@ -1649,6 +1652,9 @@
     "title": "楽団「赤い翼」ファン有志によるオーケストラコンサート",
     "franchise": "ファイナルファンタジー",
     "format": "オーケストラ",
+    "works": [
+      "ファイナルファンタジーIV"
+    ],
     "amateur": true,
     "series": [
       "ファイナルファンタジーIV"
@@ -2428,6 +2434,9 @@
     "title": "バロン王立管弦楽団",
     "franchise": "ファイナルファンタジー",
     "format": "オーケストラ",
+    "works": [
+      "ファイナルファンタジーIV"
+    ],
     "amateur": true,
     "series": [
       "ファイナルファンタジーIV"
@@ -3791,6 +3800,9 @@
     "title": "リトルジャックオーケストラ 第21回定期演奏会 FINAL FANTASY IX",
     "franchise": "ファイナルファンタジー",
     "format": "オーケストラ",
+    "works": [
+      "ファイナルファンタジーIX"
+    ],
     "amateur": true,
     "series": [
       "ファイナルファンタジーIX"
@@ -5350,6 +5362,35 @@
     "updated_at": "2026-12-05"
   },
   {
+    "id": "2027-ensemble-gap-tokyo-3rd",
+    "title": "Ensemble G.A.P. TOKYO 第三回演奏会",
+    "franchise": "ファイナルファンタジー",
+    "format": "オーケストラ",
+    "works": [
+      "ファイナルファンタジーXII"
+    ],
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーXII ザ・ゾディアックエイジ"
+    ],
+    "performers": [
+      "Ensemble G.A.P. TOKYO"
+    ],
+    "performances": [
+      {
+        "date": "2027-01-09",
+        "open": "14:00",
+        "start": "15:00",
+        "venue": "所沢市民文化センター ミューズ アークホール",
+        "prefecture": "埼玉県"
+      }
+    ],
+    "url": "https://x.com/Ensemble_GAP/status/2116726930456109132",
+    "ticket_url": "https://livepocket.jp/e/plqi1",
+    "notes": "FFXII ザ・ゾディアックエイジを演奏。指揮者なしのオーケストラ。入場無料・全席指定（LivePocketで12/1から配布）",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "2027-nikke-echoes-of-eternity",
     "title": "NIKKE ORCHESTRAL CONCERT「Echoes of Eternity」",
     "franchise": "勝利の女神：NIKKE",
@@ -5646,6 +5687,34 @@
     "updated_at": "2026-12-05"
   },
   {
+    "id": "2027-yoshino-city-so",
+    "title": "ヨシノシティ交響楽団 演奏会",
+    "franchise": "ポケットモンスター",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ポケットモンスター 赤・緑",
+      "ポケットモンスター ダイヤモンド・パール"
+    ],
+    "performers": [
+      "ヨシノシティ交響楽団",
+      "小野江良太（指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2027-01-31",
+        "open": "12:45",
+        "start": "13:30",
+        "venue": "東海市芸術劇場 大ホール",
+        "prefecture": "愛知県"
+      }
+    ],
+    "url": "https://yoshinocity.phil-music.com/",
+    "ticket_url": "https://livepocket.jp/e/13av8",
+    "notes": "ポケモン赤・緑／ダイヤモンド・パールを演奏。チケットはteketからLivePocketに変更。未就学児入場不可",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "2027-cityphil-dq5-tochigi",
     "title": "東京シティ・フィル Presents すぎやまこういち 交響組曲「ドラゴンクエストⅤ」天空の花嫁",
     "franchise": "ドラゴンクエスト",
@@ -5705,6 +5774,32 @@
     "ticket_url": "https://w.pia.jp/t/sakura-taisen-t/",
     "notes": "主催：サンプラス、協力：セガ。公式ポストでは「サクラ大戦30周年オーケストラコンサート」表記もあり。",
     "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2027-tsuchinoko-soylent-xenogears",
+    "title": "つちのこソイレント合奏団 ファン有志（ヒト）による演奏会 0998/0999",
+    "franchise": "ゼノギアス",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ゼノギアス"
+    ],
+    "performers": [
+      "つちのこソイレント合奏団",
+      "松永健司郎（指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2027-02-07",
+        "open": "14:00",
+        "start": "15:00",
+        "venue": "吹田市文化会館メイシアター 大ホール",
+        "prefecture": "大阪府"
+      }
+    ],
+    "url": "https://news.denfaminicogamer.jp/news/261031j",
+    "notes": "『ゼノギアス』サウンドトラック全曲をオーケストラと合唱で演奏。入場無料・全席指定（整理券制）。整理券配布は販売サービス変更のため12/15（火）に延期予定。未就学児入場不可",
+    "updated_at": "2026-12-06"
   },
   {
     "id": "2027-chrono-trigger-orchestra-concert-osaka",
@@ -5776,6 +5871,39 @@
     "updated_at": "2026-12-05"
   },
   {
+    "id": "2027-sara-orche-remake",
+    "title": "更にオーケストラで闘う者達 REMAKE",
+    "franchise": "ファイナルファンタジー",
+    "format": "オーケストラ",
+    "works": [
+      "ファイナルファンタジーVII"
+    ],
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーVII",
+      "ファイナルファンタジーVII リメイク",
+      "ファイナルファンタジーVII アドベントチルドレン",
+      "クライシス コア ファイナルファンタジーVII"
+    ],
+    "performers": [
+      "更にオーケストラで闘う者達（さらオケ）",
+      "野村洸太朗（指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2027-02-20",
+        "open": "14:15",
+        "start": "15:00",
+        "venue": "横浜みなとみらいホール 大ホール",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "url": "https://sites.google.com/view/saraocher",
+    "ticket_url": "https://ticketta.net/application/step1m/173",
+    "notes": "FF7シリーズの楽曲をオーケストラ＆合唱で演奏する企画の再演。全席指定・無料。未就学児入場不可",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "2027-njbp-live-20-orchestra-invasion-part2",
     "title": "NJBP Live! #20 “オーケストラ・インベージョン Part II”",
     "franchise": "複数作品",
@@ -5807,6 +5935,32 @@
     "url": "https://njbp.org/concert/live20/",
     "notes": "主催：新日本BGMフィルハーモニー管弦楽団。第59回主催公演。後援：タイトー、横浜市教育委員会。",
     "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2027-neonion-str-4th",
+    "title": "新たまねぎ弦楽合奏団 第4回演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "フロントミッション",
+      "ライブアライブ",
+      "ゼノブレイド"
+    ],
+    "performers": [
+      "新たまねぎ弦楽合奏団",
+      "大澤久（音楽監督）"
+    ],
+    "performances": [
+      {
+        "date": "2027-02-28",
+        "venue": "所沢市民文化センター ミューズ アークホール",
+        "prefecture": "埼玉県"
+      }
+    ],
+    "url": "https://x.com/neonion_str/status/2087511996803743866",
+    "notes": "弦楽合奏。テーマは「ヒューマニズム」でフロントミッション、ライブアライブ、ゼノブレイドを演奏。昼公演。チケット（teket）はサービス復旧後に案内予定",
+    "updated_at": "2026-12-06"
   },
   {
     "id": "2027-sugiyama-octet-debut-concert",
@@ -6093,6 +6247,31 @@
     "updated_at": "2026-12-05"
   },
   {
+    "id": "2027-radical-light-gamers-4th",
+    "title": "Radical Light Gamers the 4th Concert「星が紡ぐ夜。」",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "series": [
+      "ファイアーエムブレム 風花雪月"
+    ],
+    "performers": [
+      "Radical Light Gamers"
+    ],
+    "performances": [
+      {
+        "date": "2027-05-03",
+        "open": "18:45",
+        "start": "19:15",
+        "venue": "豊洲シビックセンターホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://x.com/Rad_Mandolin/status/2119025858879074577",
+    "notes": "マンドリンアンサンブル。メインはファイアーエムブレム 風花雪月。全席指定・入場無料、チケットは2/1発売予定",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "2027-uozu-game-day",
     "title": "UOZU GAME DAY 2027",
     "franchise": "複数作品",
@@ -6114,5 +6293,199 @@
     "url": "https://www.uozugameday.com/",
     "notes": "ゲーム音楽演奏・ゲームプレイ・コスプレのゲーム特化型イベント。音楽プログラムと時刻は未発表。",
     "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2027-suisho-to-kaze-ff3",
+    "title": "水晶と風の管弦楽団（TYW Orchestra）ファイナルファンタジーIII演奏会",
+    "franchise": "ファイナルファンタジー",
+    "format": "オーケストラ",
+    "works": [
+      "ファイナルファンタジーIII"
+    ],
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーIII"
+    ],
+    "performers": [
+      "TYW Orchestra"
+    ],
+    "performances": [
+      {
+        "date": "2027-05-16",
+        "venue": "たましんRISURUホール 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://tyworch.web.fc2.com/",
+    "notes": "FF3を演奏。当初「サスーン王立管弦楽団」名義で告知され、公演名を「水晶と風の管弦楽団」に変更。入場無料・指定席・チケット制予定、午後開演",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2027-newgame-plus-re-concert",
+    "title": "吹奏楽団NewGame+ Re:コンサート 〜つよくてニューゲーム〜",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "performers": [
+      "吹奏楽団NewGame+"
+    ],
+    "performances": [
+      {
+        "date": "2027-05-23",
+        "venue": "茨木市文化・子育て複合施設 おにクル ゴウダホール（大ホール）",
+        "prefecture": "大阪府"
+      }
+    ],
+    "url": "https://x.com/NGP1001/status/2121573864140623912",
+    "notes": "第5回演奏会。過去4回の演奏会で演奏した曲を再演するリバイバルコンサート。昼公演",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2027-nagoya-gme-14th",
+    "title": "名古屋ゲームミュージックアンサンブル 第14回演奏会",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーVII リメイク／リバース",
+      "カービィのエアライダー",
+      "オクトパストラベラー0",
+      "アークナイツ",
+      "maimai",
+      "サクラ大戦3",
+      "Pokémon LEGENDS Z-A",
+      "どうぶつの森シリーズ",
+      "ライザのアトリエ"
+    ],
+    "performers": [
+      "名古屋ゲームミュージックアンサンブル"
+    ],
+    "performances": [
+      {
+        "date": "2027-05-30",
+        "venue": "刈谷市総合文化センター アイリス 大ホール",
+        "prefecture": "愛知県"
+      }
+    ],
+    "url": "https://www.nagoyagme.org/concert.html",
+    "notes": "FF7リメイク／リバース、オクトパストラベラー0、ライザのアトリエなどを演奏",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2027-ghastra-orch",
+    "title": "ガストラ帝国国立交響楽団 演奏会",
+    "franchise": "ファイナルファンタジー",
+    "format": "オーケストラ",
+    "works": [
+      "ファイナルファンタジーVI"
+    ],
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーVI"
+    ],
+    "performers": [
+      "ガストラ帝国国立交響楽団",
+      "小野江良太（編曲・指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2027-07-11",
+        "venue": "刈谷市総合文化センター アイリス",
+        "prefecture": "愛知県"
+      }
+    ],
+    "url": "https://site-6ctap3kgo.godaddysites.com/",
+    "notes": "FF6の楽曲を演奏する有志オーケストラ。詳細は後日公開",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2027-shikashi-mp-15th",
+    "title": "ゲーム音楽吹奏楽団 しかしMPがたりない 第15回演奏会",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "performers": [
+      "しかしMPがたりない"
+    ],
+    "performances": [
+      {
+        "date": "2027-07-25"
+      }
+    ],
+    "url": "https://lackofmp.jugem.jp/?eid=636",
+    "notes": "会場未発表。仙台を拠点とする楽団の節目の第15回演奏会（例年は入場無料）",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2027-gmib2027",
+    "title": "Game Music in Brass GMIB2027",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "みんなのリズム天国",
+      "ポケットモンスター エメラルド",
+      "Monster Hunter Wilds",
+      "DEEMO",
+      "ダンガンロンパ",
+      "コープスパーティー",
+      "オクトパストラベラー"
+    ],
+    "performers": [
+      "Game Music in Brass"
+    ],
+    "performances": [
+      {
+        "date": "2027-08-29",
+        "venue": "J:COMホール八王子",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://x.com/gmib_PR/status/2083492977369067976",
+    "notes": "リズム天国、ポケモン エメラルド、モンハンワイルズ、オクトパストラベラーなどを演奏",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2027-autumn-leaf-22nd",
+    "title": "オータムリーフ管弦楽団 第22回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "performers": [
+      "オータムリーフ管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2027-10-17",
+        "venue": "所沢市民文化センター ミューズ",
+        "prefecture": "埼玉県"
+      }
+    ],
+    "url": "https://x.com/AutumnLeafOrch/status/2111797452248621291",
+    "notes": "美少女ゲーム音楽中心のオーケストラ。ミューズ内のホール名・曲目は後日発表",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2027-tyw-orchestra-chrono-trigger",
+    "title": "TYW Orchestra 演奏会（クロノ・トリガー予定）",
+    "franchise": "クロノ・トリガー",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "クロノ・トリガー"
+    ],
+    "performers": [
+      "TYW Orchestra"
+    ],
+    "performances": [
+      {
+        "date": "2027-12-26",
+        "venue": "ミューザ川崎シンフォニーホール",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "url": "https://tyworch.web.fc2.com/",
+    "notes": "公演名未定。団体のX告知ではクロノ・トリガーを演奏予定。入場無料・指定席・チケット制予定、午後開演",
+    "updated_at": "2026-12-06"
   }
 ]
