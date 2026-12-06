@@ -43,6 +43,11 @@
 - [ ] 東吹 meets ドラゴンクエスト（2025/1・5月の4公演）：日付・会場の情報源がぶらあぼのコンサート検索だけ。公式の案内ページは消えている（`2025-tousui-meets-dq`）
 - [ ] プロ／アマの根拠が弱い：2 Dimension Ensemble（`2025-2-dimension-ensemble-concert`、アマと判断）、Game Musica Jake（`2025-game-musica-jake-vol16`、不明のため省略）、洗足ゲーム音楽ブラス（`2025-senzoku-gmb-7th`、音大の在学生・卒業生による有志団体。アマと判断）
 - [ ] THE MUSIC MAGES 8th STAGE（2022/12/18）：エレクトーンの有志団体とみてアマ・アンサンブルで掲載している（`2022-the-music-mages-8th`）
+- [ ] 2019年の公演で、`url` のページをこの環境から直接開けず、検索ツールの要約で確認したもの。ブラウザでページを開いて確かめる
+  - 幻想水滸伝 × JAGMO Orchestra Concert Tour（7/15・8/10・9/15）：日付・会場・時刻。gamer.ne.jp が403（`2019-genso-suikoden-jagmo-tour`）
+  - BRASS EXCEED TOKYO 吹奏楽で奏でるゲーム音楽 in 越谷（11/3）：日付・会場・時刻・曲目。ローチケのページに接続できない（`2019-brass-exceed-tokyo-koshigaya`）
+  - Symphonic Memories - music from SQUARE ENIX（12/14）：開場・開演時刻（昼夜2回）。`url` の記事には日付・会場しかなく、時刻はローチケの要約による（`2019-symphonic-memories-square-enix`）
+  - KINGDOM HEARTS Orchestra -World of Tres- 東京公演（4/27・28）：会場の「ホールA」。`url` の記事には「東京国際フォーラム」とだけある。4/27 は2回公演とのリストの記載も未確認（`2019-kingdom-hearts-orchestra-world-of-tres`）
 - [ ] NHK音楽祭2022 特別公演（2022/10/19）：ドラゴンクエストの曲目（どのナンバリングか）を確認できず、`works` を省いている（`2022-nhk-music-festival-tmso-dq`）
 
 ## まだ掲載していないもの（確認できたら追加）
