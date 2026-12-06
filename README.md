@@ -66,6 +66,14 @@
 
 ## ローカルでの確認
 
+データを検証する（エラーがあれば終了コード 1）：
+
+```bash
+python3 scripts/validate.py
+```
+
+表示を確認する：
+
 ```bash
 python3 -m http.server -d docs 8000
 ```
