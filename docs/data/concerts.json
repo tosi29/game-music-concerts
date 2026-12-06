@@ -1,5 +1,37 @@
 [
   {
+    "id": "2024-falcom-jdk-band-live",
+    "title": "Falcom jdk BAND LIVE 2024",
+    "franchise": "イース・軌跡（ファルコム）",
+    "format": "バンド",
+    "series": [
+      "イース",
+      "英雄伝説 軌跡シリーズ"
+    ],
+    "performers": [
+      "Falcom jdk BAND"
+    ],
+    "performances": [
+      {
+        "date": "2024-01-26",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "246 LIVEHOUSE GABU",
+        "prefecture": "大阪府"
+      },
+      {
+        "date": "2024-01-27",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "ell.FITS ALL",
+        "prefecture": "愛知県"
+      }
+    ],
+    "url": "https://www.falcom.co.jp/jdk/2024/",
+    "notes": "日本ファルコム公式バンドのライブツアー。1月13日の東京公演（吉祥寺CLUB SEATA）は、会場への爆破予告を受けて中止。",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "2024-yamakyo-dq5-tagajo",
     "title": "ドラゴンクエストの世界（山形交響楽団）",
     "franchise": "ドラゴンクエスト",
@@ -204,6 +236,86 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2024-players-party-ensemble",
+    "title": "プレイヤーズパーティー・オーケストラ アンサンブルコンサート2024",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "works": [
+      "ドラゴンクエストII",
+      "ドラゴンクエストIII"
+    ],
+    "series": [
+      "ドラゴンクエストII",
+      "ドラゴンクエストIII",
+      "ゼルダの伝説シリーズ",
+      "パネルでポン",
+      "とびだせ どうぶつの森",
+      "ファミコン探偵倶楽部 消えた後継者",
+      "ゼルダの伝説 ブレス オブ ザ ワイルド",
+      "スーパードンキーコング2",
+      "ファイアーエムブレム 紋章の謎",
+      "ゼルダの伝説 ティアーズ オブ ザ キングダム"
+    ],
+    "performers": [
+      "プレイヤーズパーティー・オーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2024-02-10",
+        "venue": "北海道立道民活動センター かでる2・7 かでるアスビックホール",
+        "prefecture": "北海道"
+      }
+    ],
+    "url": "https://playerspt.jimdofree.com/%E6%BC%94%E5%A5%8F%E4%BC%9A%E6%83%85%E5%A0%B1/",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-sonic-symphony-world-tour-tokyo",
+    "title": "Sonic Symphony World Tour 東京公演",
+    "franchise": "ソニック",
+    "format": "オーケストラ",
+    "series": [
+      "ソニック"
+    ],
+    "performances": [
+      {
+        "date": "2024-02-11",
+        "venue": "LINE CUBE SHIBUYA（渋谷公会堂）",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://realsound.jp/2024/03/post-1587551.html",
+    "notes": "オーケストラとロックバンドが『ソニック』シリーズの楽曲を演奏するワールドツアーの日本公演。",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-13sentinels-orchestra-concert-restart",
+    "title": "十三機兵防衛圏オーケストラコンサート2024 -ReSTART-",
+    "franchise": "十三機兵防衛圏",
+    "format": "オーケストラ",
+    "series": [
+      "十三機兵防衛圏",
+      "ユニコーンオーバーロード"
+    ],
+    "performers": [
+      "佐々木新平（指揮）",
+      "東京シティ・フィルハーモニック管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2024-02-17",
+        "open": "15:00",
+        "start": "16:00",
+        "venue": "相模女子大学グリーンホール（相模原市文化会館）",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "url": "https://www.4gamer.net/music/13sarconcert2024/",
+    "notes": "2023年公演の再演。『ユニコーンオーバーロード』の楽曲も初演。",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "2024-cityphil-dq1-3-nishiarai",
     "title": "東京シティ・フィルのドラゴンクエスト すぎやまこういち 交響組曲「ドラゴンクエスト」Ⅰ～Ⅲベストセレクション",
     "franchise": "ドラゴンクエスト",
@@ -298,6 +410,38 @@
       }
     ],
     "notes": "3/9はA Program「It's Showtime!」（14:00）とB Program「Your Best Friend」（18:00）、3/16はC Program「Once Upon a Time」（14:00）とD Program「Dear True Hero」（18:00）。主催：日本コロムビア。",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-octopath-traveler-orchestra-concert",
+    "title": "オクトパストラベラー オーケストラコンサート -To travel is to live-",
+    "franchise": "オクトパストラベラー",
+    "format": "オーケストラ",
+    "series": [
+      "オクトパストラベラー"
+    ],
+    "performers": [
+      "佐々木新平（指揮）",
+      "パシフィックフィルハーモニア東京"
+    ],
+    "performances": [
+      {
+        "date": "2024-03-23",
+        "open": "13:45",
+        "start": "14:30",
+        "venue": "昭和女子大学人見記念講堂",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2024-03-23",
+        "open": "17:15",
+        "start": "18:00",
+        "venue": "昭和女子大学人見記念講堂",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.4gamer.net/games/368/G036845/20230919043/",
+    "notes": "シリーズ発売5周年を記念した、シリーズ初のオーケストラコンサート。1日2回公演。",
     "updated_at": "2026-12-06"
   },
   {
@@ -461,6 +605,36 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2024-lewo-gaiden3",
+    "title": "ラストエリクサーウィンドオーケストラ 演奏会外伝Ⅲ",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "ブレイブリーデフォルト フライングフェアリー",
+      "スーパーマリオRPG",
+      "UNDERTALE",
+      "ゼルダの伝説",
+      "ICO",
+      "原神"
+    ],
+    "performers": [
+      "ラストエリクサーウィンドオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2024-04-14",
+        "open": "12:00",
+        "start": "13:00",
+        "venue": "高槻城公園芸術文化劇場",
+        "prefecture": "大阪府"
+      }
+    ],
+    "url": "https://lewo.osaka.jp/concert-info/concert/extra3-concert/",
+    "notes": "これまでの演奏曲から反響の大きかった曲を再演する演奏会。",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "2024-undertale-symphonic-concert-tour-2024",
     "title": "UNDERTALE SYMPHONIC CONCERT TOUR 2024",
     "franchise": "UNDERTALE",
@@ -597,6 +771,25 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2024-nagoya-gme-11th",
+    "title": "名古屋ゲームミュージックアンサンブル 第11回演奏会",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "performers": [
+      "名古屋ゲームミュージックアンサンブル"
+    ],
+    "performances": [
+      {
+        "date": "2024-05-05",
+        "venue": "刈谷市総合文化センター アイリス 大ホール",
+        "prefecture": "愛知県"
+      }
+    ],
+    "url": "https://www.nagoyagme.org/concert.html",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "2024-nhk-so-dq-concert",
     "title": "N響 ドラゴンクエスト・コンサート ～そして伝説へ…～",
     "franchise": "ドラゴンクエスト",
@@ -624,6 +817,35 @@
     ],
     "url": "http://sugimania.com/concert/2024.html",
     "notes": "曲目：交響組曲「ドラゴンクエストⅢ」そして伝説へ…（1987年N響録音版・全曲）ほか、Ⅳ・Ⅴから抜粋。主催：NHK交響楽団。",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-tycoon-royal-orchestra",
+    "title": "タイクーン王立管弦楽団",
+    "franchise": "ファイナルファンタジー",
+    "format": "オーケストラ",
+    "amateur": true,
+    "works": [
+      "ファイナルファンタジーV"
+    ],
+    "series": [
+      "ファイナルファンタジーV"
+    ],
+    "performers": [
+      "タイクーン王立管弦楽団（TYW ORCHESTRA）",
+      "吉原友耶（指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2024-05-06",
+        "open": "13:30",
+        "start": "14:30",
+        "venue": "横浜みなとみらいホール 大ホール",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "url": "https://tyworch.web.fc2.com/concert.html",
+    "notes": "ファイナルファンタジーVの楽曲を演奏。",
     "updated_at": "2026-12-06"
   },
   {
@@ -763,6 +985,40 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2024-distant-worlds-ff",
+    "title": "Distant Worlds: music from FINAL FANTASY",
+    "franchise": "ファイナルファンタジー",
+    "format": "オーケストラ",
+    "series": [
+      "ファイナルファンタジー"
+    ],
+    "performers": [
+      "アーニー・ロス（指揮）",
+      "神奈川フィルハーモニー管弦楽団",
+      "祖堅正慶（ゲスト）",
+      "Amanda Achen（ヴォーカル）"
+    ],
+    "performances": [
+      {
+        "date": "2024-06-08",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "東京国際フォーラム ホールA",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2024-06-09",
+        "open": "11:00",
+        "start": "12:00",
+        "venue": "東京国際フォーラム ホールA",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.famitsu.com/news/202403/15337423.html",
+    "notes": "歴代シリーズの楽曲に加え、『ファイナルファンタジーXIV』の初演奏曲や『ファイナルファンタジーXVI』の楽曲を演奏。",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "2024-cityphil-dq5-sagamihara",
     "title": "東京シティ・フィルのドラゴンクエスト すぎやまこういち 交響組曲「ドラゴンクエストⅤ」天空の花嫁",
     "franchise": "ドラゴンクエスト",
@@ -816,6 +1072,38 @@
     ],
     "url": "http://sugimania.com/concert/2024.html",
     "notes": "主催：藤岡市、公益財団法人藤岡市文化振興事業団、群馬県、公益財団法人群馬県教育文化事業団。",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-players-party-4th",
+    "title": "プレイヤーズパーティー・オーケストラ 第4回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "モンスターハンター",
+      "二ノ国 漆黒の魔導士",
+      "逆転裁判",
+      "クロス探偵物語",
+      "エストポリス伝記II",
+      "ポケットモンスター ブラック2・ホワイト2",
+      "ポケモン不思議のダンジョン 時/闇/空の探検隊",
+      "オクトパストラベラーII"
+    ],
+    "performers": [
+      "プレイヤーズパーティー・オーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2024-06-30",
+        "open": "16:00",
+        "start": "17:00",
+        "venue": "札幌市生涯学習センター ちえりあホール",
+        "prefecture": "北海道"
+      }
+    ],
+    "url": "https://playerspt.jimdofree.com/%E6%BC%94%E5%A5%8F%E4%BC%9A%E6%83%85%E5%A0%B1/",
+    "notes": "第2部はモンスターハンター特集。",
     "updated_at": "2026-12-06"
   },
   {
@@ -941,6 +1229,31 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2024-falcom-jdk-band-live-summer",
+    "title": "Falcom jdk BAND LIVE 2024 SUMMER",
+    "franchise": "イース・軌跡（ファルコム）",
+    "format": "バンド",
+    "series": [
+      "イース",
+      "英雄伝説 軌跡シリーズ"
+    ],
+    "performers": [
+      "Falcom jdk BAND"
+    ],
+    "performances": [
+      {
+        "date": "2024-08-24",
+        "open": "16:30",
+        "start": "17:30",
+        "venue": "代官山UNIT",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://dengekionline.com/article/202408/15433",
+    "notes": "日本ファルコム公式バンドのライブ。",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "2024-nagoya-phil-dq5-gifu",
     "title": "長良川国際会議場 市民ふれあい事業 名古屋フィルハーモニー交響楽団コンサート すぎやまこういち 交響組曲「ドラゴンクエストⅤ」天空の花嫁",
     "franchise": "ドラゴンクエスト",
@@ -1028,6 +1341,143 @@
       }
     ],
     "notes": "2024年ツアーのアンコール公演。大阪（8/31）と東京1日目（9/15）はA Program「It's Showtime!」とB Program「Your Best Friend」、京都（9/1）と東京2日目（9/16）はC Program「Once Upon a Time」とD Program「Dear True Hero」。主催：日本コロムビア。",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-ffvii-rebirth-orchestra-world-tour",
+    "title": "FINAL FANTASY VII REBIRTH Orchestra World Tour",
+    "franchise": "ファイナルファンタジー",
+    "format": "オーケストラ",
+    "works": [
+      "ファイナルファンタジーVII リバース"
+    ],
+    "series": [
+      "ファイナルファンタジーVII リバース"
+    ],
+    "performers": [
+      "アーニー・ロス（指揮）",
+      "大阪交響楽団（大阪公演）",
+      "東京フィルハーモニー交響楽団（横浜公演）"
+    ],
+    "performances": [
+      {
+        "date": "2024-08-31",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "大阪国際会議場（グランキューブ大阪）メインホール",
+        "prefecture": "大阪府"
+      },
+      {
+        "date": "2024-09-01",
+        "open": "11:00",
+        "start": "12:00",
+        "venue": "大阪国際会議場（グランキューブ大阪）メインホール",
+        "prefecture": "大阪府"
+      },
+      {
+        "date": "2024-09-07",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "パシフィコ横浜 国立大ホール",
+        "prefecture": "神奈川県"
+      },
+      {
+        "date": "2024-09-08",
+        "open": "11:00",
+        "start": "12:00",
+        "venue": "パシフィコ横浜 国立大ホール",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "url": "https://www.inside-games.jp/article/2024/03/12/153497.html",
+    "notes": "『ファイナルファンタジーVII リバース』の楽曲を映像とともに演奏するワールドツアーの日本公演。",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-little-jack-19th",
+    "title": "リトルジャックオーケストラ 第19回定期演奏会 任天堂アラカルト",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "スーパーマリオブラザーズ",
+      "スーパーマリオブラザーズ3",
+      "マリオカート",
+      "スーパーマリオ オデッセイ",
+      "スーパードンキーコング2",
+      "星のカービィ ディスカバリー",
+      "星のカービィ スーパーデラックス",
+      "銀河の三人",
+      "スターフォックス",
+      "メタルスレイダーグローリー",
+      "MOTHER2",
+      "スプラトゥーン3",
+      "ポケットモンスター 赤・緑",
+      "ファイアーエムブレム 覚醒"
+    ],
+    "performers": [
+      "リトルジャックオーケストラ",
+      "志村健一（指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2024-09-01",
+        "open": "14:00",
+        "start": "15:30",
+        "venue": "横浜みなとみらいホール 大ホール",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "url": "https://www.littlejack.jp/concert/concert-19th/",
+    "notes": "任天堂作品の楽曲を集めた演奏会。",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-genshin-concert-tour",
+    "title": "GENSHIN CONCERT TOUR",
+    "franchise": "原神",
+    "format": "オーケストラ",
+    "series": [
+      "原神"
+    ],
+    "performers": [
+      "栗田博文（指揮・横浜公演）",
+      "東京フィルハーモニー交響楽団（横浜公演）",
+      "Doohyun An（指揮・大阪公演）",
+      "関西フィルハーモニー管弦楽団（大阪公演）"
+    ],
+    "performances": [
+      {
+        "date": "2024-09-05",
+        "open": "17:30",
+        "start": "19:00",
+        "venue": "パシフィコ横浜 国立大ホール",
+        "prefecture": "神奈川県"
+      },
+      {
+        "date": "2024-09-06",
+        "open": "17:30",
+        "start": "19:00",
+        "venue": "パシフィコ横浜 国立大ホール",
+        "prefecture": "神奈川県"
+      },
+      {
+        "date": "2024-09-28",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "グランキューブ大阪（大阪国際会議場）メインホール",
+        "prefecture": "大阪府"
+      },
+      {
+        "date": "2024-09-29",
+        "open": "13:30",
+        "start": "14:30",
+        "venue": "グランキューブ大阪（大阪国際会議場）メインホール",
+        "prefecture": "大阪府"
+      }
+    ],
+    "url": "https://genshin-symphony.com/gc2024/",
+    "notes": "「原神」のワールドコンサートツアーの日本公演。",
     "updated_at": "2026-12-06"
   },
   {
