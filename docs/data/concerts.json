@@ -263,6 +263,44 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2024-undertale-symphonic-concert-2024",
+    "title": "UNDERTALE SYMPHONIC CONCERT 2024",
+    "franchise": "UNDERTALE",
+    "format": "オーケストラ",
+    "series": [
+      "UNDERTALE"
+    ],
+    "url": "https://columbia.jp/undertale2024/",
+    "performances": [
+      {
+        "date": "2024-03-09",
+        "start": "14:00",
+        "venue": "東京オペラシティ コンサートホール タケミツメモリアル",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2024-03-09",
+        "start": "18:00",
+        "venue": "東京オペラシティ コンサートホール タケミツメモリアル",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2024-03-16",
+        "start": "14:00",
+        "venue": "東京オペラシティ コンサートホール タケミツメモリアル",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2024-03-16",
+        "start": "18:00",
+        "venue": "東京オペラシティ コンサートホール タケミツメモリアル",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "3/9はA Program「It's Showtime!」（14:00）とB Program「Your Best Friend」（18:00）、3/16はC Program「Once Upon a Time」（14:00）とD Program「Dear True Hero」（18:00）。主催：日本コロムビア。",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "2024-cityphil-dq8-kawasaki",
     "title": "東京シティ・フィルのドラゴンクエスト すぎやまこういち 交響組曲「ドラゴンクエストⅧ」空と海と大地と呪われし姫君",
     "franchise": "ドラゴンクエスト",
@@ -288,6 +326,218 @@
     ],
     "url": "http://sugimania.com/concert/2024.html",
     "notes": "曲目：すぎやまこういち／交響組曲「ドラゴンクエストⅧ」空と海と大地と呪われし姫君。主催：一般社団法人東京シティ・フィルハーモニック管弦楽団。",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-dq-wind-orchestra-concert-tkwo",
+    "title": "「ドラゴンクエスト」ウインドオーケストラコンサート",
+    "franchise": "ドラゴンクエスト",
+    "format": "吹奏楽",
+    "series": [
+      "ドラゴンクエスト"
+    ],
+    "performers": [
+      "大井剛史（指揮）",
+      "井田勝大（指揮）",
+      "東京佼成ウインドオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2024-04-12",
+        "start": "19:00",
+        "venue": "ミューザ川崎シンフォニーホール",
+        "prefecture": "神奈川県",
+        "works": [
+          "ドラゴンクエストI",
+          "ドラゴンクエストII",
+          "ドラゴンクエストIII"
+        ]
+      },
+      {
+        "date": "2024-05-19",
+        "start": "14:00",
+        "venue": "東京文化会館 大ホール",
+        "prefecture": "東京都",
+        "works": [
+          "ドラゴンクエストIV",
+          "ドラゴンクエストV",
+          "ドラゴンクエストVI"
+        ],
+        "source": "https://www.tkwo.jp/concert/others/20240519-dqc.html"
+      },
+      {
+        "date": "2024-07-06",
+        "start": "14:00",
+        "venue": "東京芸術劇場 コンサートホール",
+        "prefecture": "東京都",
+        "works": [
+          "ドラゴンクエストVII",
+          "ドラゴンクエストVIII",
+          "ドラゴンクエストIX"
+        ],
+        "source": "https://www.tkwo.jp/concert/others/20240706-dqc.html"
+      },
+      {
+        "date": "2024-11-17",
+        "open": "14:15",
+        "start": "15:00",
+        "venue": "サントミューゼ（上田市交流文化芸術センター）大ホール",
+        "prefecture": "長野県",
+        "works": [
+          "ドラゴンクエストI",
+          "ドラゴンクエストII",
+          "ドラゴンクエストIII"
+        ],
+        "source": "https://www.tkwo.jp/concert/others/20241117-dq.html"
+      }
+    ],
+    "url": "https://www.tkwo.jp/concert/others/20240412-dqc.html",
+    "notes": "すぎやまこういち作曲・真島俊夫吹奏楽編曲。11月17日は「in 上田」として開催。",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-brabra-ff-brass-de-bravo",
+    "title": "BRA★BRA FINAL FANTASY BRASS de BRAVO 2024 with Siena Wind Orchestra",
+    "franchise": "ファイナルファンタジー",
+    "format": "吹奏楽",
+    "series": [
+      "ファイナルファンタジー"
+    ],
+    "performers": [
+      "シエナ・ウインド・オーケストラ",
+      "栗田博文（指揮）",
+      "植松伸夫（制作総指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2024-04-13",
+        "venue": "ザ・シンフォニーホール",
+        "prefecture": "大阪府"
+      },
+      {
+        "date": "2024-04-14",
+        "venue": "愛知県芸術劇場 コンサートホール",
+        "prefecture": "愛知県"
+      },
+      {
+        "date": "2024-04-29",
+        "venue": "札幌コンサートホールKitara",
+        "prefecture": "北海道"
+      },
+      {
+        "date": "2024-05-05",
+        "venue": "サントリーホール 大ホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2024-05-31",
+        "venue": "アクロス福岡 シンフォニーホール",
+        "prefecture": "福岡県"
+      },
+      {
+        "date": "2024-06-22",
+        "venue": "東京エレクトロンホール宮城",
+        "prefecture": "宮城県"
+      },
+      {
+        "date": "2024-08-12",
+        "open": "13:00",
+        "start": "14:00",
+        "venue": "Bunkamuraオーチャードホール",
+        "prefecture": "東京都",
+        "source": "https://www.famitsu.com/news/202404/04338722.html"
+      },
+      {
+        "date": "2024-08-12",
+        "open": "17:30",
+        "start": "18:30",
+        "venue": "Bunkamuraオーチャードホール",
+        "prefecture": "東京都",
+        "source": "https://www.famitsu.com/news/202404/04338722.html"
+      }
+    ],
+    "url": "https://www.famitsu.com/news/202402/14334536.html",
+    "notes": "ファイナルファンタジー公式吹奏楽コンサートの全国ツアー（5年ぶりの開催）。植松伸夫が登壇。8月12日は大阪・愛知・東京公演の完売を受けた追加公演（昼・夜の2回）。",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-undertale-symphonic-concert-tour-2024",
+    "title": "UNDERTALE SYMPHONIC CONCERT TOUR 2024",
+    "franchise": "UNDERTALE",
+    "format": "オーケストラ",
+    "series": [
+      "UNDERTALE"
+    ],
+    "url": "https://columbia.jp/undertale2024/",
+    "performances": [
+      {
+        "date": "2024-04-20",
+        "start": "14:00",
+        "venue": "東京オペラシティ コンサートホール タケミツメモリアル",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2024-04-20",
+        "start": "18:00",
+        "venue": "東京オペラシティ コンサートホール タケミツメモリアル",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2024-04-21",
+        "start": "14:00",
+        "venue": "東京オペラシティ コンサートホール タケミツメモリアル",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2024-04-21",
+        "start": "18:00",
+        "venue": "東京オペラシティ コンサートホール タケミツメモリアル",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2024-05-26",
+        "start": "12:30",
+        "venue": "アクロス福岡 シンフォニーホール",
+        "prefecture": "福岡県"
+      },
+      {
+        "date": "2024-05-26",
+        "start": "16:30",
+        "venue": "アクロス福岡 シンフォニーホール",
+        "prefecture": "福岡県"
+      },
+      {
+        "date": "2024-06-07",
+        "start": "19:00",
+        "venue": "尼崎市総合文化センター あましんアルカイックホール",
+        "prefecture": "兵庫県"
+      },
+      {
+        "date": "2024-06-08",
+        "start": "13:00",
+        "venue": "尼崎市総合文化センター あましんアルカイックホール",
+        "prefecture": "兵庫県"
+      },
+      {
+        "date": "2024-06-08",
+        "start": "17:00",
+        "venue": "尼崎市総合文化センター あましんアルカイックホール",
+        "prefecture": "兵庫県"
+      },
+      {
+        "date": "2024-07-13",
+        "start": "12:30",
+        "venue": "広島上野学園ホール",
+        "prefecture": "広島県"
+      },
+      {
+        "date": "2024-07-13",
+        "start": "16:30",
+        "venue": "広島上野学園ホール",
+        "prefecture": "広島県"
+      }
+    ],
+    "notes": "4/20・21の東京公演は3月公演の追加公演。プログラムは回によって異なる（A「It's Showtime!」、B「Your Best Friend」、C「Once Upon a Time」、D「Dear True Hero」）。東京は4/20がA・B、4/21がC・D。福岡・広島はC・D。兵庫は6/7がA、6/8がB・D。主催：日本コロムビア。",
     "updated_at": "2026-12-06"
   },
   {
@@ -374,6 +624,58 @@
     ],
     "url": "http://sugimania.com/concert/2024.html",
     "notes": "曲目：交響組曲「ドラゴンクエストⅢ」そして伝説へ…（1987年N響録音版・全曲）ほか、Ⅳ・Ⅴから抜粋。主催：NHK交響楽団。",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-mh-20th-orchestra-concert",
+    "title": "モンスターハンター20周年記念オーケストラコンサート ～大狩猟音楽祭～",
+    "franchise": "モンスターハンター",
+    "format": "オーケストラ",
+    "series": [
+      "モンスターハンター"
+    ],
+    "performers": [
+      "栗田博文（指揮）",
+      "和田一樹（指揮）",
+      "東京フィルハーモニー交響楽団",
+      "九州交響楽団",
+      "札幌交響楽団",
+      "関西フィルハーモニー管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2024-05-11",
+        "start": "15:00",
+        "venue": "東京国際フォーラム ホールA",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2024-05-11",
+        "start": "19:00",
+        "venue": "東京国際フォーラム ホールA",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2024-06-22",
+        "start": "17:00",
+        "venue": "アクロス福岡 シンフォニーホール",
+        "prefecture": "福岡県"
+      },
+      {
+        "date": "2024-07-23",
+        "start": "19:00",
+        "venue": "札幌文化芸術劇場hitaru",
+        "prefecture": "北海道"
+      },
+      {
+        "date": "2024-08-10",
+        "start": "17:00",
+        "venue": "大阪国際会議場 メインホール（グランキューブ大阪）",
+        "prefecture": "大阪府"
+      }
+    ],
+    "url": "https://www.promax.co.jp/mhoc/2024/",
+    "notes": "シリーズ20周年記念の「狩猟音楽祭」。東京は初の1日2回公演で、昼（昼の音狩りクエスト）と夜（夜の音狩りクエスト）で演奏曲が異なる。演奏は東京が東京フィルハーモニー交響楽団、福岡が九州交響楽団、札幌が札幌交響楽団、大阪が関西フィルハーモニー管弦楽団。指揮は福岡が和田一樹、ほかは栗田博文。",
     "updated_at": "2026-12-06"
   },
   {
@@ -664,6 +966,68 @@
     ],
     "url": "http://sugimania.com/concert/2024.html",
     "notes": "主催：トリニティぎふ（長良川国際会議場指定管理者）。",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-undertale-symphonic-concert-tour-2024-encore",
+    "title": "UNDERTALE SYMPHONIC CONCERT TOUR 2024 -ENCORE-",
+    "franchise": "UNDERTALE",
+    "format": "オーケストラ",
+    "series": [
+      "UNDERTALE"
+    ],
+    "url": "https://columbia.jp/undertale2024/",
+    "performances": [
+      {
+        "date": "2024-08-31",
+        "start": "14:00",
+        "venue": "ザ・シンフォニーホール",
+        "prefecture": "大阪府"
+      },
+      {
+        "date": "2024-08-31",
+        "start": "18:00",
+        "venue": "ザ・シンフォニーホール",
+        "prefecture": "大阪府"
+      },
+      {
+        "date": "2024-09-01",
+        "start": "13:00",
+        "venue": "京都コンサートホール",
+        "prefecture": "京都府"
+      },
+      {
+        "date": "2024-09-01",
+        "start": "17:00",
+        "venue": "京都コンサートホール",
+        "prefecture": "京都府"
+      },
+      {
+        "date": "2024-09-15",
+        "start": "14:00",
+        "venue": "すみだトリフォニーホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2024-09-15",
+        "start": "18:00",
+        "venue": "すみだトリフォニーホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2024-09-16",
+        "start": "14:00",
+        "venue": "すみだトリフォニーホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2024-09-16",
+        "start": "18:00",
+        "venue": "すみだトリフォニーホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "2024年ツアーのアンコール公演。大阪（8/31）と東京1日目（9/15）はA Program「It's Showtime!」とB Program「Your Best Friend」、京都（9/1）と東京2日目（9/16）はC Program「Once Upon a Time」とD Program「Dear True Hero」。主催：日本コロムビア。",
     "updated_at": "2026-12-06"
   },
   {
