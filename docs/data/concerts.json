@@ -870,6 +870,31 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2024-touhou-wind-osaka-9th",
+    "title": "東方吹奏楽団大阪支部 第⑨回定期演奏会",
+    "franchise": "東方Project",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "東方Project"
+    ],
+    "performers": [
+      "東方吹奏楽団大阪支部"
+    ],
+    "performances": [
+      {
+        "date": "2024-04-28",
+        "open": "13:00",
+        "start": "13:30",
+        "venue": "大阪市立旭区民センター 大ホール",
+        "prefecture": "大阪府"
+      }
+    ],
+    "url": "https://x.com/two_osaka/status/1773990114420793523",
+    "notes": "東方Projectの楽曲を吹奏楽アレンジで演奏。入場無料。",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "2024-yamakyo-dq9-yamagata",
     "title": "山形交響楽団特別演奏会 やまぎん県民ホールシリーズ2024 Vol.1『ドラゴンクエストの世界』",
     "franchise": "ドラゴンクエスト",
@@ -1376,6 +1401,31 @@
     ],
     "url": "https://dengekionline.com/article/202407/10953",
     "notes": "ゲーム音楽専門の吹奏楽団によるアンサンブル演奏会。入場無料（事前申込制）。",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-kanto-symphony-4th",
+    "title": "カントー交響楽団 第4回公演 オーケストラでめぐるホウエン地方の冒険！！",
+    "franchise": "ポケットモンスター",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ポケットモンスター"
+    ],
+    "performers": [
+      "カントー交響楽団"
+    ],
+    "performances": [
+      {
+        "date": "2024-07-20",
+        "open": "14:00",
+        "start": "15:00",
+        "venue": "武蔵野市民文化会館 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://x.com/kanto_symphony/status/1794639617020596317",
+    "notes": "ホウエン地方をテーマにしたポケモンの楽曲を演奏。入場無料・全席指定。",
     "updated_at": "2026-12-06"
   },
   {
@@ -2609,6 +2659,33 @@
     ],
     "url": "http://sugimania.com/concert/2024.html",
     "notes": "主催：石川テレビ放送、北陸中日新聞。",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-lapis-dream-13th",
+    "title": "ラピスドリームオーケストラ 第13回定期演奏会",
+    "franchise": "ファイアーエムブレム",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ファイアーエムブレム"
+    ],
+    "performers": [
+      "ラピスドリームオーケストラ",
+      "佐々木宏（指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2024-12-15",
+        "open": "13:00",
+        "start": "14:00",
+        "venue": "東大阪市文化創造館 大ホール",
+        "prefecture": "大阪府"
+      }
+    ],
+    "url": "https://x.com/LapisDream/status/1822971252459622730",
+    "ticket_url": "https://teket.jp/1553/38505",
+    "notes": "第1部はゲームのオープニング曲、第2部は「ファイアーエムブレム」シリーズ。",
     "updated_at": "2026-12-06"
   },
   {
