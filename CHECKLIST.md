@@ -13,6 +13,7 @@
 - [ ] 新たまねぎ弦楽合奏団 第4回（2027/2/28）：開場・開演時刻と、チケットの案内（`2027-neonion-str-4th`）
 - [ ] つちのこソイレント合奏団（2027/2/7）：整理券の配布方法。12/15 に延期予定と告知されている（`2027-tsuchinoko-soylent-xenogears`）
 - [ ] 吹奏楽団NewGame+（2027/5/23）：時刻とチケット（`2027-newgame-plus-re-concert`）
+- [ ] KENJI ITO Piano Style ツアー 山口公演（2025/10/12）：日付・会場は teket のページで確認した内容が検索結果の抜粋だけ。ページを開いて確認する（`2025-kenji-ito-piano-style-tour`）
 
 ## 発表を待っているもの（定期更新のたびに確認）
 
@@ -33,6 +34,9 @@
 - [ ] Distant Worlds（2027/3）：日曜公演（3/21・3/28）の時刻。公式サイトは 11:00開場／12:00開演、報道は 12:00開場／13:00開演（`2027-ff40-distant-worlds-eternal`）
 - [ ] ドールズフロントライン2 2周年記念コンサート（2027/1/15）：開場 15:00／開演 17:30 と間隔が長すぎる。イープラスの掲載どおりだが誤記の可能性あり（`2027-dolls-frontline-2-2nd-anniversary-concert`）
 - [ ] Falcom jdk BAND LIVE 2027 TOKYO（2027/1/17）：会場と時刻の情報源がイープラスだけ（`2027-falcom-jdk-band-live-tokyo`）
+- [ ] 東吹 meets ドラゴンクエスト（2025/1・5月の4公演）：日付・会場の情報源がぶらあぼのコンサート検索だけ。公式の案内ページは消えている（`2025-tousui-meets-dq`）
+- [ ] プロ／アマの根拠が弱い：2 Dimension Ensemble（`2025-2-dimension-ensemble-concert`、アマと判断）、Game Musica Jake（`2025-game-musica-jake-vol16`、不明のため省略）、洗足ゲーム音楽ブラス（`2025-senzoku-gmb-7th`、音大の在学生・卒業生による有志団体。アマと判断）
+- [ ] 新日本BGMフィルハーモニー管弦楽団（NJBP）：既存データでは `amateur: true` だが、公式サイトでは「日本初のゲーム音楽プロオーケストラ」と名乗っている。NJBP の全エントリでどちらかに揃える
 
 ## まだ掲載していないもの（確認できたら追加）
 
@@ -45,9 +49,15 @@
 - [ ] Wind Orchestra of the Echo 第2回（2028年夏）：日付が未定
 - [ ] オクトパストラベラー オーケストラコンサート：2026年7月に開催決定と発表。日程・会場が未発表
 - [ ] Hollow Knight Symphonic Orchestra Concert：公式サイトに2027年1月の公演が告知されている。日本公演かどうか未確認
+- [ ] ラルス専属音楽隊 第1回演奏会（2025/11/8、板橋区立文化会館）：まとめnoteにしか情報がない
+- [ ] 魔法使いの約束 オーケストラコンサート -Musica Fragmenta-（2025/12/27）：公式 https://mahoyaku.com/orchestra2512/index.html 。未調査
+- [ ] プレイヤーズウインド広島「大人も子どもも楽しめるゲームミュージックの世界」（2025/1/25）：未調査
+- [ ] 新日本BGMフィルハーモニー管弦楽団 ファン感謝デー2025（2025/4/27）、アーケードアーカイブス11周年記念イベント（2025/5/24）：njbp.org に公演ページあり。未調査
 
 ## 方針を決めていないもの
 
-- [ ] 歌唱・DJ系のライブを載せるか。今は外しているもの：She is Legend、HEAVEN BURNS RED LIVE、ブルアカみゅーじっく 3D LIVE、ブルアカDJふぇす、SEGA MUSIC GAMES DJ LIVE、RIDGE RACER NIGHT、WHITE ALBUM2 Live Fes、KSL Live World、小寺可南子 20th ワンマンライブ、maimai でらっくす MUSiC LiVE、pop'n music 単独ライブ、シャインポスト Orchestra LIVE、シャニマス ORCHESTRA CONCERT、Get Our MIRAI!!!!!!!!!!!!!!
-  - 一方で、セカイシンフォニーとゼンレスゾーンゼロのDJライブは掲載している。線引きがあいまいなので、どちらかに揃えたい
+- [ ] 歌唱・DJ系のライブを載せるか。今は外しているもの：She is Legend、HEAVEN BURNS RED LIVE、ときめきメモリアル 30th ANNIVERSARY LIVE、GUILTY GEAR -STRIVE- MUSIC LIVE、CHUNITHM 10周年ライブ、AMUSEMENT MUSIC FES 2025、避弾祭、GAME MUSIC CROSSING TOKYO、ブルアカみゅーじっく 3D LIVE、ブルアカDJふぇす、SEGA MUSIC GAMES DJ LIVE、RIDGE RACER NIGHT、WHITE ALBUM2 Live Fes、KSL Live World、小寺可南子 20th ワンマンライブ、maimai でらっくす MUSiC LiVE、pop'n music 単独ライブ、シャインポスト Orchestra LIVE、シャニマス ORCHESTRA CONCERT、Get Our MIRAI!!!!!!!!!!!!!!
+  - 一方で、セカイシンフォニーとゼンレスゾーンゼロのDJライブ、AMUSEMENT MUSIC FES 2026（DJ・歌唱中心で2025年と同じ形式）は掲載している。線引きがあいまいなので、どちらかに揃えたい
+  - 合唱団の演奏会（Chor Crystal Mana）は、声優・アーティストのライブとは別と考えて掲載している
 - [ ] JAGMO：公式サイトのドメインが別の会社のサイトに転送されており、活動しているか不明
+- [ ] コンサート以外の形の公演を載せるか：バレエ・ドラゴンクエスト（2025/8/23・24、都響の生演奏）、メタファー：リファンタジオ リーディングライブステージ（2025/11/15・16、朗読と生演奏）、ジャズフェス内の出演枠（ペルソナ5 スペシャル・ビッグバンド、MONTREUX JAZZ FESTIVAL JAPAN 2025、12/7）、競馬場のステージイベント（NJBP、2025/7/27）、トークライブ（ピコから生演奏まで ゲーム音楽語りまSHOW！3、2025/3/22）
