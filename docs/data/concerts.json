@@ -4818,6 +4818,32 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2025-guilty-gear-strive-music-live",
+    "title": "GUILTY GEAR -STRIVE- MUSIC LIVE",
+    "franchise": "ギルティギア",
+    "format": "バンド",
+    "works": [
+      "GUILTY GEAR -STRIVE-"
+    ],
+    "series": [
+      "GUILTY GEAR -STRIVE-"
+    ],
+    "performers": [
+      "NAOKI（ボーカル）",
+      "AISHA（ボーカル）"
+    ],
+    "performances": [
+      {
+        "date": "2025-04-05",
+        "venue": "横浜ベイホール",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "url": "https://news.denfaminicogamer.jp/news/250127f",
+    "notes": "『GUILTY GEAR -STRIVE-』初の国内音楽ライブ。シリーズの楽曲に携わってきたミュージシャンによるバンド演奏。オールスタンディング。",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "2025-cityphil-dq4-suntory",
     "title": "東京シティ・フィルのドラゴンクエスト すぎやまこういち 交響組曲「ドラゴンクエストⅣ」導かれし者たち",
     "franchise": "ドラゴンクエスト",
@@ -6624,6 +6650,41 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2025-chunithm-10th-anniversary-live",
+    "title": "CHUNITHM 10th Anniversary Live",
+    "franchise": "CHUNITHM",
+    "format": "DJ",
+    "series": [
+      "CHUNITHM"
+    ],
+    "performers": [
+      "A-One",
+      "BlackY",
+      "D.watt",
+      "owl*tree",
+      "sasakure.UK",
+      "森羅万象",
+      "なみぐる",
+      "t+pazolite",
+      "USAO",
+      "DJ Myosuke",
+      "魂音泉",
+      "セガサウンドチーム"
+    ],
+    "performances": [
+      {
+        "date": "2025-09-28",
+        "open": "15:00",
+        "start": "16:00",
+        "venue": "渋谷ストリームホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://chunithm.sega.jp/10th/live/",
+    "notes": "アーケード音楽ゲーム『CHUNITHM』の稼働10周年記念ライブ。オールスタンディング。",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "2025-the-primals-dark-decades-tour-budokan",
     "title": "THE PRIMALS Dark Decades Tour BUDOKAN",
     "franchise": "ファイナルファンタジー",
@@ -7198,6 +7259,22 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2025-amusement-music-fes",
+    "title": "AMUSEMENT MUSIC FES 2025",
+    "franchise": "複数作品",
+    "format": "歌唱",
+    "performances": [
+      {
+        "date": "2025-11-15",
+        "venue": "東京ビッグサイト 東4・5ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.famitsu.com/article/202510/53907",
+    "notes": "アミューズメント エキスポ 2025 内の音楽ゲームライブ。コナミアーケードゲームス、セガ フェイブ、タイトー、バンダイナムコの楽曲が競演。",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "2025-kyushu-so-dq3-oita",
     "title": "すぎやまこういち 交響組曲「ドラゴンクエストⅢ」そして伝説へ… ～オーケストラコンサート～",
     "franchise": "ドラゴンクエスト",
@@ -7531,6 +7608,29 @@
     ],
     "url": "https://www.omori5thconcert.com/",
     "notes": "昼公演はOMORI Program、夜公演はSUNNY Program。",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2025-game-music-crossing-tokyo",
+    "title": "GAME MUSIC CROSSING TOKYO ～Collaborated with PlayStation Game Music大賞～",
+    "franchise": "複数作品",
+    "format": "DJ",
+    "performers": [
+      "Azumi Takahashi",
+      "Lotus Juice",
+      "Tomoya Ohtani（DJ）",
+      "大国奏音（DJ）",
+      "Submerse（DJ）"
+    ],
+    "performances": [
+      {
+        "date": "2025-12-10",
+        "venue": "Spotify O-EAST",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://dengekionline.com/article/202511/57374",
+    "notes": "ゲーム音楽に特化したライブ＆DJイベント。「PlayStation Game Music大賞 2025」の結果発表をライブビューイングで上映。",
     "updated_at": "2026-12-06"
   },
   {
@@ -10934,6 +11034,35 @@
     "url": "https://www.ticketport.co.jp/lp/persona5_bigband/",
     "ticket_url": "https://www.ticketport.co.jp/lp/persona5_bigband/",
     "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-maimai-deluxe-music-live",
+    "title": "maimai でらっくす MUSiC LiVE 2026",
+    "franchise": "maimai",
+    "format": "DJ",
+    "series": [
+      "maimai でらっくす"
+    ],
+    "performers": [
+      "rintaro soma",
+      "大国奏音",
+      "光吉猛修"
+    ],
+    "performances": [
+      {
+        "date": "2026-07-11",
+        "venue": "harevutai",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2026-07-11",
+        "venue": "harevutai",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.famitsu.com/article/202608/84434",
+    "notes": "『maimai』シリーズ14周年の稼動記念日に開催された音楽イベント。昼夜2公演でコンセプトが異なる。オールスタンディング。",
+    "updated_at": "2026-12-06"
   },
   {
     "id": "2026-kenji-ito-gentle-echo-meets-seiken-densetsu",
