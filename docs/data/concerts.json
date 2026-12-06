@@ -1944,6 +1944,37 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2022-the-music-mages-8th",
+    "title": "THE MUSIC MAGES 8th STAGE (FF14&FF5)",
+    "franchise": "ファイナルファンタジー",
+    "format": "アンサンブル",
+    "amateur": true,
+    "works": [
+      "ファイナルファンタジーXIV",
+      "ファイナルファンタジーV"
+    ],
+    "series": [
+      "ファイナルファンタジーXIV",
+      "ファイナルファンタジーV"
+    ],
+    "performers": [
+      "THE MUSIC MAGES",
+      "伊田恵美（Vocal・ゲスト）",
+      "伊田学（Guitar・ゲスト）",
+      "Yumibo（Vocal・ゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2022-12-18",
+        "venue": "タワーホール船堀 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://music-mages.com/",
+    "notes": "エレクトーンによる「ファイナルファンタジー」の演奏会。5年ぶりの開催。",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "2022-cityphil-dq-sylvester",
     "title": "東京シティ・フィルのドラゴンクエスト ジルベスターコンサート 交響組曲「ドラゴンクエストⅤ」天空の花嫁",
     "franchise": "ドラゴンクエスト",
@@ -1969,6 +2000,33 @@
     ],
     "url": "http://sugimania.com/concert/2022.html",
     "notes": "大晦日の夜に開演し、年をまたいで演奏するジルベスターコンサート。",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2023-shibusawa-kou-40th-concert",
+    "title": "シブサワ・コウ40周年記念コンサート",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "series": [
+      "信長の野望",
+      "三國志"
+    ],
+    "performers": [
+      "志村健一（指揮）",
+      "平原綾香",
+      "新居昭乃"
+    ],
+    "performances": [
+      {
+        "date": "2023-04-08",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "KT Zepp Yokohama",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "url": "https://www.gamecity.ne.jp/shibusawa-kou/concert/subscription/",
+    "notes": "「信長の野望」「三國志」シリーズを中心に、シブサワ・コウが手掛けたタイトルの楽曲をオーケストラで演奏。抽選による無料招待で、オンライン同時配信あり。2022年11月20日の予定から延期して開催。",
     "updated_at": "2026-12-06"
   },
   {
