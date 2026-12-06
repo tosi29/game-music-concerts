@@ -1,5 +1,27 @@
 [
   {
+    "id": "2024-ii-con-recital",
+    "title": "II魂 発表会2024",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "performers": [
+      "II魂"
+    ],
+    "performances": [
+      {
+        "date": "2024-01-07",
+        "open": "14:00",
+        "start": "14:30",
+        "venue": "多摩市民館 大ホール",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "url": "https://ii-con.net/event.html?p=17",
+    "notes": "2024年に30周年を迎えるタイトルの楽曲を集めた「30周年メドレー」などを演奏。",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "2024-ritter-der-musik-6th",
     "title": "Ritter der Musik 第6回演奏会",
     "franchise": "ファイアーエムブレム",
@@ -350,6 +372,29 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2024-touhou-wind-8-5th",
+    "title": "東方吹奏楽団 第8.5回 演奏会",
+    "franchise": "東方Project",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "東方Project"
+    ],
+    "performers": [
+      "東方吹奏楽団"
+    ],
+    "performances": [
+      {
+        "date": "2024-02-11",
+        "venue": "ウェスタ川越 大ホール",
+        "prefecture": "埼玉県"
+      }
+    ],
+    "url": "https://touhousuisougaku.web.fc2.com/",
+    "notes": "東方Projectの楽曲を吹奏楽アレンジで演奏。",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "2024-13sentinels-orchestra-concert-restart",
     "title": "十三機兵防衛圏オーケストラコンサート2024 -ReSTART-",
     "franchise": "十三機兵防衛圏",
@@ -428,6 +473,31 @@
       }
     ],
     "url": "https://njbp.org/concert/narikiyo2/",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-gensokyo-so",
+    "title": "幻想郷交響楽団 演奏会2024",
+    "franchise": "東方Project",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "東方Project"
+    ],
+    "performers": [
+      "幻想郷交響楽団"
+    ],
+    "performances": [
+      {
+        "date": "2024-02-25",
+        "open": "12:45",
+        "start": "13:30",
+        "venue": "パルテノン多摩 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.famitsu.com/news/202401/26332504.html",
+    "notes": "東方Projectの楽曲をオーケストラで演奏。交響曲「幻想郷世界 II」、交響曲「永夜の不死鳥」（管弦楽版）ほか。入場無料。",
     "updated_at": "2026-12-06"
   },
   {
@@ -1279,6 +1349,36 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2024-arc-hive-phil-winds-2-5th",
+    "title": "Arc-hive Philharmonic Winds 第2.5回演奏会 アンサンブル～八花繚乱～",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "series": [
+      "新・光神話 パルテナの鏡",
+      "ピクミン2",
+      "F-ZERO",
+      "スーパードンキーコング",
+      "ファイアーエムブレム Echoes もうひとりの英雄王",
+      "カービィのエアライド",
+      "ゼノブレイド"
+    ],
+    "performers": [
+      "Arc-hive Philharmonic Winds",
+      "岩垂徳行（指揮・顧問）"
+    ],
+    "performances": [
+      {
+        "date": "2024-07-06",
+        "venue": "八王子市南大沢文化会館 主ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://dengekionline.com/article/202407/10953",
+    "notes": "ゲーム音楽専門の吹奏楽団によるアンサンブル演奏会。入場無料（事前申込制）。",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "2024-family-classic-concert-34-dq3",
     "title": "第34回ファミリークラシックコンサート ～ドラゴンクエストの世界～",
     "franchise": "ドラゴンクエスト",
@@ -1360,6 +1460,39 @@
     ],
     "url": "http://sugimania.com/concert/2024.html",
     "notes": "主催：公益財団法人久留米文化振興会。",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-senzoku-gmb-6th",
+    "title": "第6回洗足ゲーム音楽ブラス",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "モンスターハンター4",
+      "キングダム ハーツII",
+      "ゼルダの伝説 ティアーズ オブ ザ キングダム",
+      "桃太郎電鉄",
+      "トトリのアトリエ",
+      "星のカービィ ディスカバリー",
+      "NieR:Automata",
+      "ポケットモンスター サン・ムーン",
+      "GRAVITY DAZE 2"
+    ],
+    "performers": [
+      "洗足ゲーム音楽ブラス"
+    ],
+    "performances": [
+      {
+        "date": "2024-08-17",
+        "open": "15:30",
+        "start": "16:30",
+        "venue": "麻生市民館 大ホール",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "url": "https://sites.google.com/view/senzokugmb/過去の演奏会他",
+    "notes": "音楽大学の在学生・卒業生の有志による吹奏楽団。",
     "updated_at": "2026-12-06"
   },
   {
@@ -1994,6 +2127,35 @@
     ],
     "url": "https://autumn-leaf.org/第19回定期演奏会/",
     "notes": "PCゲームを中心とした楽曲を演奏。",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-tonnura-wind-lv1",
+    "title": "トンヌラウインドオーケストラ Lv.1えんそうかい",
+    "franchise": "ドラゴンクエスト",
+    "format": "吹奏楽",
+    "amateur": true,
+    "works": [
+      "ドラゴンクエストI",
+      "ドラゴンクエストII",
+      "ドラゴンクエストIII"
+    ],
+    "series": [
+      "ドラゴンクエスト"
+    ],
+    "performers": [
+      "トンヌラウインドオーケストラ",
+      "大澤一友（指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2024-10-14",
+        "venue": "蕨市民会館 コンクレレホール",
+        "prefecture": "埼玉県"
+      }
+    ],
+    "url": "https://www.concertsquare.jp/blog/2024/2024100732.html",
+    "notes": "ドラゴンクエストのロトシリーズ（I～III）の楽曲を吹奏楽で演奏。",
     "updated_at": "2026-12-06"
   },
   {
