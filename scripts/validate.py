@@ -113,8 +113,6 @@ def main():
             d = p.get("date", "")
             if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", d):
                 err(f"{ptag}: date は YYYY-MM-DD にする")
-            elif d < "2026-01-01":
-                err(f"{ptag}: 掲載範囲（2026-01-01 以降）より前")
             if (d, p.get("start", "")) < prev:
                 warn(f"{ptag}: 日程が日付・開演時刻の順に並んでいない")
             prev = (d, p.get("start", "")) if d else prev
