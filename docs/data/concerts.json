@@ -22,6 +22,43 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2024-gust-30th-premium-live",
+    "title": "ガスト30周年記念 プレミアムライブ",
+    "franchise": "複数作品",
+    "format": "歌唱",
+    "performers": [
+      "ACRYLICSTAB",
+      "霜月はるか",
+      "茶太",
+      "平山笑美",
+      "mao",
+      "真理絵",
+      "みとせのりこ",
+      "山本美禰子",
+      "のぐちゆり（MC）",
+      "岸田メル（MC）"
+    ],
+    "performances": [
+      {
+        "date": "2024-01-14",
+        "open": "14:15",
+        "start": "15:00",
+        "venue": "KT Zepp Yokohama",
+        "prefecture": "神奈川県"
+      },
+      {
+        "date": "2024-01-14",
+        "open": "17:45",
+        "start": "18:30",
+        "venue": "KT Zepp Yokohama",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "url": "https://www.gamecity.ne.jp/event/2023/gust30th/information/",
+    "notes": "ゲームブランド「ガスト」の30周年記念ライブ。「アトリエ」シリーズなどの楽曲を歌ってきたアーティストが出演。昼夜2公演。",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "2024-ritter-der-musik-6th",
     "title": "Ritter der Musik 第6回演奏会",
     "franchise": "ファイアーエムブレム",
@@ -45,6 +82,28 @@
     ],
     "url": "https://rdmwebpage.sonnabakana.com/history.html",
     "notes": "『ファイアーエムブレム 風花雪月』を中心に演奏。",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-she-is-legend-tour-extreme-flag-final",
+    "title": "She is Legend Live Tour 2023 “Extreme Flag” ファイナル",
+    "franchise": "ヘブンバーンズレッド",
+    "format": "歌唱",
+    "series": [
+      "ヘブンバーンズレッド"
+    ],
+    "performers": [
+      "She is Legend（XAI、鈴木このみ）"
+    ],
+    "performances": [
+      {
+        "date": "2024-01-21",
+        "venue": "豊洲PIT",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.famitsu.com/news/202309/22313978.html",
+    "notes": "『ヘブンバーンズレッド』の劇中バンドによる初の全国ツアー（2023年9月〜）のファイナル公演。",
     "updated_at": "2026-12-06"
   },
   {
@@ -1081,6 +1140,109 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2024-she-is-legend-zepp-tour-we-are-shunmin-ryodan",
+    "title": "She is Legend Zepp Tour 2024 “We are 春眠旅団”",
+    "franchise": "ヘブンバーンズレッド",
+    "format": "歌唱",
+    "series": [
+      "ヘブンバーンズレッド"
+    ],
+    "performers": [
+      "She is Legend（XAI、鈴木このみ）"
+    ],
+    "performances": [
+      {
+        "date": "2024-05-11",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "Zepp Haneda（TOKYO）",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2024-05-19",
+        "open": "16:00",
+        "start": "17:00",
+        "venue": "Zepp Osaka Bayside",
+        "prefecture": "大阪府"
+      },
+      {
+        "date": "2024-06-09",
+        "open": "16:00",
+        "start": "17:00",
+        "venue": "Zepp Sapporo",
+        "prefecture": "北海道"
+      },
+      {
+        "date": "2024-06-16",
+        "open": "16:00",
+        "start": "17:00",
+        "venue": "Zepp Nagoya",
+        "prefecture": "愛知県"
+      },
+      {
+        "date": "2024-06-22",
+        "open": "16:00",
+        "start": "17:00",
+        "venue": "Zepp Fukuoka",
+        "prefecture": "福岡県"
+      }
+    ],
+    "url": "https://www.phileweb.com/news/hobby/202401/23/6881.html",
+    "notes": "2ndアルバム『春眠旅団』を携えたZeppツアー。",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-towatsugai-concert",
+    "title": "トワツガイコンサート 2024～鳥籠で見る夢～",
+    "franchise": "トワツガイ",
+    "format": "歌唱",
+    "series": [
+      "トワツガイ"
+    ],
+    "performers": [
+      "オーケストラ レゼル",
+      "近藤玲奈",
+      "立花理香",
+      "立花日菜",
+      "高橋李依",
+      "鬼頭明里",
+      "日向未南",
+      "石原夏織",
+      "Lynn",
+      "富田美憂（5/12）",
+      "上田麗奈（5/12）"
+    ],
+    "performances": [
+      {
+        "date": "2024-05-11",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "LINE CUBE SHIBUYA",
+        "prefecture": "東京都",
+        "source": "https://anime.eiga.com/event/165188/"
+      },
+      {
+        "date": "2024-05-12",
+        "open": "12:00",
+        "start": "13:00",
+        "venue": "LINE CUBE SHIBUYA",
+        "prefecture": "東京都",
+        "source": "https://anime.eiga.com/event/165189/"
+      },
+      {
+        "date": "2024-05-12",
+        "open": "16:00",
+        "start": "17:00",
+        "venue": "LINE CUBE SHIBUYA",
+        "prefecture": "東京都",
+        "source": "https://anime.eiga.com/event/165190/"
+      }
+    ],
+    "url": "https://anime.eiga.com/event/165188/",
+    "notes": "オーケストラの演奏とキャストの歌唱による公演。全3部。",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "2024-kyoto-so-dq3",
     "title": "ドラゴンクエスト スペシャルコンサート すぎやまこういち 交響組曲「ドラゴンクエストⅢ」そして伝説へ…",
     "franchise": "ドラゴンクエスト",
@@ -1139,6 +1301,46 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2024-tokimeki-memorial-30th-anniversary-live",
+    "title": "ときめきメモリアル 30th ANNIVERSARY LIVE エモーショナル presented by TOKYO MX",
+    "franchise": "ときめきメモリアル",
+    "format": "歌唱",
+    "series": [
+      "ときめきメモリアル"
+    ],
+    "performers": [
+      "金月真美",
+      "関根明子",
+      "中友子",
+      "川口雅代",
+      "菅原祥子",
+      "黒崎彩子",
+      "笹木綾子",
+      "五十嵐麗",
+      "鉄炮塚葉子",
+      "栗原みきこ",
+      "よしきくりん",
+      "菊池志穂",
+      "津野田なるみ",
+      "うえだゆうじ"
+    ],
+    "performances": [
+      {
+        "date": "2024-05-18",
+        "venue": "立川ステージガーデン",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2024-05-19",
+        "venue": "立川ステージガーデン",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.inside-games.jp/article/2024/02/22/152953.html",
+    "notes": "シリーズ30周年記念ライブ。キャスト14名が出演。",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "2024-cityphil-dq3-suntory",
     "title": "東京シティ・フィルのドラゴンクエスト すぎやまこういち 交響組曲「ドラゴンクエストⅢ」そして伝説へ…",
     "franchise": "ドラゴンクエスト",
@@ -1164,6 +1366,48 @@
     ],
     "url": "http://sugimania.com/concert/2024.html",
     "notes": "曲目：すぎやまこういち／交響組曲「ドラゴンクエストⅢ」そして伝説へ…。主催：一般社団法人東京シティ・フィルハーモニック管弦楽団。",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-persona-live-tour-more-ahead",
+    "title": "PERSONA LIVE TOUR 2024 -more ahead-",
+    "franchise": "ペルソナ",
+    "format": "歌唱",
+    "works": [
+      "ペルソナ3 リロード",
+      "ペルソナ5"
+    ],
+    "series": [
+      "ペルソナ3 リロード",
+      "ペルソナ5"
+    ],
+    "performers": [
+      "Lyn（稲泉りん）",
+      "高橋あず美",
+      "Lotus Juice",
+      "VaVa（DJ）",
+      "小西利樹（ギター）",
+      "PERSONA DANCERS"
+    ],
+    "performances": [
+      {
+        "date": "2024-05-31",
+        "venue": "なんばHatch",
+        "prefecture": "大阪府"
+      },
+      {
+        "date": "2024-06-07",
+        "venue": "KT Zepp Yokohama",
+        "prefecture": "神奈川県"
+      },
+      {
+        "date": "2024-06-08",
+        "venue": "KT Zepp Yokohama",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "url": "https://www.famitsu.com/news/202401/31332988.html",
+    "notes": "『ペルソナ3 リロード』と『ペルソナ5』シリーズの楽曲によるライブ。台湾公演もあり（国外のため除外）。",
     "updated_at": "2026-12-06"
   },
   {
@@ -1226,6 +1470,39 @@
     ],
     "url": "https://www.famitsu.com/news/202403/15337423.html",
     "notes": "歴代シリーズの楽曲に加え、『ファイナルファンタジーXIV』の初演奏曲や『ファイナルファンタジーXVI』の楽曲を演奏。",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-hakuoki-shiran-orchestra-concert",
+    "title": "薄桜鬼 ～紫蘭管弦宴（しらんオーケストラコンサート）～",
+    "franchise": "薄桜鬼",
+    "format": "歌唱",
+    "series": [
+      "薄桜鬼"
+    ],
+    "performers": [
+      "吉岡亜衣加",
+      "佐々木新平（指揮）",
+      "グランドフィルハーモニック東京",
+      "三木眞一郎（声の出演）",
+      "森久保祥太郎（昼の部）",
+      "吉野裕行（夜の部）"
+    ],
+    "performances": [
+      {
+        "date": "2024-06-08",
+        "venue": "東京オペラシティ コンサートホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2024-06-08",
+        "venue": "東京オペラシティ コンサートホール",
+        "prefecture": "東京都",
+        "source": "https://anime.eiga.com/event/165832/"
+      }
+    ],
+    "url": "https://anime.eiga.com/event/165831/",
+    "notes": "オーケストラ演奏に、主題歌を歌う吉岡亜衣加とキャストが出演。昼の部（14:00開演）と夜の部の2回公演。",
     "updated_at": "2026-12-06"
   },
   {
@@ -2259,6 +2536,40 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2024-pawapuro-30th-concert",
+    "title": "パワフルプロ野球30周年記念コンサート",
+    "franchise": "実況パワフルプロ野球",
+    "format": "歌唱",
+    "series": [
+      "実況パワフルプロ野球"
+    ],
+    "performers": [
+      "gaQdan（演奏）",
+      "米倉千尋",
+      "堀内恵子",
+      "東野純直"
+    ],
+    "performances": [
+      {
+        "date": "2024-10-14",
+        "open": "14:30",
+        "start": "15:30",
+        "venue": "Bunkamura オーチャードホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2024-10-14",
+        "open": "18:30",
+        "start": "19:30",
+        "venue": "Bunkamura オーチャードホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.famitsu.com/article/202409/19197",
+    "notes": "シリーズの歴代主題歌を歌ったシンガーが出演し、オーケストラ「gaQdan」が演奏。昼夜2公演。",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "2024-cityphil-dq1-2-suntory",
     "title": "東京シティ・フィルのドラゴンクエスト すぎやまこういち 交響組曲「ドラゴンクエストⅠ」、交響組曲「ドラゴンクエストⅡ」悪霊の神々",
     "franchise": "ドラゴンクエスト",
@@ -2410,6 +2721,27 @@
     ],
     "url": "https://www.inside-games.jp/article/2024/10/29/160933.html",
     "notes": "公式バンドによる生演奏と朗読劇を組み合わせた公演。昼・夜の2回公演。",
+    "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-steins-gate-15th-live-one-world",
+    "title": "STEINS;GATE 15th LIVE -ONE WORLD-",
+    "franchise": "STEINS;GATE",
+    "format": "歌唱",
+    "series": [
+      "STEINS;GATE"
+    ],
+    "performances": [
+      {
+        "date": "2024-10-27",
+        "open": "16:00",
+        "start": "17:00",
+        "venue": "松戸 森のホール21 大ホール",
+        "prefecture": "千葉県"
+      }
+    ],
+    "url": "https://anime.eiga.com/event/168423/",
+    "notes": "シリーズ15周年記念ライブ。声優陣によるボイスドラマと、アーティストのライブ。",
     "updated_at": "2026-12-06"
   },
   {
