@@ -8543,6 +8543,33 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2017-jagmo-touhou-3",
+    "title": "東方Project × JAGMO『幻想郷の交響楽団』シリーズ第3弾",
+    "franchise": "東方Project",
+    "format": "オーケストラ",
+    "series": [
+      "東方Project"
+    ],
+    "performers": [
+      "JAGMO"
+    ],
+    "performances": [
+      {
+        "date": "2017-05-03",
+        "venue": "東京オペラシティ コンサートホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2017-05-03",
+        "venue": "東京オペラシティ コンサートホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "昼夜2回公演。",
+    "url": "https://x.com/jagjagmo/status/813591634105335808",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2017-piano-collections-ffxv-concert",
     "title": "Piano Collections FINAL FANTASY XV -夜に満ちる律べ- CONCERT",
     "franchise": "ファイナルファンタジー",
