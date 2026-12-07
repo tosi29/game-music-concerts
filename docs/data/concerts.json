@@ -1913,6 +1913,37 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2009-video-games-live-japan",
+    "title": "VIDEO GAMES LIVE in JAPAN",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "performers": [
+      "東京ニューシティ管弦楽団",
+      "洗足学園音楽大学フレーバーコーラス隊",
+      "ジャック・ウォール（指揮）",
+      "トミー・タラリコ"
+    ],
+    "performances": [
+      {
+        "date": "2009-09-21",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "東京国際フォーラム ホールA",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2009-09-22",
+        "open": "13:00",
+        "start": "14:00",
+        "venue": "東京国際フォーラム ホールA",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "ゲームの映像と演出を交えたオーケストラコンサート。",
+    "url": "https://www.promax.co.jp/archives/event/202312317",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2009-tmbq-dq-0924",
     "title": "第5回 東京メトロポリタン・ブラス・クインテット 旭川公演",
     "franchise": "ドラゴンクエスト",
@@ -2777,6 +2808,72 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2012-mh-shuryo-ongakusai-tour",
+    "title": "モンスターハンター オーケストラコンサートツアー 狩猟音楽祭2012",
+    "franchise": "モンスターハンター",
+    "format": "オーケストラ",
+    "series": [
+      "モンスターハンター"
+    ],
+    "performers": [
+      "栗田博文（指揮）",
+      "東京フィルハーモニー交響楽団（東京・新潟公演）",
+      "名古屋フィルハーモニー交響楽団（愛知公演）",
+      "九州交響楽団（福岡公演）",
+      "大阪交響楽団（兵庫公演）",
+      "広島交響楽団（広島公演）",
+      "BlackLute（ゲスト）",
+      "HIDE×HIDE（ゲスト、東京公演）",
+      "Ikuko（ゲスト、東京公演）"
+    ],
+    "performances": [
+      {
+        "date": "2012-08-18",
+        "open": "16:00",
+        "start": "17:00",
+        "venue": "東京国際フォーラム ホールA",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2012-08-19",
+        "open": "16:30",
+        "start": "17:00",
+        "venue": "中京大学文化市民会館 オーロラホール (名古屋市民会館)",
+        "prefecture": "愛知県"
+      },
+      {
+        "date": "2012-08-25",
+        "open": "16:30",
+        "start": "17:00",
+        "venue": "福岡サンパレス コンサートホール",
+        "prefecture": "福岡県"
+      },
+      {
+        "date": "2012-09-02",
+        "open": "16:30",
+        "start": "17:00",
+        "venue": "新潟県民会館 大ホール",
+        "prefecture": "新潟県"
+      },
+      {
+        "date": "2012-09-08",
+        "open": "16:15",
+        "start": "17:00",
+        "venue": "神戸国際会館 こくさいホール",
+        "prefecture": "兵庫県"
+      },
+      {
+        "date": "2012-09-30",
+        "open": "16:30",
+        "start": "17:00",
+        "venue": "広島市文化交流会館",
+        "prefecture": "広島県"
+      }
+    ],
+    "url": "https://www.promax.co.jp/archives/event/20214303",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2012-family-classic-26",
     "title": "第26回ファミリークラシックコンサート ～ドラゴンクエストの世界～ 交響組曲「ドラゴンクエストⅩ」目覚めし五つの種族",
     "franchise": "ドラゴンクエスト",
@@ -3007,6 +3104,36 @@
       }
     ],
     "url": "https://www.jp.square-enix.com/music/event/articles/Distant_Worlds_THE_CELEBRATION.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2013-one-night-rebirth",
+    "title": "One Night Re:Birth",
+    "franchise": "サガ",
+    "format": "バンド",
+    "series": [
+      "サガ シリーズ"
+    ],
+    "performers": [
+      "伊藤賢治（キーボード）",
+      "土屋玲子（ヴァイオリン）",
+      "寺前甲（ギター）",
+      "上倉紀行（ギター・キーボード）",
+      "榎本敦（ベース）",
+      "山内優（ドラム）",
+      "和田貴史（マニピュレーター）"
+    ],
+    "performances": [
+      {
+        "date": "2013-02-24",
+        "open": "15:30",
+        "start": "16:30",
+        "venue": "日本橋三井ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "伊藤賢治のバンドが、アルバム「Re:Birth」シリーズの楽曲を生演奏するライブ。",
+    "url": "https://www.promax.co.jp/archives/event/20212068",
     "updated_at": "2026-12-07"
   },
   {
@@ -3301,6 +3428,65 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2013-lightning-returns-ffxiii-special-live",
+    "title": "ライトニング リターンズ ファイナルファンタジー XIII〜スペシャル・ライブ・イベント〜",
+    "franchise": "ファイナルファンタジー",
+    "format": "アンサンブル",
+    "series": [
+      "ファイナルファンタジーXIII"
+    ],
+    "performers": [
+      "金子飛鳥ストリングス",
+      "鈴木光人"
+    ],
+    "performances": [
+      {
+        "date": "2013-10-24",
+        "open": "18:30",
+        "start": "19:00",
+        "venue": "渋谷WWW",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジーXIII"
+        ]
+      }
+    ],
+    "notes": "発売前の「ライトニング リターンズ ファイナルファンタジーXIII」の音楽を映像付きで演奏するライブ。トークコーナーあり。",
+    "url": "https://www.promax.co.jp/archives/event/20212703",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2014-one-night-rebirth-again",
+    "title": "One Night Re:Birth Again",
+    "franchise": "サガ",
+    "format": "バンド",
+    "series": [
+      "サガ シリーズ"
+    ],
+    "performers": [
+      "伊藤賢治（キーボード）",
+      "土屋玲子（ヴァイオリン）",
+      "寺前甲（ギター）",
+      "上倉紀行（ギター・キーボード）",
+      "榎本敦（ベース）",
+      "山内優（ドラム）",
+      "和田貴史（マニピュレーター）",
+      "河津秋敏（ゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2014-01-18",
+        "open": "17:00",
+        "start": "17:30",
+        "venue": "新宿文化センター 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "伊藤賢治のバンドが、アルバム「Re:Birth」シリーズの楽曲を生演奏するライブ。",
+    "url": "https://www.promax.co.jp/archives/event/20214874",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2014-tpo-dq",
     "title": "テレビ朝日開局55周年記念 tv asahi なんでも！クラシック 2014 すぎやまこういちのドラゴンクエスト vs ワーグナーのニーベルングの指輪 ～ふたつの壮大な名曲！そして伝説へ～",
     "franchise": "ドラゴンクエスト",
@@ -3525,6 +3711,33 @@
       }
     ],
     "url": "http://sugimania.com/concert/2014.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2014-mh-10th-shuryo-ongakusai",
+    "title": "モンスターハンター10周年記念オーケストラコンサート〜狩猟音楽祭2014〜",
+    "franchise": "モンスターハンター",
+    "format": "オーケストラ",
+    "series": [
+      "モンスターハンター"
+    ],
+    "performances": [
+      {
+        "date": "2014-08-16",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "東京国際フォーラム ホールA",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2014-08-17",
+        "open": "16:15",
+        "start": "17:00",
+        "venue": "オリックス劇場",
+        "prefecture": "大阪府"
+      }
+    ],
+    "url": "https://www.promax.co.jp/archives/event/20226114",
     "updated_at": "2026-12-07"
   },
   {
@@ -3756,6 +3969,67 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2015-zelda-symphony-majoras-mask-3d",
+    "title": "ゼルダの伝説シンフォニー ムジュラの仮面 3D発売記念コンサート",
+    "franchise": "ゼルダの伝説",
+    "format": "オーケストラ",
+    "series": [
+      "ゼルダの伝説 シリーズ"
+    ],
+    "performers": [
+      "東京フィルハーモニー交響楽団",
+      "竹本泰蔵（指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2015-02-07",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "東京国際フォーラム ホールA",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "「ゼルダの伝説」シリーズの音楽をゲーム映像とともに演奏する「Symphony of the Goddesses」の日本公演。",
+    "url": "https://www.promax.co.jp/archives/event/20212456",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2015-sengoku-musou-10th-concert",
+    "title": "戦国無双 10周年記念コンサート",
+    "franchise": "戦国無双",
+    "format": "バンド",
+    "series": [
+      "戦国無双 シリーズ"
+    ],
+    "performers": [
+      "AUN J クラシック・オーケストラ",
+      "草尾毅",
+      "竹本英史",
+      "山田真一",
+      "松風雅也",
+      "庄司宇芽香"
+    ],
+    "performances": [
+      {
+        "date": "2015-02-08",
+        "open": "12:00",
+        "start": "13:00",
+        "venue": "東京国際フォーラム ホールA",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2015-02-08",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "東京国際フォーラム ホールA",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "和楽器とバンドの生演奏に、声優による朗読劇とトークを交えたコンサート。",
+    "url": "https://www.promax.co.jp/archives/event/20212461",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2015-tmbq-dqx",
     "title": "第4回 東京メトロポリタン・ブラス・クインテット 京都公演 ～バッハからドラゴンクエスト&ザ・タイガースまで～ TMBQ×すぎやまこういち",
     "franchise": "ドラゴンクエスト",
@@ -3946,6 +4220,45 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2015-saga-25th-live-one-night-rebirth",
+    "title": "SaGa 25th Anniversary Live One Night Re:Birth",
+    "franchise": "サガ",
+    "format": "バンド",
+    "series": [
+      "サガ シリーズ"
+    ],
+    "performers": [
+      "伊藤賢治（キーボード）",
+      "岸川恭子（ボーカル）",
+      "土屋玲子（ヴァイオリン）",
+      "寺前甲（ギター）",
+      "上倉紀行（ギター・キーボード）",
+      "榎本敦（ベース）",
+      "山内優（ドラム）",
+      "和田貴史（マニピュレーター）",
+      "河津秋敏（スペシャルゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2015-05-09",
+        "open": "17:30",
+        "start": "18:00",
+        "venue": "渋谷公会堂",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2015-05-10",
+        "open": "16:30",
+        "start": "17:00",
+        "venue": "松下IMPホール",
+        "prefecture": "大阪府"
+      }
+    ],
+    "notes": "伊藤賢治のロックバンドによる、サガシリーズのバトル曲のライブ。",
+    "url": "https://www.promax.co.jp/archives/event/20212687",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2015-tmso-dqiv-0524",
     "title": "すぎやまこういち×東京都交響楽団 ドラゴンクエストコンサート 交響組曲「ドラゴンクエストⅣ」導かれし者たち",
     "franchise": "ドラゴンクエスト",
@@ -4026,6 +4339,39 @@
       }
     ],
     "url": "http://sugimania.com/concert/2015.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2015-mh-shuryo-ongakusai",
+    "title": "モンスターハンター オーケストラコンサート 狩猟音楽祭2015",
+    "franchise": "モンスターハンター",
+    "format": "オーケストラ",
+    "series": [
+      "モンスターハンター"
+    ],
+    "performers": [
+      "栗田博文（指揮）",
+      "東京フィルハーモニー交響楽団（東京公演）",
+      "京都フィルハーモニー室内合奏団（大阪公演）",
+      "HIDE×HIDE（ゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2015-08-23",
+        "open": "16:00",
+        "start": "17:00",
+        "venue": "東京国際フォーラム ホールA",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2015-08-30",
+        "open": "16:00",
+        "start": "17:00",
+        "venue": "オリックス劇場",
+        "prefecture": "大阪府"
+      }
+    ],
+    "url": "https://www.promax.co.jp/archives/event/20213420",
     "updated_at": "2026-12-07"
   },
   {
@@ -4111,6 +4457,39 @@
       }
     ],
     "url": "http://sugimania.com/concert/2015.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2015-super-mario-30th-live",
+    "title": "スーパーマリオ30周年記念ライブ",
+    "franchise": "スーパーマリオ",
+    "format": "バンド",
+    "series": [
+      "スーパーマリオ シリーズ"
+    ],
+    "performers": [
+      "スーパーマリオスペシャルバンド",
+      "笹路正徳（音楽監督・キーボード）",
+      "近藤浩治",
+      "手塚卓志"
+    ],
+    "performances": [
+      {
+        "date": "2015-09-20",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "大阪国際会議場 (グランキューブ大阪) メインホール",
+        "prefecture": "大阪府"
+      },
+      {
+        "date": "2015-09-21",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "東京国際フォーラム ホールA",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.promax.co.jp/archives/event/20213927",
     "updated_at": "2026-12-07"
   },
   {
@@ -4211,6 +4590,63 @@
       }
     ],
     "url": "http://sugimania.com/concert/2015.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2015-tales-of-20th-orchestra-concert",
+    "title": "20th Anniversary テイルズ オブ オーケストラ コンサート",
+    "franchise": "テイルズ オブ",
+    "format": "オーケストラ",
+    "series": [
+      "テイルズ オブ"
+    ],
+    "performers": [
+      "東京フィルハーモニー交響楽団"
+    ],
+    "performances": [
+      {
+        "date": "2015-12-09",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "東京国際フォーラム ホールA",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.promax.co.jp/archives/event/20214017",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-seiken-densetsu-live-echoes-of-mana",
+    "title": "聖剣伝説LIVE ～Echoes of Mana～",
+    "franchise": "聖剣伝説",
+    "format": "バンド",
+    "series": [
+      "聖剣伝説 シリーズ"
+    ],
+    "performers": [
+      "伊藤賢治（ピアノ・キーボード）",
+      "上倉紀行",
+      "太田光宏",
+      "吉池千秋",
+      "滝山清貴",
+      "藤本記子（ボーカル）",
+      "岸川恭子（ボーカル）",
+      "Stereophonik",
+      "成田勤（ゲスト奏者）",
+      "石井浩一（スペシャルゲスト）",
+      "菊田裕樹（スペシャルゲスト）",
+      "下村陽子（スペシャルゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2016-01-30",
+        "open": "16:00",
+        "start": "17:00",
+        "venue": "中野サンプラザホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.promax.co.jp/archives/event/20211539",
     "updated_at": "2026-12-07"
   },
   {
@@ -4732,6 +5168,196 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2016-granblue-fantasy-orchestra-sora-no-kanade",
+    "title": "GRANBLUE FANTASY ORCHESTRA - SORA NO KANADE -",
+    "franchise": "グランブルーファンタジー",
+    "format": "オーケストラ",
+    "series": [
+      "グランブルーファンタジー"
+    ],
+    "performers": [
+      "栗田博文（指揮）",
+      "東京フィルハーモニー交響楽団（東京・福岡・大阪10/1公演）",
+      "大阪交響楽団（大阪10/10公演）",
+      "仙台フィルハーモニー管弦楽団（宮城公演）",
+      "札幌交響楽団（北海道公演）",
+      "植松伸夫（ゲスト）",
+      "成田勤（ゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2016-08-12",
+        "open": "13:00",
+        "start": "14:00",
+        "venue": "Bunkamura オーチャードホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2016-08-12",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "Bunkamura オーチャードホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2016-08-13",
+        "open": "12:00",
+        "start": "13:00",
+        "venue": "Bunkamura オーチャードホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2016-08-13",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "Bunkamura オーチャードホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2016-09-18",
+        "open": "12:00",
+        "start": "13:00",
+        "venue": "福岡サンパレス コンサートホール",
+        "prefecture": "福岡県"
+      },
+      {
+        "date": "2016-09-18",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "福岡サンパレス コンサートホール",
+        "prefecture": "福岡県"
+      },
+      {
+        "date": "2016-09-19",
+        "open": "12:00",
+        "start": "13:00",
+        "venue": "福岡サンパレス コンサートホール",
+        "prefecture": "福岡県"
+      },
+      {
+        "date": "2016-09-19",
+        "open": "16:00",
+        "start": "17:00",
+        "venue": "福岡サンパレス コンサートホール",
+        "prefecture": "福岡県"
+      },
+      {
+        "date": "2016-10-01",
+        "open": "12:00",
+        "start": "13:00",
+        "venue": "ザ・シンフォニーホール",
+        "prefecture": "大阪府"
+      },
+      {
+        "date": "2016-10-01",
+        "open": "16:00",
+        "start": "17:00",
+        "venue": "ザ・シンフォニーホール",
+        "prefecture": "大阪府"
+      },
+      {
+        "date": "2016-10-10",
+        "open": "13:00",
+        "start": "14:00",
+        "venue": "ザ・シンフォニーホール",
+        "prefecture": "大阪府"
+      },
+      {
+        "date": "2016-10-10",
+        "open": "17:30",
+        "start": "18:30",
+        "venue": "ザ・シンフォニーホール",
+        "prefecture": "大阪府"
+      },
+      {
+        "date": "2016-12-24",
+        "open": "13:00",
+        "start": "14:00",
+        "venue": "東京エレクトロンホール宮城 大ホール",
+        "prefecture": "宮城県"
+      },
+      {
+        "date": "2016-12-24",
+        "open": "17:30",
+        "start": "18:30",
+        "venue": "東京エレクトロンホール宮城 大ホール",
+        "prefecture": "宮城県"
+      },
+      {
+        "date": "2016-12-25",
+        "open": "12:00",
+        "start": "13:00",
+        "venue": "東京エレクトロンホール宮城 大ホール",
+        "prefecture": "宮城県"
+      },
+      {
+        "date": "2016-12-25",
+        "open": "16:30",
+        "start": "17:30",
+        "venue": "東京エレクトロンホール宮城 大ホール",
+        "prefecture": "宮城県"
+      },
+      {
+        "date": "2017-01-07",
+        "open": "13:00",
+        "start": "14:00",
+        "venue": "札幌コンサートホール Kitara",
+        "prefecture": "北海道"
+      },
+      {
+        "date": "2017-01-07",
+        "open": "17:30",
+        "start": "18:30",
+        "venue": "札幌コンサートホール Kitara",
+        "prefecture": "北海道"
+      },
+      {
+        "date": "2017-01-08",
+        "open": "12:00",
+        "start": "13:00",
+        "venue": "札幌コンサートホール Kitara",
+        "prefecture": "北海道"
+      },
+      {
+        "date": "2017-01-08",
+        "open": "16:30",
+        "start": "17:30",
+        "venue": "札幌コンサートホール Kitara",
+        "prefecture": "北海道"
+      },
+      {
+        "date": "2017-08-12",
+        "open": "12:30",
+        "start": "13:30",
+        "venue": "東京オペラシティ・コンサートホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2017-08-12",
+        "open": "17:30",
+        "start": "18:30",
+        "venue": "東京オペラシティ・コンサートホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2017-08-13",
+        "open": "11:00",
+        "start": "12:00",
+        "venue": "東京オペラシティ・コンサートホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2017-08-13",
+        "open": "16:00",
+        "start": "17:00",
+        "venue": "東京オペラシティ・コンサートホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.promax.co.jp/archives/event/20211968",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2016-kyushu-so-dqvii",
     "title": "ドラゴンクエストコンサート 交響組曲「ドラゴンクエストⅦ」エデンの戦士たち",
     "franchise": "ドラゴンクエスト",
@@ -4757,6 +5383,36 @@
       }
     ],
     "url": "http://sugimania.com/concert/2016.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-mh-shuryo-ongakusai",
+    "title": "モンスターハンター オーケストラコンサート 狩猟音楽祭2016",
+    "franchise": "モンスターハンター",
+    "format": "オーケストラ",
+    "series": [
+      "モンスターハンター"
+    ],
+    "performers": [
+      "HIDE×HIDE（ゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2016-08-21",
+        "open": "16:00",
+        "start": "17:00",
+        "venue": "東京国際フォーラム ホールA",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2016-09-04",
+        "open": "16:00",
+        "start": "17:00",
+        "venue": "グランキューブ大阪",
+        "prefecture": "大阪府"
+      }
+    ],
+    "url": "https://www.promax.co.jp/archives/event/20211839",
     "updated_at": "2026-12-07"
   },
   {
@@ -4896,6 +5552,67 @@
       }
     ],
     "url": "http://sugimania.com/concert/2016.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-zelda-30th-anniversary-concert",
+    "title": "ゼルダの伝説 30周年記念コンサート",
+    "franchise": "ゼルダの伝説",
+    "format": "オーケストラ",
+    "series": [
+      "ゼルダの伝説 シリーズ"
+    ],
+    "performers": [
+      "竹本泰蔵（指揮）",
+      "京都フィルハーモニー室内合奏団（京都・大阪公演）",
+      "東京フィルハーモニー交響楽団（東京公演）",
+      "セントラル愛知交響楽団（名古屋公演）"
+    ],
+    "performances": [
+      {
+        "date": "2016-10-01",
+        "open": "16:15",
+        "start": "17:00",
+        "venue": "ロームシアター京都 メインホール",
+        "prefecture": "京都府"
+      },
+      {
+        "date": "2016-10-16",
+        "open": "13:00",
+        "start": "13:30",
+        "venue": "東京芸術劇場 コンサートホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2016-10-16",
+        "open": "17:30",
+        "start": "18:00",
+        "venue": "東京芸術劇場 コンサートホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2016-12-01",
+        "open": "18:15",
+        "start": "19:00",
+        "venue": "オリックス劇場",
+        "prefecture": "大阪府"
+      },
+      {
+        "date": "2016-12-04",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "Bunkamura オーチャードホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2016-12-14",
+        "open": "18:15",
+        "start": "19:00",
+        "venue": "日本特殊陶業市民会館 フォレストホール",
+        "prefecture": "愛知県"
+      }
+    ],
+    "url": "https://www.promax.co.jp/archives/event/20211859",
     "updated_at": "2026-12-07"
   },
   {
@@ -5102,6 +5819,30 @@
       }
     ],
     "url": "https://www.jp.square-enix.com/music/event/articles/SaGa_Orchestra_Concert_2016.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-tales-of-orchestra-concert",
+    "title": "テイルズ オブ オーケストラコンサート2016",
+    "franchise": "テイルズ オブ",
+    "format": "オーケストラ",
+    "series": [
+      "テイルズ オブ"
+    ],
+    "performers": [
+      "東京フィルハーモニー交響楽団",
+      "FLOW（ゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2016-11-30",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "東京国際フォーラム ホールA",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.promax.co.jp/archives/event/20211912",
     "updated_at": "2026-12-07"
   },
   {
@@ -5503,6 +6244,68 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2017-kirby-25th-orchestra-concert",
+    "title": "星のカービィ25周年記念オーケストラコンサート",
+    "franchise": "星のカービィ",
+    "format": "オーケストラ",
+    "series": [
+      "星のカービィ シリーズ"
+    ],
+    "performers": [
+      "竹本泰蔵（指揮）",
+      "東京フィルハーモニー交響楽団（東京公演）",
+      "大阪交響楽団（大阪公演）",
+      "桜井政博（スペシャルゲスト、東京公演）",
+      "大本眞基子（スペシャルゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2017-04-16",
+        "open": "12:45",
+        "start": "13:30",
+        "venue": "Bunkamura オーチャードホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2017-04-16",
+        "open": "17:15",
+        "start": "18:00",
+        "venue": "Bunkamura オーチャードホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2017-06-18",
+        "open": "12:15",
+        "start": "13:00",
+        "venue": "オリックス劇場",
+        "prefecture": "大阪府"
+      },
+      {
+        "date": "2017-06-18",
+        "open": "16:00",
+        "start": "17:00",
+        "venue": "オリックス劇場",
+        "prefecture": "大阪府"
+      },
+      {
+        "date": "2017-07-20",
+        "open": "18:15",
+        "start": "19:00",
+        "venue": "Bunkamura オーチャードホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2017-07-21",
+        "open": "18:15",
+        "start": "19:00",
+        "venue": "Bunkamura オーチャードホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.promax.co.jp/archives/event/20213585",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2017-osaka-phil-dqiv",
     "title": "大阪フィルのドラゴンクエスト 交響組曲｢ドラゴンクエストIV｣導かれし者たち すぎやまこういち",
     "franchise": "ドラゴンクエスト",
@@ -5718,6 +6521,37 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2017-gyakuten-saiban-15th-orchestra-concert",
+    "title": "逆転裁判15周年記念 オーケストラコンサート",
+    "franchise": "逆転裁判",
+    "format": "オーケストラ",
+    "series": [
+      "逆転裁判"
+    ],
+    "performers": [
+      "東京フィルハーモニー交響楽団",
+      "栗田博文（指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2017-05-06",
+        "open": "13:15",
+        "start": "14:00",
+        "venue": "東京文化会館 大ホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2017-05-06",
+        "open": "17:45",
+        "start": "18:30",
+        "venue": "東京文化会館 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.promax.co.jp/archives/event/20213560",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2017-tmso-dqv",
     "title": "すぎやまこういち×東京都交響楽団 ドラゴンクエストコンサート 交響組曲「ドラゴンクエストV」天空の花嫁",
     "franchise": "ドラゴンクエスト",
@@ -5883,6 +6717,39 @@
       }
     ],
     "url": "http://sugimania.com/concert/2017.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-mh-shuryo-ongakusai",
+    "title": "モンスターハンター オーケストラコンサート 狩猟音楽祭2017",
+    "franchise": "モンスターハンター",
+    "format": "オーケストラ",
+    "series": [
+      "モンスターハンター"
+    ],
+    "performers": [
+      "栗田博文（指揮）",
+      "東京フィルハーモニー交響楽団（東京公演）",
+      "大阪交響楽団（大阪公演）",
+      "HIDE×HIDE（ゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2017-08-11",
+        "open": "16:00",
+        "start": "17:00",
+        "venue": "オリックス劇場",
+        "prefecture": "大阪府"
+      },
+      {
+        "date": "2017-08-26",
+        "open": "16:00",
+        "start": "17:00",
+        "venue": "東京国際フォーラム ホールA",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.promax.co.jp/archives/event/20212966",
     "updated_at": "2026-12-07"
   },
   {
@@ -6058,6 +6925,30 @@
       }
     ],
     "url": "http://sugimania.com/concert/2017.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-tales-of-orchestra-concert",
+    "title": "テイルズ オブ オーケストラコンサート 2017",
+    "franchise": "テイルズ オブ",
+    "format": "オーケストラ",
+    "series": [
+      "テイルズ オブ"
+    ],
+    "performers": [
+      "東京フィルハーモニー交響楽団",
+      "栗田博文（指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2017-11-07",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "東京国際フォーラム ホールA",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.promax.co.jp/archives/event/20212202",
     "updated_at": "2026-12-07"
   },
   {
@@ -6909,6 +7800,41 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2018-gyakuten-saiban-orchestra-concert",
+    "title": "逆転裁判オーケストラコンサート2018",
+    "franchise": "逆転裁判",
+    "format": "オーケストラ",
+    "series": [
+      "逆転裁判"
+    ],
+    "performers": [
+      "東京フィルハーモニー交響楽団",
+      "栗田博文（指揮）",
+      "近藤孝行（トークゲスト）",
+      "竹本英史（トークゲスト）",
+      "岩垂徳行（トークゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2018-04-15",
+        "open": "13:45",
+        "start": "14:30",
+        "venue": "Bunkamura オーチャードホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2018-04-15",
+        "open": "17:45",
+        "start": "18:30",
+        "venue": "Bunkamura オーチャードホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "昼公演と夜公演で演目が一部異なる。",
+    "url": "https://www.promax.co.jp/archives/event/20211012",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2018-yamakyo-dqvi",
     "title": "山形交響楽団 やまぎんホールシリーズ2018 『ドラゴンクエストの世界』",
     "franchise": "ドラゴンクエスト",
@@ -7094,6 +8020,37 @@
       }
     ],
     "url": "http://sugimania.com/concert/2018.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-gyakuten-saiban-live-objection",
+    "title": "逆転裁判LIVE OBJECTION！2018",
+    "franchise": "逆転裁判",
+    "format": "バンド",
+    "series": [
+      "逆転裁判"
+    ],
+    "performers": [
+      "岩垂徳行 SUPER BAND「ジャスティス」",
+      "岩垂徳行（キーボード）"
+    ],
+    "performances": [
+      {
+        "date": "2018-06-10",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "duo MUSIC EXCHANGE",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2018-06-10",
+        "open": "17:30",
+        "start": "18:00",
+        "venue": "duo MUSIC EXCHANGE",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.promax.co.jp/archives/event/20211216",
     "updated_at": "2026-12-07"
   },
   {
@@ -7455,6 +8412,30 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2018-tales-of-orchestra-concert",
+    "title": "テイルズ オブ オーケストラコンサート 2018",
+    "franchise": "テイルズ オブ",
+    "format": "オーケストラ",
+    "series": [
+      "テイルズ オブ"
+    ],
+    "performers": [
+      "東京フィルハーモニー交響楽団",
+      "栗田博文（指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2018-10-06",
+        "open": "13:00",
+        "start": "14:00",
+        "venue": "パシフィコ横浜 国立大ホール",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "url": "https://www.promax.co.jp/archives/event/20211424",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2018-tmbq-dqiii-xi",
     "title": "第15回 東京メトロポリタン・ブラス・クインテット 札幌公演",
     "franchise": "ドラゴンクエスト",
@@ -7506,6 +8487,52 @@
       }
     ],
     "url": "http://sugimania.com/concert/2018.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-zelda-concert",
+    "title": "ゼルダの伝説 コンサート 2018",
+    "franchise": "ゼルダの伝説",
+    "format": "オーケストラ",
+    "series": [
+      "ゼルダの伝説 シリーズ"
+    ],
+    "performers": [
+      "竹本泰蔵（指揮）",
+      "東京フィルハーモニー交響楽団（東京公演）",
+      "日本センチュリー交響楽団（大阪公演）"
+    ],
+    "performances": [
+      {
+        "date": "2018-11-22",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "Bunkamura オーチャードホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2018-11-25",
+        "open": "12:15",
+        "start": "13:00",
+        "venue": "オリックス劇場",
+        "prefecture": "大阪府"
+      },
+      {
+        "date": "2018-11-25",
+        "open": "16:15",
+        "start": "17:00",
+        "venue": "オリックス劇場",
+        "prefecture": "大阪府"
+      },
+      {
+        "date": "2018-12-14",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "Bunkamura オーチャードホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.promax.co.jp/archives/event/20211456",
     "updated_at": "2026-12-07"
   },
   {
