@@ -5702,6 +5702,48 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2014-njbp-plus-1",
+    "title": "NJBP+ ＠月のはなれ",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2014-11-18",
+        "open": "19:30",
+        "start": "20:00",
+        "venue": "月光荘サロン 月のはなれ",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "新日本BGMフィルの小編成によるサロンコンサート。編成は二重奏（ヴァイオリン、ピアノ）。",
+    "url": "https://njbp.org/concert/plus/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2014-njbp-plus-2",
+    "title": "NJBP+ 2nd ＠月のはなれ",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2014-11-19",
+        "open": "19:30",
+        "start": "20:00",
+        "venue": "月光荘サロン 月のはなれ",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "新日本BGMフィルの小編成によるサロンコンサート。編成は二重奏。",
+    "url": "https://njbp.org/concert/plus02/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2014-cosmosky-6th",
     "title": "コスモスカイオーケストラ 第6回定期演奏会",
     "franchise": "複数作品",
@@ -5777,6 +5819,27 @@
       }
     ],
     "url": "http://sugimania.com/concert/2014.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2015-njbp-plus-3",
+    "title": "NJBP+ 3rd 木管五重奏",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2015-01-10",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "名曲喫茶カデンツァ",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "新日本BGMフィルの小編成によるサロンコンサート。編成は木管五重奏。",
+    "url": "https://njbp.org/concert/plus03/",
     "updated_at": "2026-12-07"
   },
   {
@@ -5953,6 +6016,27 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2015-njbp-plus-4",
+    "title": "NJBP+ 4th 弦楽三重奏＆金管三重奏",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2015-02-14",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "名曲喫茶カデンツァ",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "新日本BGMフィルの小編成によるサロンコンサート。編成は弦楽三重奏（ヴァイオリン、チェロ、ピアノ）金管三重奏（トランペット、トロンボーン、ピアノ）。",
+    "url": "https://njbp.org/concert/plus04/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2015-tmbq-dqx",
     "title": "第4回 東京メトロポリタン・ブラス・クインテット 京都公演 ～バッハからドラゴンクエスト&ザ・タイガースまで～ TMBQ×すぎやまこういち",
     "franchise": "ドラゴンクエスト",
@@ -6082,6 +6166,58 @@
     ],
     "notes": "ファイナルファンタジーシリーズの楽曲を吹奏楽で演奏するツアー。来場者が楽器を持って一緒に演奏する企画がある。",
     "url": "https://www.jp.square-enix.com/music/event/articles/brabra2015.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2015-njbp-plus-5",
+    "title": "NJBP+ 5th 弦楽四重奏",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2015-03-21",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "名曲喫茶カデンツァ",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "新日本BGMフィルの小編成によるサロンコンサート。編成は弦楽四重奏。",
+    "url": "https://njbp.org/concert/plus05/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2015-njbp-live-1-resurrection",
+    "title": "NJBP Live! #1 Resurrection",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "series": [
+      "ウィザードリィ 狂王の試練場",
+      "ソロモンの鍵",
+      "NIGHTS into Dreams...",
+      "ファイナルファンタジーIII",
+      "極上生徒会",
+      "ラジアントヒストリア",
+      "ストリートファイターII",
+      "LIVE A LIVE"
+    ],
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団",
+      "下村陽子（ゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2015-04-29",
+        "open": "18:40",
+        "start": "19:00",
+        "venue": "めぐろパーシモンホール 小ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://njbp.org/concert/live01/",
     "updated_at": "2026-12-07"
   },
   {
@@ -6378,6 +6514,27 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2015-njbp-plus-6",
+    "title": "NJBP+ 6th ピアノ連弾",
+    "franchise": "複数作品",
+    "format": "ピアノ",
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2015-05-23",
+        "open": "18:30",
+        "start": "19:00",
+        "venue": "名曲喫茶カデンツァ",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "新日本BGMフィルの小編成によるサロンコンサート。編成はピアノ連弾。",
+    "url": "https://njbp.org/concert/plus06/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2015-tmso-dqiv-0524",
     "title": "すぎやまこういち×東京都交響楽団 ドラゴンクエストコンサート 交響組曲「ドラゴンクエストⅣ」導かれし者たち",
     "franchise": "ドラゴンクエスト",
@@ -6405,6 +6562,27 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2015-njbp-plus-7",
+    "title": "NJBP+ 7th トリオダンシュ＆金管トリオ",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2015-06-13",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "名曲喫茶カデンツァ",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "新日本BGMフィルの小編成によるサロンコンサート。編成はトリオダンシュ＆金管トリオ。",
+    "url": "https://njbp.org/concert/plus07/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2015-nagoya-gme-3rd",
     "title": "名古屋ゲームミュージックアンサンブル 第3回演奏会",
     "franchise": "複数作品",
@@ -6421,6 +6599,35 @@
       }
     ],
     "url": "https://www.nagoyagme.org/concert.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2015-njbp-live-2-double-sided",
+    "title": "NJBP Live! #2 Double-Sided",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "series": [
+      "スーパーマリオカート",
+      "メトロイド",
+      "ファミコンウォーズ",
+      "ふぁみこんむかし話 新・鬼ヶ島",
+      "ラジアータストーリーズ"
+    ],
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団",
+      "岩垂徳行（ゲスト）",
+      "今泉由香（ゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2015-07-11",
+        "open": "18:40",
+        "start": "19:00",
+        "venue": "文京シビックホール 小ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://njbp.org/concert/live02/",
     "updated_at": "2026-12-07"
   },
   {
@@ -6449,6 +6656,27 @@
       }
     ],
     "url": "http://sugimania.com/concert/2015.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2015-njbp-plus-8",
+    "title": "NJBP+ 8th コントラバスピアノ連弾",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2015-08-08",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "名曲喫茶カデンツァ",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "新日本BGMフィルの小編成によるサロンコンサート。編成はコントラバス＋ピアノ連弾。",
+    "url": "https://njbp.org/concert/plus08/",
     "updated_at": "2026-12-07"
   },
   {
@@ -6703,6 +6931,26 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2015-njbp-plus-9",
+    "title": "NJBP+ 9th NJBP五重奏",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2015-10-03",
+        "start": "13:30",
+        "venue": "柏高等技術学園",
+        "prefecture": "千葉県"
+      }
+    ],
+    "notes": "新日本BGMフィルの小編成によるサロンコンサート。編成はNJBP五重奏。",
+    "url": "https://njbp.org/concert/plus09/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2015-cosmosky-revival",
     "title": "コスモスカイオーケストラ 創立10周年記念 リバイバルコンサート",
     "franchise": "複数作品",
@@ -6722,6 +6970,27 @@
     ],
     "notes": "過去の演奏会のセットリストから選んだ曲を演奏。",
     "url": "https://cosmosky.jp/history",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2015-njbp-plus-10",
+    "title": "NJBP+ 10th 弦楽四重奏",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2015-10-17",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "名曲喫茶カデンツァ",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "新日本BGMフィルの小編成によるサロンコンサート。編成は弦楽四重奏。",
+    "url": "https://njbp.org/concert/plus10/",
     "updated_at": "2026-12-07"
   },
   {
@@ -6780,6 +7049,36 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2015-njbp-live-3-mitsuda-a-la-carte",
+    "title": "NJBP Live! #3 Day1 光田康典 à la carte",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "series": [
+      "超訳百人一首うた恋い。",
+      "ソーマブリンガー",
+      "ラクガキ王国2 魔王城の戦い",
+      "宇宙生中継 彗星爆発 太陽系の謎",
+      "テラバトル",
+      "クロノ・クロス",
+      "ゼノギアス"
+    ],
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団",
+      "光田康典（ゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2015-11-28",
+        "open": "18:30",
+        "start": "19:00",
+        "venue": "文京シビックホール 小ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://njbp.org/concert/live03-1/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2015-njp-dqv",
     "title": "ドラゴンクエストコンサート 交響組曲「ドラゴンクエストⅤ」天空の花嫁",
     "franchise": "ドラゴンクエスト",
@@ -6805,6 +7104,30 @@
       }
     ],
     "url": "http://sugimania.com/concert/2015.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2015-njbp-live-3-chrono-trigger-20th",
+    "title": "NJBP Live! #3 Day.2 クロノ・トリガー 20th anniversary",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "series": [
+      "クロノ・トリガー"
+    ],
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団",
+      "光田康典（ゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2015-11-29",
+        "open": "18:30",
+        "start": "19:00",
+        "venue": "文京シビックホール 小ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://njbp.org/concert/live03-2/",
     "updated_at": "2026-12-07"
   },
   {
@@ -6847,6 +7170,27 @@
       }
     ],
     "url": "https://www.lapisdream.org/?page_id=1173",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2015-njbp-plus-11",
+    "title": "NJBP+ 11th 金管四重奏",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2015-12-26",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "名曲喫茶カデンツァ",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "新日本BGMフィルの小編成によるサロンコンサート。編成は金管四重奏。",
+    "url": "https://njbp.org/concert/plus11/",
     "updated_at": "2026-12-07"
   },
   {
@@ -6902,6 +7246,41 @@
       }
     ],
     "url": "https://lackofmp.com/about.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-njbp-live-4-sun-of-ancient",
+    "title": "NJBP Live! #4 The Sun of Ancient",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "series": [
+      "ルート16ターボ",
+      "アトランチスの謎",
+      "いっき",
+      "アルバートオデッセイ",
+      "かんしゃく玉投げカン太郎の東海道五十三次",
+      "ザ・スキーム",
+      "ミスティ・ブルー",
+      "ベア・ナックル",
+      "ベア・ナックルII 死闘への鎮魂歌",
+      "アクトレイザー",
+      "セブンスドラゴン",
+      "みんなでまもって騎士 姫のトキメキらぷそでぃ"
+    ],
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団",
+      "古代祐三（ゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2016-02-27",
+        "open": "18:30",
+        "start": "19:00",
+        "venue": "北とぴあ つつじホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://njbp.org/concert/live04/",
     "updated_at": "2026-12-07"
   },
   {
@@ -7017,6 +7396,27 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2016-njbp-plus-12",
+    "title": "NJBP+ 12th 木管四重奏",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2016-03-21",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "名曲喫茶カデンツァ",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "新日本BGMフィルの小編成によるサロンコンサート。編成は木管四重奏。",
+    "url": "https://njbp.org/concert/plus12/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2016-njp-dqiv-0331",
     "title": "ドラゴンクエストコンサート 交響組曲「ドラゴンクエストⅣ」導かれし者たち",
     "franchise": "ドラゴンクエスト",
@@ -7070,6 +7470,27 @@
       }
     ],
     "url": "http://sugimania.com/concert/2016.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-njbp-plus-13",
+    "title": "NJBP+ 13th 金管四重奏",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2016-04-24",
+        "open": "18:30",
+        "start": "19:00",
+        "venue": "名曲喫茶カデンツァ",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "新日本BGMフィルの小編成によるサロンコンサート。編成は金管四重奏。",
+    "url": "https://njbp.org/concert/plus13/",
     "updated_at": "2026-12-07"
   },
   {
@@ -7310,6 +7731,27 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2016-njbp-plus-14",
+    "title": "NJBP+ 14th 弦楽五重奏",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2016-05-22",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "名曲喫茶カデンツァ",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "新日本BGMフィルの小編成によるサロンコンサート。編成は弦楽五重奏。",
+    "url": "https://njbp.org/concert/plus14/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2016-chor-crystal-mana-tsujoban",
     "title": "Chor Crystal Mana II常版（つーじょうばん）～きみのためなら歌える～",
     "franchise": "複数作品",
@@ -7467,6 +7909,37 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2016-njbp-live-5-enhancement",
+    "title": "NJBP Live! #5 ENHANCEMENT",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "series": [
+      "スターフォース",
+      "スーパースターフォース",
+      "ソロモンの鍵",
+      "マイティボンジャック",
+      "アルゴスの戦士",
+      "忍者龍剣伝",
+      "聖剣伝説2",
+      "聖剣伝説3"
+    ],
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団",
+      "菊田裕樹（ゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2016-06-26",
+        "open": "18:40",
+        "start": "19:00",
+        "venue": "北とぴあ つつじホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://njbp.org/concert/live05/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2016-tmso-dqvi",
     "title": "すぎやまこういち×東京都交響楽団 ドラゴンクエストコンサート 交響組曲「ドラゴンクエストVI」幻の大地",
     "franchise": "ドラゴンクエスト",
@@ -7517,6 +7990,27 @@
       }
     ],
     "url": "http://sugimania.com/concert/2016.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-njbp-plus-15",
+    "title": "NJBP+ 15th 金管四重奏",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2016-07-24",
+        "open": "18:30",
+        "start": "19:00",
+        "venue": "名曲喫茶カデンツァ",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "新日本BGMフィルの小編成によるサロンコンサート。編成は金管四重奏。",
+    "url": "https://njbp.org/concert/plus15/",
     "updated_at": "2026-12-07"
   },
   {
@@ -7891,6 +8385,28 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2016-njbp-plus-16",
+    "title": "NJBP+ 16th ピアノ連弾 国本剛章スペシャル",
+    "franchise": "複数作品",
+    "format": "ピアノ",
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団",
+      "国本剛章（ゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2016-08-21",
+        "open": "18:30",
+        "start": "19:00",
+        "venue": "名曲喫茶カデンツァ",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "新日本BGMフィルの小編成によるサロンコンサート。編成はピアノ連弾。",
+    "url": "https://njbp.org/concert/plus16/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2016-family-classic-30",
     "title": "第30回ファミリークラシックコンサート ～ドラゴンクエストの世界～",
     "franchise": "ドラゴンクエスト",
@@ -7915,6 +8431,27 @@
       }
     ],
     "url": "http://sugimania.com/concert/2016.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-njbp-plus-17",
+    "title": "NJBP+ 17th クラリネット五重奏",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2016-09-10",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "名曲喫茶カデンツァ",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "新日本BGMフィルの小編成によるサロンコンサート。編成はクラリネット五重奏（クラリネット＋弦楽四重奏）。",
+    "url": "https://njbp.org/concert/plus17/",
     "updated_at": "2026-12-07"
   },
   {
@@ -8088,6 +8625,65 @@
       }
     ],
     "url": "https://www.promax.co.jp/archives/event/20211859",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-njbp-live-6-jikuu-no-gakushi",
+    "title": "NJBP Live! #6 時空ノ楽士 IN 憤強渋幾",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "series": [
+      "半熟英雄",
+      "ファイナルファンタジーIV",
+      "ナナシノゲエム",
+      "LIVE A LIVE",
+      "魔界塔士 Sa・Ga",
+      "光の4戦士 ファイナルファンタジー外伝",
+      "FINAL FANTASY LEGENDS 時空ノ水晶",
+      "クロノ・トリガー"
+    ],
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団",
+      "時田貴司（ゲスト）",
+      "水田直志（ゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2016-10-09",
+        "open": "18:30",
+        "start": "19:00",
+        "venue": "文京シビックホール 小ホール",
+        "prefecture": "東京都",
+        "works": [
+          "半熟英雄",
+          "ファイナルファンタジーIV",
+          "ナナシノゲエム",
+          "LIVE A LIVE",
+          "魔界塔士 Sa・Ga",
+          "光の4戦士 ファイナルファンタジー外伝",
+          "FINAL FANTASY LEGENDS 時空ノ水晶"
+        ]
+      },
+      {
+        "date": "2016-10-16",
+        "open": "18:30",
+        "start": "19:00",
+        "venue": "文京シビックホール 小ホール",
+        "prefecture": "東京都",
+        "source": "https://njbp.org/concert/live06-2/",
+        "works": [
+          "半熟英雄",
+          "ファイナルファンタジーIV",
+          "ナナシノゲエム",
+          "LIVE A LIVE",
+          "光の4戦士 ファイナルファンタジー外伝",
+          "FINAL FANTASY LEGENDS 時空ノ水晶",
+          "クロノ・トリガー"
+        ]
+      }
+    ],
+    "notes": "Day1（10月9日）とDay2（10月16日）の2公演。Day1は「魔界塔士 Sa・Ga」、Day2は「クロノ・トリガー」を演奏する。",
+    "url": "https://njbp.org/concert/live06-1/",
     "updated_at": "2026-12-07"
   },
   {
@@ -8281,6 +8877,27 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2016-njbp-plus-18",
+    "title": "NJBP+ 18th コントラバス＋ピアノ連弾",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2016-11-05",
+        "open": "18:30",
+        "start": "19:00",
+        "venue": "名曲喫茶カデンツァ",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "新日本BGMフィルの小編成によるサロンコンサート。編成はコントラバス＋ピアノ連弾。",
+    "url": "https://njbp.org/concert/plus18/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2016-cityphil-dqi-ii-iii",
     "title": "東京シティ・フィルのドラゴンクエスト 交響組曲「ドラゴンクエストⅠ～Ⅵ」ベストセレクション",
     "franchise": "ドラゴンクエスト",
@@ -8412,6 +9029,27 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2016-njbp-plus-19",
+    "title": "NJBP+ 19th 木管五重奏",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2016-12-18",
+        "open": "18:30",
+        "start": "19:00",
+        "venue": "名曲喫茶カデンツァ",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "新日本BGMフィルの小編成によるサロンコンサート。編成は木管五重奏。",
+    "url": "https://njbp.org/concert/plus19/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2016-njp-dqiv",
     "title": "ドラゴンクエストコンサート 交響組曲「ドラゴンクエストⅣ」導かれし者たち",
     "franchise": "ドラゴンクエスト",
@@ -8470,6 +9108,38 @@
     ],
     "notes": "オーケストラと和楽器による演奏会。",
     "url": "https://x.com/jagjagmo/status/793266769418858497",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-shoumetsu-toshi-future-concert",
+    "title": "消滅都市 FUTURE CONCERT",
+    "franchise": "消滅都市",
+    "format": "オーケストラ",
+    "series": [
+      "消滅都市"
+    ],
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2016-12-28",
+        "venue": "渋谷ヒカリエ ヒカリエホール ホールA",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2016-12-29",
+        "venue": "渋谷ヒカリエ ヒカリエホール ホールA",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2016-12-30",
+        "venue": "渋谷ヒカリエ ヒカリエホール ホールA",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "テレビ朝日主催の「消滅都市」のコンサート。3日間で5回公演。",
+    "url": "https://njbp.org/concert/shometsu2016/",
     "updated_at": "2026-12-07"
   },
   {
@@ -8602,6 +9272,45 @@
       }
     ],
     "url": "http://sugimania.com/concert/2017.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-njbp-live-7-namco",
+    "title": "NJBP Live! #7 SWEET IMAGINE, SWEET DREAMS",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "series": [
+      "ニューラリーX",
+      "バラデューク",
+      "ディグダグ",
+      "ディグダグII",
+      "マッピー",
+      "ギャラガ",
+      "スターラスター",
+      "ボスコニアン（X68000）",
+      "ギャラクシアン",
+      "ドルアーガの塔",
+      "ワギャンランド",
+      "ワルキューレの冒険 時の鍵伝説",
+      "ワルキューレの伝説",
+      "妖怪道中記",
+      "源平討魔伝",
+      "ドラゴンバスター"
+    ],
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団",
+      "慶野由利子（ゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2017-02-25",
+        "open": "18:40",
+        "start": "19:00",
+        "venue": "文京シビックホール 小ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://njbp.org/concert/live07/",
     "updated_at": "2026-12-07"
   },
   {
@@ -8776,6 +9485,27 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2017-njbp-plus-20",
+    "title": "NJBP+ 20th 金管四重奏＋コントラバス",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2017-03-18",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "名曲喫茶カデンツァ",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "新日本BGMフィルの小編成によるサロンコンサート。編成は金管四重奏＋コントラバス。",
+    "url": "https://njbp.org/concert/plus20/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2017-jagmo-march",
     "title": "JAGMO 2017年3月公演",
     "franchise": "複数作品",
@@ -8916,6 +9646,27 @@
     ],
     "notes": "ファイナルファンタジーシリーズの楽曲を吹奏楽で演奏するツアー。来場者が楽器を持って一緒に演奏する企画がある。",
     "url": "https://www.jp.square-enix.com/music/event/articles/brabra2017.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-njbp-plus-21",
+    "title": "NJBP+ 21st 弦楽四重奏",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2017-04-15",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "名曲喫茶カデンツァ",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "新日本BGMフィルの小編成によるサロンコンサート。編成は弦楽四重奏。",
+    "url": "https://njbp.org/concert/plus21/",
     "updated_at": "2026-12-07"
   },
   {
@@ -9254,6 +10005,26 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2017-tokyo-game-tact",
+    "title": "東京ゲームタクト2017",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団",
+      "鈴木慶一（ゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2017-05-06",
+        "venue": "大田区民ホール・アプリコ",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "ゲーム音楽の総合イベント。新日本BGMフィルはピアノ四重奏で「MOTHER」「MOTHER2」を演奏した。",
+    "url": "https://njbp.org/concert/gametakt2017/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2017-kansai-game-music-joint-1st",
     "title": "第1回 関西ゲーム音楽楽団 合同演奏会",
     "franchise": "複数作品",
@@ -9285,6 +10056,27 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2017-njbp-plus-22",
+    "title": "NJBP+ 22nd ファゴット+ピアノ連弾",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2017-05-28",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "名曲喫茶カデンツァ",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "新日本BGMフィルの小編成によるサロンコンサート。編成はファゴット＋ピアノ連弾。",
+    "url": "https://njbp.org/concert/plus22/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2017-tmso-dqv",
     "title": "すぎやまこういち×東京都交響楽団 ドラゴンクエストコンサート 交響組曲「ドラゴンクエストV」天空の花嫁",
     "franchise": "ドラゴンクエスト",
@@ -9309,6 +10101,39 @@
       }
     ],
     "url": "http://sugimania.com/concert/2017.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-njbp-live-8-re-stage-1",
+    "title": "NJBP Live! #8 Re: StageⅠ",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "series": [
+      "ファイナルファンタジーIV",
+      "ラクガキ王国2 魔王城の戦い",
+      "クロノ・トリガー",
+      "ザ・スキーム",
+      "聖剣伝説3",
+      "超訳百人一首うた恋い。",
+      "ウィザードリィ 狂王の試練場",
+      "宇宙生中継 彗星爆発 太陽系の謎",
+      "ベア・ナックル",
+      "ベア・ナックルII 死闘への鎮魂歌",
+      "LIVE A LIVE"
+    ],
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2017-06-17",
+        "open": "18:30",
+        "start": "19:00",
+        "venue": "文京シビックホール 小ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://njbp.org/concert/live08/",
     "updated_at": "2026-12-07"
   },
   {
@@ -9357,6 +10182,27 @@
       }
     ],
     "url": "http://sugimania.com/concert/2017.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-njbp-plus-23",
+    "title": "NJBP+ 23rd 木管四重奏",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2017-07-02",
+        "open": "18:30",
+        "start": "19:00",
+        "venue": "名曲喫茶カデンツァ",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "新日本BGMフィルの小編成によるサロンコンサート。編成は木管四重奏。",
+    "url": "https://njbp.org/concert/plus23/",
     "updated_at": "2026-12-07"
   },
   {
@@ -9670,6 +10516,40 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2017-njbp-concert-0-hisho",
+    "title": "NJBP Concert #0 飛翔",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "series": [
+      "まもるクンは呪われてしまった！",
+      "グラディウス",
+      "聖剣伝説2",
+      "ファイナルファンタジーIII",
+      "ファイナルファンタジーVI",
+      "ゼノギアス",
+      "タクティクスオウガ",
+      "アフターバーナーII",
+      "ファンタジーゾーン",
+      "スカイキッド",
+      "ドラゴンセイバー",
+      "スペースハリアー"
+    ],
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2017-09-23",
+        "open": "14:15",
+        "start": "15:00",
+        "venue": "所沢市民文化センターミューズ マーキーホール",
+        "prefecture": "埼玉県"
+      }
+    ],
+    "url": "https://njbp.org/concert/concert00/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2017-tmbq-dqxi",
     "title": "第14回東京メトロポリタン・ブラス・クインテット札幌公演 ｢すぎやまこういちとブラスの響き」",
     "franchise": "ドラゴンクエスト",
@@ -9979,6 +10859,48 @@
     ],
     "notes": "エレクトーンによる「ファイナルファンタジー」の演奏会。",
     "url": "https://music-mages.com/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-njbp-plus-24",
+    "title": "NJBP+ 24th ピアノ連弾",
+    "franchise": "複数作品",
+    "format": "ピアノ",
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2017-11-26",
+        "open": "18:30",
+        "start": "19:00",
+        "venue": "名曲喫茶カデンツァ",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "新日本BGMフィルの小編成によるサロンコンサート。編成はピアノ連弾。",
+    "url": "https://njbp.org/concert/plus24/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-njbp-plus-25",
+    "title": "NJBP+ 25th 弦楽四重奏",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2017-12-03",
+        "open": "18:30",
+        "start": "19:00",
+        "venue": "名曲喫茶カデンツァ",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "新日本BGMフィルの小編成によるサロンコンサート。編成は弦楽四重奏。",
+    "url": "https://njbp.org/concert/plus25/",
     "updated_at": "2026-12-07"
   },
   {
@@ -10305,6 +11227,61 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2018-japan-game-music-festival-2-re",
+    "title": "JAPAN GAME MUSIC FESTIVAL II:Re",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2018-01-13",
+        "open": "13:30",
+        "start": "14:30",
+        "venue": "ディファ有明",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "ゲーム音楽のライブイベント。新日本BGMフィルは七重奏で出演した。",
+    "url": "https://njbp.org/concert/jgmf2/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-njbp-live-9-konami",
+    "title": "NJBP Live! #9 KONAMI MUSIC!",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "series": [
+      "悪魔城ドラキュラ",
+      "ドラキュラII 呪いの封印",
+      "悪魔城伝説",
+      "魂斗羅",
+      "月風魔伝",
+      "がんばれゴエモン！からくり道中",
+      "がんばれゴエモン2",
+      "レーサーミニ四駆 ジャパンカップ",
+      "魍魎戦記MADARA",
+      "グラディウス",
+      "ときめきメモリアルGirl's Side",
+      "The Epic of Zechtbach"
+    ],
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2018-01-21",
+        "open": "18:30",
+        "start": "19:00",
+        "venue": "文京シビックホール 小ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://njbp.org/concert/live09/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2018-shikashi-mp-8th",
     "title": "ゲーム音楽吹奏楽団 しかしMPがたりない 第8回演奏会「MPのない音楽会VIII～失われた旋律を求めて～」",
     "franchise": "複数作品",
@@ -10327,6 +11304,25 @@
       }
     ],
     "url": "https://lackofmp.com/about.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-bungo-alchemist-piano",
+    "title": "文豪とアルケミスト ピアノ独奏會",
+    "franchise": "文豪とアルケミスト",
+    "format": "ピアノ",
+    "series": [
+      "文豪とアルケミスト"
+    ],
+    "performances": [
+      {
+        "date": "2018-01-27",
+        "venue": "トッパンホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "「文豪とアルケミスト ピアノ独奏音樂集」の発売記念コンサート。昼公演（13:00開場・13:30開演）と追加の夜公演（18:00開場・18:30開演）の2回。",
+    "url": "http://www.noisycroakrecords.com/special/bungo_piano/",
     "updated_at": "2026-12-07"
   },
   {
@@ -10709,6 +11705,93 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2018-njbp-plus-26",
+    "title": "NJBP+ 26th コントラバス+ピアノ連弾",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2018-03-17",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "名曲喫茶カデンツァ",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "新日本BGMフィルの小編成によるサロンコンサート。編成はコントラバス+ピアノ連弾。",
+    "url": "https://njbp.org/concert/plus26/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-omega-force-20th-live",
+    "title": "「ω-Force」20周年記念ライブ",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "series": [
+      "真・三國無双",
+      "戦国無双 シリーズ",
+      "討鬼伝"
+    ],
+    "performances": [
+      {
+        "date": "2018-03-17",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "ディファ有明",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "コーエーテクモゲームスの開発チーム「ω-Force」の20周年記念ライブ。「真・三國無双」「戦国無双」「討鬼伝」シリーズの楽曲をロックアレンジで演奏する。トークもある。",
+    "url": "http://www.gamecity.ne.jp/omega20th/live.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-fire-emblem-flower-of-enchantment",
+    "title": "FIRE EMBLEM MUSIC COLLECTION Flower of Enchantment コンサート",
+    "franchise": "ファイアーエムブレム",
+    "format": "アンサンブル",
+    "series": [
+      "ファイアーエムブレム"
+    ],
+    "performances": [
+      {
+        "date": "2018-03-24",
+        "venue": "科学技術館 サイエンスホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "CD「FIRE EMBLEM MUSIC COLLECTION Flower of Enchantment」の発売記念コンサート。昼公演（13:00開場・14:00開演）と夜公演（17:00開場・18:00開演）の2回。",
+    "url": "http://symphony-5.com/fe_tscm0081/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-lien-hack-tsuisou",
+    "title": "「LieN－リアン－」10周年記念ライブ『.hack//追奏』",
+    "franchise": ".hack",
+    "format": "歌唱",
+    "series": [
+      ".hack"
+    ],
+    "performers": [
+      "LieN"
+    ],
+    "performances": [
+      {
+        "date": "2018-04-06",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "日本橋三井ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "サイバーコネクトツーの音楽ユニット「LieN」の10周年記念ライブ。",
+    "url": "http://www.cc2.co.jp/lienlive_hack_tsuisou/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2018-xenogears-20th-anniversary-concert",
     "title": "Xenogears 20th Anniversary Concert -The Beginning and the End-",
     "franchise": "ゼノギアス",
@@ -10838,6 +11921,28 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2018-shoot-em-all",
+    "title": "音ゲーライブ「shoot'em all!!!」",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "amateur": true,
+    "series": [
+      "beatmania IIDX"
+    ],
+    "performances": [
+      {
+        "date": "2018-04-14",
+        "open": "16:30",
+        "start": "17:00",
+        "venue": "大塚Hearts+",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "音楽ゲームの楽曲を演奏する5組のコピーバンドが出演するライブ。",
+    "url": "http://twipla.jp/events/298243",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2018-cityphil-dqxi-0415",
     "title": "東京シティ・フィルのドラゴンクエスト 交響組曲「ドラゴンクエストXI」過ぎ去りし時を求めて",
     "franchise": "ドラゴンクエスト",
@@ -10907,6 +12012,27 @@
     ],
     "notes": "昼公演と夜公演で演目が一部異なる。",
     "url": "https://www.promax.co.jp/archives/event/20211012",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-njbp-plus-27",
+    "title": "NJBP+ 27th 弦楽四重奏",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2018-04-19",
+        "open": "19:15",
+        "start": "19:45",
+        "venue": "カフェ・トリオンプ",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "新日本BGMフィルの小編成によるサロンコンサート。編成は弦楽四重奏。",
+    "url": "https://njbp.org/concert/plus27/",
     "updated_at": "2026-12-07"
   },
   {
@@ -11014,6 +12140,24 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2018-bgm-live",
+    "title": "B.G.M Live!! 2018（美少女ゲームミュージックライブ!! 2018）",
+    "franchise": "複数作品",
+    "format": "歌唱",
+    "performances": [
+      {
+        "date": "2018-05-06",
+        "open": "15:45",
+        "start": "16:30",
+        "venue": "TSUTAYA O-EAST",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "美少女ゲームの主題歌を歌うアーティストが出演するライブ。",
+    "url": "http://bgmlive.info/2018/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2018-the-primals-zepp-tour-trial-by-shadow",
     "title": "THE PRIMALS Zepp Tour 2018 - Trial By Shadow -",
     "franchise": "ファイナルファンタジー",
@@ -11063,6 +12207,57 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2018-njbp-live-10-kunio",
+    "title": "NJBP Live! #10 くにおくんだよ全員集合！",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "series": [
+      "熱血硬派くにおくん",
+      "熱血高校ドッジボール部",
+      "ダウンタウン熱血物語",
+      "熱血物語ドッジボール部 サッカー編",
+      "ダウンタウン熱血行進曲 それゆけ大運動会",
+      "ダウンタウンスペシャル くにおくんの時代劇だよ全員集合！"
+    ],
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団",
+      "緒方孝司（ゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2018-05-26",
+        "open": "18:30",
+        "start": "19:00",
+        "venue": "文京シビックホール 小ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://njbp.org/concert/live10/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-boy-deli-festa",
+    "title": "古川もとあき with VOYAGER × GAMADELIC『ボイ☆デリフェスタ 2018』",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "古川もとあき with VOYAGER",
+      "GAMADELIC"
+    ],
+    "performances": [
+      {
+        "date": "2018-06-02",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "チキンジョージ",
+        "prefecture": "兵庫県"
+      }
+    ],
+    "notes": "コナミの作曲家・古川もとあきのバンドと、ゲーム音楽バンド GAMADELIC のツーマンライブ。",
+    "url": "http://www.chicken-george.co.jp/schedule/2018/06/02/1800",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2018-cityphil-dqiv",
     "title": "東京シティ・フィルのドラゴンクエスト 交響組曲「ドラゴンクエストⅣ」導かれし者たち",
     "franchise": "ドラゴンクエスト",
@@ -11087,6 +12282,27 @@
       }
     ],
     "url": "http://sugimania.com/concert/2018.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-okajimahal-koshiro-early-collection",
+    "title": "Okajimahal×古代祐三アーリーコレクションBOXライブ",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "Okajimahal"
+    ],
+    "performances": [
+      {
+        "date": "2018-06-02",
+        "open": "18:30",
+        "start": "19:30",
+        "venue": "六本木Claps",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "古代祐三の初期作品を演奏するライブ。",
+    "url": "http://blog.livedoor.jp/okajimahal/archives/52276679.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -11169,6 +12385,27 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2018-njbp-plus-28",
+    "title": "NJBP+ 28th 金管四重奏",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2018-06-19",
+        "open": "19:20",
+        "start": "19:45",
+        "venue": "カフェ・トリオンプ",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "新日本BGMフィルの小編成によるサロンコンサート。編成は金管四重奏。",
+    "url": "https://njbp.org/concert/plus28/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2018-trio-de-quest-dq",
     "title": "NHK FM『吹奏楽のひびき』公開録音 トランペット・トロンボーン・ピアノによる「ドラゴンクエスト」Ⅰ～Ⅸ Trp 高橋 敦　Trb 小田桐寛之　Pf 野田 清隆",
     "franchise": "ドラゴンクエスト",
@@ -11231,6 +12468,26 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2018-hmr-otk-full-throttle",
+    "title": "HMR×O.T.K. LIVE FULL THROTTLE ～ぶっちぎるぜ！～",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "HMR",
+      "O.T.K."
+    ],
+    "performances": [
+      {
+        "date": "2018-06-30",
+        "venue": "秋葉原CLUB GOODMAN",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "ゲームミュージックを演奏するバンド HMR と O.T.K. のツーマンライブ。",
+    "url": "http://blog02.mi-ka-do.net/?eid=1036278",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2018-kyoto-so-dqxi",
     "title": "トーセプレゼンツ ドラゴンクエスト スペシャルコンサート 交響組曲「ドラゴンクエストXI」 過ぎ去りし時を求めて",
     "franchise": "ドラゴンクエスト",
@@ -11256,6 +12513,30 @@
       }
     ],
     "url": "http://sugimania.com/concert/2018.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-wiz-live-concert",
+    "title": "魔法使いと黒猫のウィズ Live Concert 2018",
+    "franchise": "魔法使いと黒猫のウィズ",
+    "format": "オーケストラ",
+    "series": [
+      "魔法使いと黒猫のウィズ"
+    ],
+    "performances": [
+      {
+        "date": "2018-07-08",
+        "venue": "パシフィコ横浜 国立大ホール",
+        "prefecture": "神奈川県"
+      },
+      {
+        "date": "2018-07-21",
+        "venue": "NHK大阪ホール",
+        "prefecture": "大阪府"
+      }
+    ],
+    "notes": "バンドや和楽器を加えた楽団による演奏と映像のコンサート。",
+    "url": "http://colopl.co.jp/magicianwiz/lp/liveconcert2018/",
     "updated_at": "2026-12-07"
   },
   {
@@ -11302,6 +12583,69 @@
       }
     ],
     "url": "https://cosmosky.jp/history",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-njbp-plus-29",
+    "title": "NJBP+ 29th 木管三重奏（トリオ・ダンシュ）",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2018-07-17",
+        "open": "19:20",
+        "start": "19:45",
+        "venue": "カフェ・トリオンプ",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "新日本BGMフィルの小編成によるサロンコンサート。編成は木管三重奏（トリオ・ダンシュ）。",
+    "url": "https://njbp.org/concert/plus29/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-playing-hamauzu-5",
+    "title": "第五回プレイング浜渦演奏会 -Blinded by Light-",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "performers": [
+      "プレイング浜渦"
+    ],
+    "performances": [
+      {
+        "date": "2018-07-21",
+        "venue": "仙川フィックスホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "作曲家・浜渦正志の楽曲を演奏するファン団体の演奏会。",
+    "url": "http://playing-hamauzu.com/ph5/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-shudengen-ensemble-8",
+    "title": "シュデンゲンアンサンブル 第八回演奏会",
+    "franchise": "俺の屍を越えてゆけ",
+    "format": "オーケストラ",
+    "series": [
+      "俺の屍を越えてゆけ"
+    ],
+    "performers": [
+      "シュデンゲンアンサンブル"
+    ],
+    "performances": [
+      {
+        "date": "2018-07-29",
+        "venue": "江戸川区総合文化センター 小松川さくらホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "「俺の屍を越えてゆけ」の楽曲約30曲をメドレーで演奏する室内オーケストラのコンサート。",
+    "url": "http://melodiesofcrystal.blog.fc2.com/blog-entry-127.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -11424,6 +12768,22 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2018-jigoku-game-music-100",
+    "title": "第1回！チキチキ！地獄のゲーム音楽100曲ライブ！～そして伝説へ～",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performances": [
+      {
+        "date": "2018-08-25",
+        "venue": "心斎橋soma",
+        "prefecture": "大阪府"
+      }
+    ],
+    "notes": "第1部（13:30開場・14:00開演）と第2部（18:30開場・19:00開演）の2部制。",
+    "url": "http://www.will-music.net/soma/liveschedule/2018%E5%B9%B46%E6%9C%8830%E6%97%A5",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2018-kyushu-so-dqxi-0825",
     "title": "すぎやまこういちと九州交響楽団 ドラゴンクエストコンサート",
     "franchise": "ドラゴンクエスト",
@@ -11449,6 +12809,33 @@
       }
     ],
     "url": "http://sugimania.com/concert/2018.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-mh-shuryo-ongakusai",
+    "title": "モンスターハンター オーケストラコンサート 狩猟音楽祭2018",
+    "franchise": "モンスターハンター",
+    "format": "オーケストラ",
+    "series": [
+      "モンスターハンター"
+    ],
+    "performances": [
+      {
+        "date": "2018-08-25",
+        "open": "16:00",
+        "start": "17:00",
+        "venue": "東京国際フォーラム ホールA",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2018-09-09",
+        "open": "16:00",
+        "start": "17:00",
+        "venue": "兵庫県立芸術文化センター KOBELCO大ホール",
+        "prefecture": "兵庫県"
+      }
+    ],
+    "url": "http://www.promax.co.jp/mhoc/2018/index.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -11507,6 +12894,50 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2018-another-eden-faraway-from-time",
+    "title": "アナザーエデン オフィシャルライブ「Faraway from Time」",
+    "franchise": "アナザーエデン",
+    "format": "バンド",
+    "series": [
+      "アナザーエデン 時空を超える猫"
+    ],
+    "performers": [
+      "土屋俊輔",
+      "マリアム・アボンナサー"
+    ],
+    "performances": [
+      {
+        "date": "2018-09-01",
+        "venue": "吉祥寺CLUB SEATA",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "「アナザーエデン」初のオフィシャルライブ。作曲家自らのアレンジによるロックやアイリッシュの演奏。昼公演（14:30開場・15:00開演）と追加の夜公演（18:00開場・18:30開演）。",
+    "url": "http://www.procyon-studio.co.jp/special/anotheredenlive2018/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-live-a-live-a-live-uguisudani",
+    "title": "LIVE・A・LIVE・A・LIVE 2018 鶯谷編",
+    "franchise": "LIVE A LIVE",
+    "format": "バンド",
+    "series": [
+      "LIVE A LIVE"
+    ],
+    "performances": [
+      {
+        "date": "2018-09-07",
+        "open": "18:30",
+        "start": "19:00",
+        "venue": "東京キネマ倶楽部",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "「LIVE A LIVE」の楽曲をバンドで演奏する単独ライブ。",
+    "url": "http://www.2083.jp/LALAL2018/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2018-tmso-dqx",
     "title": "すぎやまこういち×東京都交響楽団 ドラゴンクエストコンサート 交響組曲「ドラゴンクエストⅩ」目覚めし五つの種族 Ver２、Ver３",
     "franchise": "ドラゴンクエスト",
@@ -11531,6 +12962,40 @@
       }
     ],
     "url": "http://sugimania.com/concert/2018.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-super-mario-orchestra-kyoto",
+    "title": "『クッパが主役!?』スーパーマリオ オーケストラコンサート",
+    "franchise": "スーパーマリオ",
+    "format": "オーケストラ",
+    "series": [
+      "スーパーマリオ"
+    ],
+    "performances": [
+      {
+        "date": "2018-09-15",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "ロームシアター京都 メインホール",
+        "prefecture": "京都府"
+      },
+      {
+        "date": "2018-09-16",
+        "open": "12:00",
+        "start": "13:00",
+        "venue": "ロームシアター京都 メインホール",
+        "prefecture": "京都府"
+      },
+      {
+        "date": "2018-09-16",
+        "open": "16:00",
+        "start": "17:00",
+        "venue": "ロームシアター京都 メインホール",
+        "prefecture": "京都府"
+      }
+    ],
+    "url": "http://www.phonex.co.jp/concert/mario.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -11574,6 +13039,26 @@
       }
     ],
     "url": "https://x.com/jagjagmo/status/1042340250960314368",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-disgaea-15th-concert",
+    "title": "『魔界戦記ディスガイア』15周年記念コンサート",
+    "franchise": "魔界戦記ディスガイア",
+    "format": "オーケストラ",
+    "series": [
+      "魔界戦記ディスガイア"
+    ],
+    "performances": [
+      {
+        "date": "2018-09-22",
+        "open": "16:00",
+        "start": "18:00",
+        "venue": "三鷹市公会堂 光のホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "http://nippon1.jp/event/disgaea15th/",
     "updated_at": "2026-12-07"
   },
   {
@@ -11686,6 +13171,31 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2018-mitose-hymmnos-bgm-night",
+    "title": "みとせのりこ『ヒュムノス＆BGMナイト[ほぼ再演] ～謳ってくれまいか、もあるよ～』",
+    "franchise": "複数作品",
+    "format": "歌唱",
+    "series": [
+      "アルトネリコ"
+    ],
+    "performers": [
+      "みとせのりこ",
+      "佐藤真也"
+    ],
+    "performances": [
+      {
+        "date": "2018-10-05",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "心斎橋soma",
+        "prefecture": "大阪府"
+      }
+    ],
+    "notes": "「アルトネリコ」シリーズのヒュムノスと、美少女ゲームの楽曲を歌うライブ。",
+    "url": "http://www.snowblanc.net/?p=3069",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2018-tales-of-orchestra-concert",
     "title": "テイルズ オブ オーケストラコンサート 2018",
     "franchise": "テイルズ オブ",
@@ -11707,6 +13217,30 @@
       }
     ],
     "url": "https://www.promax.co.jp/archives/event/20211424",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-kaorin-the-box-wild-arms",
+    "title": "Kaori'n the Box 2018 ワイルドアームズコレクション",
+    "franchise": "ワイルドアームズ",
+    "format": "歌唱",
+    "series": [
+      "ワイルドアームズ"
+    ],
+    "performers": [
+      "麻生かほ里"
+    ],
+    "performances": [
+      {
+        "date": "2018-10-07",
+        "open": "15:30",
+        "start": "16:30",
+        "venue": "南青山MANDALA",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "麻生かほ里が「ワイルドアームズ」シリーズの曲を歌うライブ。",
+    "url": "https://ameblo.jp/kaori-asoh/entry-12392164108.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -11766,6 +13300,54 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2018-njbp-live-11-namco-encore",
+    "title": "NJBP Live! #11 SWEET IMAGINE, SWEET DREAMS encore",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "series": [
+      "ラリーX",
+      "ニューラリーX",
+      "マッピー",
+      "ドルアーガの塔",
+      "ギャラガ",
+      "ギャラクシアン",
+      "ディグダグ",
+      "ディグダグII",
+      "バラデューク",
+      "スターラスター",
+      "ドラゴンバスター",
+      "パック&パル",
+      "ゼビウス",
+      "ポールポジション",
+      "トイポップ",
+      "ワギャンランド",
+      "妖怪道中記",
+      "源平討魔伝",
+      "ワルキューレの冒険 時の鍵伝説",
+      "ワルキューレの伝説"
+    ],
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団",
+      "小沢純子（ゲスト）",
+      "小野浩（ゲスト）",
+      "川田宏行（ゲスト）",
+      "慶野由利子（ゲスト）",
+      "中潟憲雄（ゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2018-10-20",
+        "open": "18:30",
+        "start": "19:00",
+        "venue": "サンピアンかわさき",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "notes": "ナムコ作品の特集公演。9月30日の公演は台風で中止になり、この追加公演と2019年4月20日の振替公演が開催された。",
+    "url": "https://njbp.org/concert/live11-2/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2018-tmbq-dqiii-xi",
     "title": "第15回 東京メトロポリタン・ブラス・クインテット 札幌公演",
     "franchise": "ドラゴンクエスト",
@@ -11790,6 +13372,27 @@
       }
     ],
     "url": "http://sugimania.com/concert/2018.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-okajimahal-koshiro-encore",
+    "title": "Okajimahal×古代祐三アーリーコレクションBOXライブ アンコール公演",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "Okajimahal"
+    ],
+    "performances": [
+      {
+        "date": "2018-11-15",
+        "open": "18:30",
+        "start": "19:30",
+        "venue": "六本木Claps",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "6月の古代祐三アーリーコレクションBOXライブのアンコール公演。",
+    "url": "http://c-laps.jp/events/181115_okajimahal/",
     "updated_at": "2026-12-07"
   },
   {
@@ -11977,6 +13580,34 @@
       }
     ],
     "url": "http://sugimania.com/concert/2018.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-njbp-concert-1-koshiro-matsuri",
+    "title": "NJBP Concert #1 古代祭り",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "series": [
+      "ザ・スキーム",
+      "世界樹の迷宮",
+      "ベア・ナックル",
+      "ベア・ナックルII 死闘への鎮魂歌",
+      "アクトレイザー"
+    ],
+    "performers": [
+      "新日本BGMフィルハーモニー管弦楽団",
+      "古代祐三（ゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2018-12-01",
+        "open": "13:00",
+        "start": "14:00",
+        "venue": "大田区民ホール・アプリコ 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://njbp.org/concert/concert01/",
     "updated_at": "2026-12-07"
   },
   {
