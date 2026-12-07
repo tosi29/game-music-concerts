@@ -10053,6 +10053,33 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2018-jagmo-undertale",
+    "title": "UNDERTALE × JAGMO Orchestra Concert",
+    "franchise": "UNDERTALE",
+    "format": "オーケストラ",
+    "series": [
+      "UNDERTALE"
+    ],
+    "performers": [
+      "JAGMO"
+    ],
+    "performances": [
+      {
+        "date": "2018-03-17",
+        "venue": "江戸川区総合文化センター 大ホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2018-03-17",
+        "venue": "江戸川区総合文化センター 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "昼夜2回公演。",
+    "url": "https://x.com/jagjagmo/status/950653456565420032",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2018-xenogears-20th-anniversary-concert",
     "title": "Xenogears 20th Anniversary Concert -The Beginning and the End-",
     "franchise": "ゼノギアス",
@@ -10279,6 +10306,27 @@
       }
     ],
     "url": "http://sugimania.com/concert/2018.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-jagmo-touhou-mugen-kyorakuen",
+    "title": "東方Project × JAGMO『幻想郷の交響楽団 -夢幻響楽宴-』",
+    "franchise": "東方Project",
+    "format": "オーケストラ",
+    "series": [
+      "東方Project"
+    ],
+    "performers": [
+      "JAGMO"
+    ],
+    "performances": [
+      {
+        "date": "2018-05-03",
+        "venue": "東京オペラシティ コンサートホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://x.com/jagjagmo/status/945217296133320705",
     "updated_at": "2026-12-07"
   },
   {
@@ -10707,6 +10755,43 @@
       }
     ],
     "url": "http://sugimania.com/concert/2018.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-genso-suikoden-jagmo",
+    "title": "幻想水滸伝 × JAGMO Orchestra Concert",
+    "franchise": "幻想水滸伝",
+    "format": "オーケストラ",
+    "series": [
+      "幻想水滸伝",
+      "幻想水滸伝II",
+      "幻想水滸伝III",
+      "幻想水滸伝IV",
+      "幻想水滸伝V"
+    ],
+    "performers": [
+      "JAGMO"
+    ],
+    "performances": [
+      {
+        "date": "2018-08-25",
+        "venue": "昭和女子大学 人見記念講堂",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2018-08-25",
+        "venue": "昭和女子大学 人見記念講堂",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2018-12-02",
+        "venue": "NHK大阪ホール",
+        "prefecture": "大阪府",
+        "source": "https://x.com/jagjagmo/status/1057563397170941953"
+      }
+    ],
+    "notes": "初代からVまでの5作品を演奏。8月25日は昼夜2回公演。12月2日は大阪公演（in OSAKA）。",
+    "url": "https://x.com/jagjagmo/status/1005002951201443845",
     "updated_at": "2026-12-07"
   },
   {
@@ -11216,6 +11301,28 @@
       }
     ],
     "url": "http://sugimania.com/concert/2018.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-jagmo-touhou-mugen-seiyasai",
+    "title": "東方Project × JAGMO『幻想郷の交響楽団 -夢幻聖夜祭-』",
+    "franchise": "東方Project",
+    "format": "オーケストラ",
+    "series": [
+      "東方Project"
+    ],
+    "performers": [
+      "JAGMO"
+    ],
+    "performances": [
+      {
+        "date": "2018-12-07",
+        "start": "18:30",
+        "venue": "東京オペラシティ コンサートホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://x.com/jagjagmo/status/1060454849383358464",
     "updated_at": "2026-12-07"
   },
   {
