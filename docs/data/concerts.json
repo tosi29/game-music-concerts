@@ -5541,6 +5541,41 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2012-melodies-of-crystal-1st",
+    "title": "Melodies of Crystal 第一回演奏会",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーIII",
+      "勇者のくせになまいきだ：3D"
+    ],
+    "performers": [
+      "オニオン弦楽合奏団（第一部）",
+      "有志によるアンサンブル（第二部）"
+    ],
+    "performances": [
+      {
+        "date": "2012-12-16",
+        "start": "13:30",
+        "venue": "練馬文化センター 小ホール",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジーIII"
+        ]
+      },
+      {
+        "date": "2012-12-16",
+        "start": "18:30",
+        "venue": "練馬文化センター 小ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "第一部はオニオン弦楽合奏団による『ファイナルファンタジーIII』、第二部は有志のアンサンブルによるゲーム音楽。",
+    "url": "http://melodiesofcrystal.blog.fc2.com/blog-entry-1.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2012-shikashi-mp-3rd",
     "title": "ゲーム音楽吹奏楽団 しかしMPがたりない 第3回演奏会「MPのない音楽会3～演奏会が4000倍楽しくなるクーポン券つき～」",
     "franchise": "複数作品",
@@ -5930,6 +5965,38 @@
       }
     ],
     "url": "http://sugimania.com/concert/2013.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2013-orchestra-an-nin-1",
+    "title": "Orchestra An-Nin 第1回演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "スーパーマリオブラザーズ",
+      "MOTHER",
+      "ゼルダの伝説 夢をみる島",
+      "スーパーマリオカート",
+      "スターフォックス",
+      "星のカービィ スーパーデラックス",
+      "ファイアーエムブレム 聖戦の系譜",
+      "ファイアーエムブレム 覚醒"
+    ],
+    "performers": [
+      "Orchestra An-Nin"
+    ],
+    "performances": [
+      {
+        "date": "2013-06-01",
+        "open": "13:00",
+        "start": "13:30",
+        "venue": "パルテノン多摩 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "任天堂作品の音楽を演奏するアマチュアオーケストラの演奏会。入場無料。",
+    "url": "http://orchestraannin.web.fc2.com/concert.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -6510,6 +6577,28 @@
     ],
     "notes": "PCゲームの楽曲を演奏。",
     "url": "http://autumn-leaf.org/9th/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2013-melodies-of-crystal-xenogears",
+    "title": "ゼノギアス弦楽＋ピアノ演奏会「SCHWINGT FREUDIG EUCH EMPOR ～喜び勇みて羽ばたき昇れ～」",
+    "franchise": "ゼノギアス",
+    "format": "アンサンブル",
+    "amateur": true,
+    "series": [
+      "ゼノギアス"
+    ],
+    "performances": [
+      {
+        "date": "2013-12-01",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "小松川さくらホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "『ゼノギアス』の楽曲を弦楽合奏とピアノで演奏。主催：Melodies of Crystal。",
+    "url": "http://melodiesofcrystal.blog.fc2.com/blog-entry-25.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -7754,6 +7843,38 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2014-orchestra-an-nin-2",
+    "title": "Orchestra An-Nin 第2回演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "スーパーマリオランド",
+      "マリオカート64",
+      "星のカービィ",
+      "ゼルダの伝説 時のオカリナ",
+      "ポケットモンスター 赤・緑",
+      "ファイアーエムブレム 覚醒",
+      "MOTHER2"
+    ],
+    "performers": [
+      "Orchestra An-Nin",
+      "Chor Crystal Mana（賛助）"
+    ],
+    "performances": [
+      {
+        "date": "2014-11-29",
+        "open": "13:30",
+        "start": "14:30",
+        "venue": "パルテノン多摩 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "任天堂作品の音楽を演奏するアマチュアオーケストラの演奏会。入場無料。",
+    "url": "http://orchestraannin.web.fc2.com/concert.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2014-game-music-dj-touzai-taikousen",
     "title": "ゲームミュージックDJ東西対抗戦2014 ～それゆけ大運動会～",
     "franchise": "複数作品",
@@ -8400,6 +8521,29 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2015-shudengen-chamber-orchestra-3",
+    "title": "シュデンゲン室内管弦楽団 第三回演奏会",
+    "franchise": "サガ",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "魔界塔士 Sa・Ga",
+      "Sa・Ga2 秘宝伝説"
+    ],
+    "performers": [
+      "シュデンゲン室内管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2015-04-11",
+        "venue": "小松川さくらホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "http://melodiesofcrystal.blog.fc2.com/blog-entry-52.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2015-lien-music-live-iris",
     "title": "LieN－リアン－ MUSIC LIVE 2015 Iris",
     "franchise": "複数作品",
@@ -8530,6 +8674,30 @@
     ],
     "notes": "4starオーケストラ2015（3日間）の1日目。植松伸夫となるけみちこの楽曲を、アイリッシュの奏者たちが演奏。",
     "url": "https://www.2083.jp/4star2015/0503icho/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2015-shudengen-ensemble-4star2015",
+    "title": "シュデンゲンアンサンブル in 4star2015",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "series": [
+      "サンサーラ・ナーガ2",
+      "エストポリス伝記II"
+    ],
+    "performers": [
+      "シュデンゲンアンサンブル"
+    ],
+    "performances": [
+      {
+        "date": "2015-05-03",
+        "venue": "いちょうホール 小ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "ゲーム音楽フェス「4starオーケストラ2015」の1日目・夜公演。",
+    "url": "http://melodiesofcrystal.blog.fc2.com/blog-entry-53.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -9662,6 +9830,32 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2015-onion-str-4th",
+    "title": "オニオン弦楽合奏団 第四回演奏会「Liebe und Wiedergeburt」",
+    "franchise": "ゼノギアス",
+    "format": "アンサンブル",
+    "amateur": true,
+    "series": [
+      "ゼノギアス"
+    ],
+    "performers": [
+      "オニオン弦楽合奏団",
+      "大澤久（指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2015-11-29",
+        "open": "14:30",
+        "start": "15:00",
+        "venue": "練馬文化センター 小ホール（つつじホール）",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "『ゼノギアス』の楽曲を弦楽合奏とピアノで演奏。",
+    "url": "http://melodiesofcrystal.blog.fc2.com/blog-entry-64.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2015-game-music-dj-touzai-taikousen",
     "title": "ゲームミュージックDJ東西対抗戦2015",
     "franchise": "複数作品",
@@ -10047,6 +10241,29 @@
       }
     ],
     "url": "https://rdmwebpage.sonnabakana.com/history.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-shudengen-chamber-orchestra-4",
+    "title": "シュデンゲン室内管弦楽団 第四回演奏会「Etwas als Geschenk Gegeben」",
+    "franchise": "サガ",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "サガ フロンティア2"
+    ],
+    "performers": [
+      "シュデンゲン室内管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2016-03-12",
+        "start": "13:30",
+        "venue": "練馬文化センター 小ホール（つつじホール）",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "http://melodiesofcrystal.blog.fc2.com/blog-entry-58.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -11767,6 +11984,31 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2016-onion-str-5th",
+    "title": "オニオン弦楽合奏団 第五回演奏会",
+    "franchise": "サガ",
+    "format": "アンサンブル",
+    "amateur": true,
+    "series": [
+      "サガ フロンティア"
+    ],
+    "performers": [
+      "オニオン弦楽合奏団"
+    ],
+    "performances": [
+      {
+        "date": "2016-10-16",
+        "open": "13:15",
+        "start": "14:00",
+        "venue": "小松川さくらホール 多目的ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "『サガ フロンティア』の楽曲を弦楽合奏とチェンバロで演奏。",
+    "url": "http://melodiesofcrystal.blog.fc2.com/blog-entry-85.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2016-fcb-13th-live",
     "title": "FCB 13th「キョウブンに消ゆ」",
     "franchise": "複数作品",
@@ -12455,17 +12697,20 @@
   },
   {
     "id": "2017-orchestra-an-nin-2",
-    "title": "Orchestra An-Nin 第2回演奏会",
+    "title": "Orchestra An-Nin 演奏会「An-Nin 1+2」",
     "franchise": "複数作品",
     "format": "オーケストラ",
     "amateur": true,
     "series": [
-      "MOTHER",
-      "スーパーマリオ",
-      "マリオカート",
-      "ゼルダの伝説",
+      "スーパーマリオブラザーズ",
+      "スーパーマリオカート",
       "星のカービィ",
-      "ポケットモンスター"
+      "スプラトゥーン",
+      "MOTHER",
+      "ポケットモンスター 赤・緑",
+      "ゼルダの伝説 神々のトライフォース",
+      "MOTHER2",
+      "ファイアーエムブレム if"
     ],
     "performers": [
       "Orchestra An-Nin"
@@ -12480,7 +12725,7 @@
       }
     ],
     "notes": "任天堂作品の音楽を演奏するアマチュアオーケストラの演奏会。入場無料（チケット制）。",
-    "url": "http://orchestraannin.web.fc2.com/",
+    "url": "http://orchestraannin.web.fc2.com/concert.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -13507,6 +13752,57 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2017-shudengen-ensemble-5",
+    "title": "シュデンゲンアンサンブル 第五回演奏会",
+    "franchise": "UNDERTALE",
+    "format": "アンサンブル",
+    "amateur": true,
+    "series": [
+      "UNDERTALE"
+    ],
+    "performers": [
+      "シュデンゲンアンサンブル"
+    ],
+    "performances": [
+      {
+        "date": "2017-05-13",
+        "venue": "江戸川区総合文化センター 小ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "http://melodiesofcrystal.blog.fc2.com/blog-entry-98.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-shudengen-ensemble-6",
+    "title": "シュデンゲンアンサンブル 第六回演奏会",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーVI",
+      "サンサーラ・ナーガ2",
+      "ポポロクロイス物語"
+    ],
+    "performers": [
+      "シュデンゲンアンサンブル"
+    ],
+    "performances": [
+      {
+        "date": "2017-05-27",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "江戸川区総合文化センター 小ホール",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジーVI"
+        ]
+      }
+    ],
+    "url": "http://melodiesofcrystal.blog.fc2.com/blog-entry-106.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2017-njbp-plus-22",
     "title": "NJBP+ 22nd ファゴット+ピアノ連弾",
     "franchise": "複数作品",
@@ -13845,6 +14141,31 @@
       }
     ],
     "url": "http://sugimania.com/concert/2017.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-shudengen-ensemble-7-tokyo",
+    "title": "シュデンゲンアンサンブル 第七回演奏会 東京公演",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "series": [
+      "ゼノギアス",
+      "クロノ・クロス"
+    ],
+    "performers": [
+      "シュデンゲンアンサンブル"
+    ],
+    "performances": [
+      {
+        "date": "2017-07-29",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "江戸川区総合文化センター 小ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "http://melodiesofcrystal.blog.fc2.com/blog-entry-83.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -17755,6 +18076,33 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2018-onion-str-6th",
+    "title": "オニオン弦楽合奏団 第六回演奏会",
+    "franchise": "ファイナルファンタジー",
+    "format": "アンサンブル",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーIII"
+    ],
+    "performers": [
+      "オニオン弦楽合奏団"
+    ],
+    "performances": [
+      {
+        "date": "2018-12-02",
+        "start": "14:00",
+        "venue": "小松川さくらホール",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジーIII"
+        ]
+      }
+    ],
+    "notes": "『ファイナルファンタジーIII』の楽曲を弦楽合奏とピアノで演奏。入場無料。",
+    "url": "http://melodiesofcrystal.blog.fc2.com/blog-entry-132.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2018-jagmo-touhou-mugen-seiyasai",
     "title": "東方Project × JAGMO『幻想郷の交響楽団 -夢幻聖夜祭-』",
     "franchise": "東方Project",
@@ -20787,6 +21135,31 @@
       }
     ],
     "url": "http://ngmstrings.org/concert/concert-info.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2019-onion-str-7th",
+    "title": "上條記念館グランドオープン記念公演 オニオン弦楽合奏団 第七回演奏会",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "series": [
+      "MOTHER",
+      "UNDERTALE"
+    ],
+    "performers": [
+      "オニオン弦楽合奏団"
+    ],
+    "performances": [
+      {
+        "date": "2019-10-27",
+        "start": "14:00",
+        "venue": "昭和大学 上條記念館",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "『MOTHER』と『UNDERTALE』の楽曲を弦楽合奏で演奏。入場無料。",
+    "url": "http://melodiesofcrystal.blog.fc2.com/blog-entry-136.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -28790,6 +29163,44 @@
     "url": "https://www.littlejack.jp/history/",
     "notes": "ゼルダの伝説シリーズの楽曲を演奏する2日公演。入場無料。",
     "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2023-gmib2023",
+    "title": "Game Music in Brass GMIB2023（第2回演奏会）",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "ソフィーのアトリエ",
+      "ペーパーマリオRPG",
+      "クロノ・クロス",
+      "Rewrite",
+      "アズールレーン",
+      "ファイナルファンタジーVI",
+      "DELTARUNE",
+      "ロックマンエグゼ6",
+      "スーパーボンバーマンR",
+      "ファイナルファンタジーXIV"
+    ],
+    "performers": [
+      "Game Music in Brass"
+    ],
+    "performances": [
+      {
+        "date": "2023-08-20",
+        "open": "14:00",
+        "start": "14:30",
+        "venue": "八王子市芸術文化会館 いちょうホール 大ホール",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジーVI",
+          "ファイナルファンタジーXIV"
+        ]
+      }
+    ],
+    "notes": "入場無料（完全予約制）。ゲームのほか『ウマ娘 プリティーダービー』の曲も演奏。",
+    "url": "https://gamemusicinbrass.godaddysites.com/%E6%BC%94%E5%A5%8F%E4%BC%9A%E6%83%85%E5%A0%B1",
+    "updated_at": "2026-12-07"
   },
   {
     "id": "2023-cityphil-dq3-okaya",
