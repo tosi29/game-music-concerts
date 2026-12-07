@@ -5783,6 +5783,30 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2014-falcom-jdk-live-talk-4",
+    "title": "Falcom jdk BAND Live & Talk Show Vol.4 ～英雄伝説 閃の軌跡II実況生プレイ！ハイレゾ「軌跡jdkアクースティックス」ライブ～",
+    "franchise": "イース・軌跡（ファルコム）",
+    "format": "バンド",
+    "series": [
+      "英雄伝説 閃の軌跡II"
+    ],
+    "performers": [
+      "Falcom jdk BAND（岡島俊治、水谷美月、宮崎大介、榎本敦）"
+    ],
+    "performances": [
+      {
+        "date": "2014-07-26",
+        "open": "12:00",
+        "start": "13:00",
+        "venue": "LOFT/PLUS ONE",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "「英雄伝説 閃の軌跡II」の実況プレイとトーク、Falcom jdk BANDのライブ。",
+    "url": "http://www.loft-prj.co.jp/schedule/plusone/25662",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2014-kyoto-so-dqvi",
     "title": "トーセプレゼンツ ドラゴンクエスト スペシャルコンサート 交響組曲「ドラゴンクエストⅥ」幻の大地",
     "franchise": "ドラゴンクエスト",
@@ -5922,6 +5946,28 @@
       }
     ],
     "url": "https://www.littlejack.jp/history/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2014-challenger-4",
+    "title": "ゲーム・ミュージック“CHALLENGER-4” タケちゃん&健ちゃん Presents ～レトロゲームを音楽とクイズで楽しみつくせ！",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "タケちゃん&健ちゃん（国本剛章、松澤健）",
+      "サキヤマ（キーボード）"
+    ],
+    "performances": [
+      {
+        "date": "2014-08-30",
+        "open": "18:15",
+        "start": "19:00",
+        "venue": "Naked Loft",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "作曲家・国本剛章とNES BANDの松澤健によるライブに、トークショーとレトロゲームのクイズ大会を加えたイベント。",
+    "url": "http://www.loft-prj.co.jp/schedule/naked/25392",
     "updated_at": "2026-12-07"
   },
   {
@@ -6269,6 +6315,31 @@
     ],
     "notes": "beatmania（5鍵）の楽曲で構成するDJイベント。",
     "url": "http://club-mogra.jp/2014/11/20/2127/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2014-falcom-jdk-live-talk-6",
+    "title": "Falcom jdk BAND Live & Talk Show Vol.6 ～近藤社長に聞け！ここが知りたい「閃の軌跡II」～",
+    "franchise": "イース・軌跡（ファルコム）",
+    "format": "バンド",
+    "series": [
+      "英雄伝説 閃の軌跡II"
+    ],
+    "performers": [
+      "近藤季洋（日本ファルコム社長）",
+      "Falcom jdk BAND（岡島俊治、水谷美月、宮崎大介、榎本敦、小寺可南子）"
+    ],
+    "performances": [
+      {
+        "date": "2014-11-29",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "LOFT/PLUS ONE",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "日本ファルコム社長のトークと、Falcom jdk BANDのライブ。",
+    "url": "http://www.loft-prj.co.jp/schedule/plusone/28545",
     "updated_at": "2026-12-07"
   },
   {
@@ -7852,6 +7923,27 @@
     ],
     "notes": "新日本BGMフィルの小編成によるサロンコンサート。編成はNJBP五重奏。",
     "url": "https://njbp.org/concert/plus09/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2015-gamadelic-credit99",
+    "title": "ゲーマデリック、ドロロン星へ帰る!? -FLOOR25 PRESENTS \"CREDIT99\" Vol.1-",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "ゲーマデリック（ATOMIC花田、MARO、N'GJA三浦、せいんと☆ぴーち）"
+    ],
+    "performances": [
+      {
+        "date": "2015-10-10",
+        "open": "18:00",
+        "start": "18:30",
+        "venue": "Naked Loft",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "元データイーストのサウンドチームで結成されたゲーマデリックのトーク&ライブ。",
+    "url": "http://www.loft-prj.co.jp/schedule/naked/37007",
     "updated_at": "2026-12-07"
   },
   {
@@ -11537,6 +11629,27 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2017-sakamoto-kyouju-game-music-bar-10-osaka",
+    "title": "サカモト教授の Game Music Bar Vol.10 in Osaka",
+    "franchise": "複数作品",
+    "format": "DJ",
+    "performers": [
+      "サカモト教授"
+    ],
+    "performances": [
+      {
+        "date": "2017-04-29",
+        "open": "17:30",
+        "start": "18:30",
+        "venue": "Loft PlusOne West",
+        "prefecture": "大阪府"
+      }
+    ],
+    "notes": "ゲーム音楽やチップチューンを楽しむイベント。",
+    "url": "http://www.loft-prj.co.jp/schedule/west/61928",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2017-yamakyo-dqiv",
     "title": "ドラゴンクエストの世界 交響組曲｢ドラゴンクエストIV｣導かれし者たち すぎやまこういち",
     "franchise": "ドラゴンクエスト",
@@ -13827,6 +13940,29 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2018-okajimone-1",
+    "title": "オカジモネ～JGMFへの道～",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "岡島俊治",
+      "アネモネ・モーニアン",
+      "伊藤賢治（ゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2018-02-24",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "LOFT9 Shibuya",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "ドラマーの岡島俊治とボーカルのアネモネ・モーニアンが、ゲーム音楽の作曲家をゲストに迎えるアコースティックライブとトークショー。",
+    "url": "http://www.loft-prj.co.jp/schedule/loft9/81896",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2018-ritter-der-musik-4th",
     "title": "Ritter der Musik 第四回演奏会",
     "franchise": "ファイアーエムブレム",
@@ -14716,6 +14852,30 @@
       }
     ],
     "url": "http://sugimania.com/concert/2018.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-okajimone-2",
+    "title": "オカジモネvol.2～JGMFへの道～",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "岡島俊治",
+      "アネモネ・モーニアン",
+      "上倉紀行",
+      "成田勤（ゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2018-06-24",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "LOFT9 Shibuya",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "ゲーム音楽の作曲家をゲストに迎えるライブとトークショー。",
+    "url": "http://www.loft-prj.co.jp/schedule/loft9/89548",
     "updated_at": "2026-12-07"
   },
   {
