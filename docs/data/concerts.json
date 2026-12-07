@@ -3395,6 +3395,210 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2011-4star-band-uematsu",
+    "title": "4starオーケストラ バンドステージ（植松伸夫トリビュートDAY）",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "series": [
+      "ファイナルファンタジー",
+      "ファイナルファンタジーII",
+      "ファイナルファンタジーIII",
+      "ファイナルファンタジーIV",
+      "ファイナルファンタジーV",
+      "ファイナルファンタジーVII アドベントチルドレン",
+      "ファイナルファンタジーVIII",
+      "アナタヲユルサナイ",
+      "LORD of VERMILION",
+      "GUINSAGA",
+      "BLUE DRAGON",
+      "LOST ODYSSEY"
+    ],
+    "performers": [
+      "EARTHBOUND PAPAS",
+      "MASHCANTINOIZ",
+      "はもえれ"
+    ],
+    "performances": [
+      {
+        "date": "2011-09-30",
+        "open": "17:30",
+        "start": "18:30",
+        "venue": "江戸川区総合文化センター 大ホール",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジーI",
+          "ファイナルファンタジーII",
+          "ファイナルファンタジーIII",
+          "ファイナルファンタジーIV",
+          "ファイナルファンタジーV",
+          "ファイナルファンタジーVII",
+          "ファイナルファンタジーVIII"
+        ]
+      }
+    ],
+    "notes": "4年に1度のゲーム音楽フェス「4starオーケストラ」（3日間）の初日。植松伸夫の楽曲を3つのバンドが演奏。",
+    "url": "https://www.2083.jp/4star/2011/0930hall_night.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2011-4star-band-sega-iwadare",
+    "title": "4starオーケストラ バンドステージ（[H.]・岩垂徳行SPECIAL BAND）",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "series": [
+      "バーニングレンジャー",
+      "アフターバーナー",
+      "CRACKIN' DJ Part2",
+      "スクランブルスピリッツ",
+      "龍が如く",
+      "アウトラン",
+      "戦国大戦",
+      "WORLD CLUB Champion Football",
+      "デイトナUSA",
+      "逆転検事2",
+      "逆転裁判3",
+      "LUNAR シルバースターストーリー",
+      "ラングリッサーII",
+      "ワイルドアームズ セカンドイグニッション",
+      "ノーラと刻の工房 霧の森の魔女",
+      "グランディア"
+    ],
+    "performers": [
+      "[H.]",
+      "岩垂徳行SPECIAL BAND",
+      "なるけみちこ（ゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2011-10-01",
+        "open": "18:00",
+        "start": "18:30",
+        "venue": "江戸川区総合文化センター 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "第1部はセガのサウンドユニット[H.]によるセガの楽曲、第2部は岩垂徳行SPECIAL BAND。",
+    "url": "https://www.2083.jp/4star/2011/1001hall_night.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2011-4star-wind",
+    "title": "4starオーケストラ 吹奏楽ステージ",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "series": [
+      "ドラゴンクエストII",
+      "ドラゴンクエストIII",
+      "ドラゴンクエストIV",
+      "ドラゴンクエストV",
+      "ドラゴンクエストVI",
+      "スカイキッド",
+      "R4 -RIDGE RACER TYPE 4-",
+      "風のクロノア",
+      "7～モールモースの騎兵隊～",
+      "塊魂"
+    ],
+    "performers": [
+      "4starオーケストラ",
+      "志村健一（指揮）",
+      "松崎しげる（スペシャルゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2011-10-01",
+        "open": "13:00",
+        "start": "13:30",
+        "venue": "江戸川区総合文化センター 大ホール",
+        "prefecture": "東京都",
+        "works": [
+          "ドラゴンクエストII",
+          "ドラゴンクエストIII",
+          "ドラゴンクエストIV",
+          "ドラゴンクエストV",
+          "ドラゴンクエストVI"
+        ]
+      }
+    ],
+    "notes": "第1部は「ドラゴンクエスト」（真島俊夫編曲の吹奏楽版）、第2部はバンダイナムコゲームスの楽曲。",
+    "url": "https://www.2083.jp/4star/2011/1001hall_daytime.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2011-4star-orchestra-day",
+    "title": "4starオーケストラ オーケストラステージ 昼公演",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "series": [
+      "ヴィーナス&ブレイブス",
+      "グランディア",
+      "ファイナルファンタジーXII",
+      "聖剣伝説 〜ファイナルファンタジー外伝〜",
+      "ファイナルファンタジーXIII",
+      "サガ フロンティア2",
+      "タクティクスオウガ",
+      "サガ フロンティア",
+      "ゼノギアス",
+      "クロノ・トリガー",
+      "クロノ・クロス"
+    ],
+    "performers": [
+      "コスモスカイオーケストラ",
+      "4starオーケストラ",
+      "田中亮（指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2011-10-02",
+        "open": "13:00",
+        "start": "13:30",
+        "venue": "江戸川区総合文化センター 大ホール",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジーXII",
+          "聖剣伝説 〜ファイナルファンタジー外伝〜",
+          "ファイナルファンタジーXIII"
+        ]
+      }
+    ],
+    "notes": "第1部はコスモスカイオーケストラ、第2部は4starオーケストラが演奏。",
+    "url": "https://www.2083.jp/4star/2011/1002hall_daytime.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2011-4star-orchestra-night",
+    "title": "4starオーケストラ オーケストラステージ 夜公演",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "series": [
+      "勇者のくせになまいきだ：3D",
+      "レイトン教授 シリーズ",
+      "逆転裁判",
+      "逆転裁判2",
+      "逆転裁判3",
+      "ファイナルファンタジーVI",
+      "MOTHER"
+    ],
+    "performers": [
+      "4starオーケストラ",
+      "田中亮（指揮）",
+      "コールクリスタルマナ（合唱）"
+    ],
+    "performances": [
+      {
+        "date": "2011-10-02",
+        "open": "18:00",
+        "start": "18:30",
+        "venue": "江戸川区総合文化センター 大ホール",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジーVI"
+        ]
+      }
+    ],
+    "url": "https://www.2083.jp/4star/2011/1002hall_night.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2011-tmbq-dqvi-vii-ix",
     "title": "すぎやまこういちと 東京メトロポリタン・ブラス・クインテット コンサート",
     "franchise": "ドラゴンクエスト",
@@ -5875,6 +6079,202 @@
       }
     ],
     "url": "http://sugimania.com/concert/2015.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2015-4star-playing-works-1",
+    "title": "4starオーケストラ2015 Playing Works! Best Vol.01",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "series": [
+      "ファイナルファンタジーIII",
+      "ファイナルファンタジーIV",
+      "ファイナルファンタジーV",
+      "ファイナルファンタジーVI",
+      "ファイナルファンタジーIX",
+      "ワイルドアームズ",
+      "ワイルドアームズ セカンドイグニッション",
+      "ワイルドアームズ アドヴァンスドサード",
+      "ノーラと刻の工房 霧の森の魔女",
+      "グランブルーファンタジー"
+    ],
+    "performers": [
+      "植松伸夫",
+      "なるけみちこ（ゲストMC）",
+      "大木理紗（ボーカル）",
+      "神永大輔（尺八）"
+    ],
+    "performances": [
+      {
+        "date": "2015-05-03",
+        "open": "15:30",
+        "start": "16:00",
+        "venue": "八王子市芸術文化会館 いちょうホール 大ホール",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジーIII",
+          "ファイナルファンタジーIV",
+          "ファイナルファンタジーV",
+          "ファイナルファンタジーVI",
+          "ファイナルファンタジーIX"
+        ]
+      }
+    ],
+    "notes": "4starオーケストラ2015（3日間）の1日目。植松伸夫となるけみちこの楽曲を、アイリッシュの奏者たちが演奏。",
+    "url": "https://www.2083.jp/4star2015/0503icho/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2015-4star-ensuite-orchestra",
+    "title": "4starオーケストラ2015 4star ensuite Orchestra Concert",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "series": [
+      "STEINS;GATE",
+      "勇者のくせになまいきだ：3D",
+      "無限回廊",
+      "逆転検事2",
+      "アンリミテッド:サガ",
+      "聖剣伝説 Legend of Mana",
+      "ファイナルファンタジー零式",
+      "ファイナルファンタジーVII",
+      "ニーア ゲシュタルト/レプリカント",
+      "ファイナルファンタジーVIII"
+    ],
+    "performers": [
+      "4star ensuite Orchestra",
+      "後藤正樹（指揮）",
+      "岩垂徳行（指揮・編曲）",
+      "谷岡久美（ピアノ）",
+      "Emi Evans（ボーカル）"
+    ],
+    "performances": [
+      {
+        "date": "2015-05-04",
+        "open": "15:30",
+        "start": "16:30",
+        "venue": "オリンパスホール八王子",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジー零式",
+          "ファイナルファンタジーVII",
+          "ファイナルファンタジーVIII"
+        ]
+      }
+    ],
+    "notes": "4starオーケストラ2015のために集まった有志の奏者によるオーケストラ。",
+    "url": "https://www.2083.jp/4star2015/0504olympus/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2015-4star-playing-works-2",
+    "title": "4starオーケストラ2015 Playing Works! Best Vol.02",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "series": [
+      "聖剣伝説2",
+      "クロノ・トリガー",
+      "クロノ・クロス",
+      "ゼノギアス"
+    ],
+    "performers": [
+      "菊田裕樹",
+      "光田康典（ゲストMC）",
+      "霜月はるか（ボーカル）",
+      "神永大輔（尺八）"
+    ],
+    "performances": [
+      {
+        "date": "2015-05-04",
+        "open": "12:30",
+        "start": "13:00",
+        "venue": "八王子市芸術文化会館 いちょうホール 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "菊田裕樹と光田康典の楽曲をバンドで演奏。",
+    "url": "https://www.2083.jp/4star2015/0504icho/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2015-4star-brass-exceed-tokyo",
+    "title": "4starオーケストラ2015 BRASS EXCEED TOKYO in 4star2015",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "series": [
+      "ポケットモンスター オメガルビー・アルファサファイア",
+      "風のクロノア",
+      "クロノ・クロス",
+      "ファイナルファンタジーV"
+    ],
+    "performers": [
+      "BRASS EXCEED TOKYO",
+      "津堅直弘（指揮）",
+      "一之瀬剛（ゲストMC）",
+      "景山将太（ゲストMC）"
+    ],
+    "performances": [
+      {
+        "date": "2015-05-05",
+        "open": "12:30",
+        "start": "13:00",
+        "venue": "八王子市芸術文化会館 いちょうホール 大ホール",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジーV"
+        ]
+      }
+    ],
+    "url": "https://www.2083.jp/4star2015/0505icho/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2015-4star-primal-orchestra",
+    "title": "4starオーケストラ2015 THE FINAL 4star Primal Orchestra Special Concert",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "series": [
+      "ファイナルファンタジーIV",
+      "ファイナルファンタジーVI",
+      "ファイナルファンタジーVII",
+      "ファイナルファンタジーIX",
+      "魔界塔士 Sa・Ga",
+      "キングダム ハーツ",
+      "聖剣伝説 Legend of Mana",
+      "ライブ・ア・ライブ",
+      "グランディア",
+      "逆転裁判3",
+      "逆転裁判5",
+      "世界樹の迷宮",
+      "ペルソナ3",
+      "ペルソナ4"
+    ],
+    "performers": [
+      "4star Primal Orchestra",
+      "志村健一（指揮）",
+      "植松伸夫（ゲストMC）",
+      "下村陽子（ゲストMC）",
+      "岩垂徳行（ゲストMC）",
+      "古代祐三（ゲストMC）",
+      "平田志穂子（ボーカル）"
+    ],
+    "performances": [
+      {
+        "date": "2015-05-05",
+        "open": "16:30",
+        "start": "17:30",
+        "venue": "オリンパスホール八王子",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジーIV",
+          "ファイナルファンタジーVI",
+          "ファイナルファンタジーVII",
+          "ファイナルファンタジーIX"
+        ]
+      }
+    ],
+    "notes": "植松伸夫、下村陽子、岩垂徳行、アトラスの4つのテーマで構成。ニコニコ生放送で有料配信あり。",
+    "url": "https://www.2083.jp/4star2015/0505olympus/",
     "updated_at": "2026-12-07"
   },
   {
@@ -9321,6 +9721,44 @@
       }
     ],
     "url": "http://sugimania.com/concert/2017.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-return-to-4star",
+    "title": "Return to 4star 2017 - GAME MUSIC BAND FES. -",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "series": [
+      "聖剣伝説2",
+      "ライブ・ア・ライブ",
+      "かまいたちの夜",
+      "クロノ・クロス",
+      "世界樹の迷宮",
+      "ラジアントヒストリア パーフェクトクロノロジー",
+      "エスカ&ロジーのアトリエ ～黄昏の空の錬金術士～",
+      "ニューダンガンロンパV3 みんなのコロシアイ新学期"
+    ],
+    "performers": [
+      "SQ F.O.E band",
+      "LaiD Back Gorilla",
+      "下村陽子（ゲスト）",
+      "高田雅史（ゲスト）",
+      "古代祐三（ゲスト）",
+      "菊田裕樹（ゲスト）",
+      "霜月はるか（ゲストボーカル）",
+      "神永大輔（ゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2017-11-03",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "山野ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "4年に1度の「4starオーケストラ」の間の年に開かれたバンドフェス。",
+    "url": "https://www.2083.jp/4star2017/",
     "updated_at": "2026-12-07"
   },
   {
@@ -13729,9 +14167,9 @@
         "prefecture": "東京都"
       }
     ],
-    "url": "https://www.4gamer.net/games/000/G000000/20190718071/",
-    "notes": "4Gamer 主催のゲーム音楽フェス。吹奏楽のステージ、小中編成とトークのステージ、オーケストラとバンドのステージの3部構成。",
-    "updated_at": "2026-12-06"
+    "url": "https://www.2083.jp/4star2019/",
+    "notes": "4年に1度のゲーム音楽フェス。吹奏楽のステージ、小中編成とトークのステージ、オーケストラとバンドのステージの3部構成。",
+    "updated_at": "2026-12-07"
   },
   {
     "id": "2019-century-so-dq1-3-toyonaka",
