@@ -4548,6 +4548,25 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2013-persona-music-fes",
+    "title": "PERSONA MUSIC FES 2013 ～in 日本武道館～",
+    "franchise": "ペルソナ",
+    "format": "歌唱",
+    "series": [
+      "ペルソナ"
+    ],
+    "performances": [
+      {
+        "date": "2013-08-13",
+        "venue": "日本武道館",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://x.com/p_kouhou/status/337864250892636161",
+    "notes": "「ペルソナ」シリーズの楽曲によるライブ。",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2013-little-jack-10th",
     "title": "リトルジャックオーケストラ 第10回定期演奏会",
     "franchise": "複数作品",
