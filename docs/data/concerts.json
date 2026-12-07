@@ -4240,6 +4240,28 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2012-game-musica-jake-vol1",
+    "title": "Game Musica Jake 第一回演奏会",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "amateur": true,
+    "performers": [
+      "Game Musica Jake"
+    ],
+    "performances": [
+      {
+        "date": "2012-10-28",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "Live Cafe Jive",
+        "prefecture": "広島県"
+      }
+    ],
+    "notes": "広島のジャズバンドによるゲーム音楽の演奏会。",
+    "url": "http://gmj-hiroshima.weebly.com/vol01.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2012-tmso-chamber-talk-concert-13",
     "title": "都響メンバーによる室内楽トークコンサート Vol.13 輝けるドラゴンクエスト",
     "franchise": "ドラゴンクエスト",
@@ -4752,6 +4774,28 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2013-game-musica-jake-vol2",
+    "title": "Game Musica Jake 第二回演奏会",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "amateur": true,
+    "performers": [
+      "Game Musica Jake"
+    ],
+    "performances": [
+      {
+        "date": "2013-08-11",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "Live Cafe Jive",
+        "prefecture": "広島県"
+      }
+    ],
+    "notes": "広島のジャズバンドによるゲーム音楽の演奏会。",
+    "url": "http://gmj-hiroshima.weebly.com/vol02.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2013-persona-music-fes",
     "title": "PERSONA MUSIC FES 2013 ～in 日本武道館～",
     "franchise": "ペルソナ",
@@ -4986,6 +5030,37 @@
     ],
     "notes": "発売前の「ライトニング リターンズ ファイナルファンタジーXIII」の音楽を映像付きで演奏するライブ。トークコーナーあり。",
     "url": "https://www.promax.co.jp/archives/event/20212703",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2013-autumn-leaf-9th",
+    "title": "オータムリーフ管弦楽団 第9回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "グリザイアの迷宮",
+      "euphoria",
+      "リトルバスターズ！",
+      "DRACU-RIOT!",
+      "ワンコとリリー",
+      "ヤミと帽子と本の旅人",
+      "WHITE ALBUM2"
+    ],
+    "performers": [
+      "オータムリーフ管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2013-11-17",
+        "open": "13:00",
+        "start": "13:30",
+        "venue": "八王子市芸術文化会館 いちょうホール 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "PCゲームの楽曲を演奏。",
+    "url": "http://autumn-leaf.org/9th/",
     "updated_at": "2026-12-07"
   },
   {
@@ -5333,6 +5408,28 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2014-game-musica-jake-vol3",
+    "title": "Game Musica Jake 第三回演奏会",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "amateur": true,
+    "performers": [
+      "Game Musica Jake"
+    ],
+    "performances": [
+      {
+        "date": "2014-05-31",
+        "open": "18:30",
+        "start": "19:00",
+        "venue": "Live Cafe Jive",
+        "prefecture": "広島県"
+      }
+    ],
+    "notes": "広島のジャズバンドによるゲーム音楽の演奏会。",
+    "url": "http://gmj-hiroshima.weebly.com/vol03.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2014-nagoya-gme-2nd",
     "title": "名古屋ゲームミュージックアンサンブル 第2回演奏会",
     "franchise": "複数作品",
@@ -5654,6 +5751,58 @@
     ],
     "notes": "ファミコンのゲーム音楽を演奏するバンドのライブ。",
     "url": "http://famicomband.org/live.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2014-game-musica-jake-vol4",
+    "title": "Game Musica Jake 第四回演奏会",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "amateur": true,
+    "series": [
+      "ソーサリアン",
+      "ぷよぷよ"
+    ],
+    "performers": [
+      "Game Musica Jake"
+    ],
+    "performances": [
+      {
+        "date": "2014-10-11",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "Live Cafe Jive",
+        "prefecture": "広島県"
+      }
+    ],
+    "notes": "広島のジャズバンドによるゲーム音楽の演奏会。",
+    "url": "http://gmj-hiroshima.weebly.com/vol04.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2014-autumn-leaf-10th",
+    "title": "オータムリーフ管弦楽団 第10回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "グリーングリーン2 恋のスペシャルサマー",
+      "Rumbling hearts"
+    ],
+    "performers": [
+      "オータムリーフ管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2014-10-12",
+        "open": "13:00",
+        "start": "13:30",
+        "venue": "大田区民ホール・アプリコ 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "PCゲームの楽曲を演奏。第2部は「美少女ゲームヒストリア」。ゲストに bamboo。",
+    "url": "http://autumn-leaf.org/10th/",
     "updated_at": "2026-12-07"
   },
   {
@@ -6013,6 +6162,27 @@
     ],
     "notes": "和楽器とバンドの生演奏に、声優による朗読劇とトークを交えたコンサート。",
     "url": "https://www.promax.co.jp/archives/event/20212461",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2015-game-musica-jake-live-and-more",
+    "title": "Game Musica Jake 特別編 ～Live & More～",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "amateur": true,
+    "performers": [
+      "Game Musica Jake"
+    ],
+    "performances": [
+      {
+        "date": "2015-02-14",
+        "open": "18:30",
+        "start": "19:00",
+        "venue": "FLYING KIDS",
+        "prefecture": "広島県"
+      }
+    ],
+    "url": "http://gmj-hiroshima.weebly.com/293052102932232-live--more.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -6559,6 +6729,31 @@
       }
     ],
     "url": "http://sugimania.com/concert/2015.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2015-game-musica-jake-vol5",
+    "title": "Game Musica Jake 第五回ゲーム音楽演奏会",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "amateur": true,
+    "series": [
+      "ソーサリアン"
+    ],
+    "performers": [
+      "Game Musica Jake"
+    ],
+    "performances": [
+      {
+        "date": "2015-05-31",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "Live Cafe Jive",
+        "prefecture": "広島県"
+      }
+    ],
+    "notes": "広島のジャズバンドによるゲーム音楽の演奏会。",
+    "url": "http://gmj-hiroshima.weebly.com/vol05.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -7194,6 +7389,31 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2016-game-game-game-3",
+    "title": "Game!Game!Game!III",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "amateur": true,
+    "performers": [
+      "Game Musica Jake",
+      "京バンド",
+      "うなぎばんど",
+      "KAZ a.k.a.HIGE（DJ）"
+    ],
+    "performances": [
+      {
+        "date": "2016-01-10",
+        "open": "17:30",
+        "start": "18:00",
+        "venue": "FootRock&BEERS",
+        "prefecture": "大阪府"
+      }
+    ],
+    "notes": "ゲーム音楽を演奏するバンドが出演するライブイベント。",
+    "url": "http://gmj-hiroshima.weebly.com/gamegamegame8546.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2016-seiken-densetsu-live-echoes-of-mana",
     "title": "聖剣伝説LIVE ～Echoes of Mana～",
     "franchise": "聖剣伝説",
@@ -7225,6 +7445,31 @@
       }
     ],
     "url": "https://www.promax.co.jp/archives/event/20211539",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-game-musica-jake-vol6",
+    "title": "Game Musica Jake 第六回演奏会",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "amateur": true,
+    "series": [
+      "ファンタジーゾーン"
+    ],
+    "performers": [
+      "Game Musica Jake"
+    ],
+    "performances": [
+      {
+        "date": "2016-02-06",
+        "open": "17:30",
+        "start": "18:00",
+        "venue": "FLYING KIDS",
+        "prefecture": "広島県"
+      }
+    ],
+    "notes": "広島のジャズバンドによるゲーム音楽の演奏会。",
+    "url": "http://gmj-hiroshima.weebly.com/vol6.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -7393,6 +7638,38 @@
       }
     ],
     "url": "https://rdmwebpage.sonnabakana.com/history.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-autumn-leaf-11th",
+    "title": "オータムリーフ管弦楽団 第11回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "天色＊アイルノーツ",
+      "水夏",
+      "Garden",
+      "Fate/stay night",
+      "Fate/hollow ataraxia",
+      "いきなりあなたに恋している",
+      "キサラギGOLD ★ STAR",
+      "D.C. ～ダ・カーポ～"
+    ],
+    "performers": [
+      "オータムリーフ管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2016-03-20",
+        "open": "17:30",
+        "start": "18:00",
+        "venue": "練馬文化センター 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "PCゲームの楽曲を演奏。",
+    "url": "http://autumn-leaf.org/11th/",
     "updated_at": "2026-12-07"
   },
   {
@@ -7876,6 +8153,32 @@
     ],
     "notes": "アニメの曲も演奏。",
     "url": "http://anotherworldfantasia.web.fc2.com/eventpast1.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-game-musica-jake-vol7",
+    "title": "Game Musica Jake 第七回演奏会",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "amateur": true,
+    "series": [
+      "ソーサリアン",
+      "MOTHER2"
+    ],
+    "performers": [
+      "Game Musica Jake"
+    ],
+    "performances": [
+      {
+        "date": "2016-06-18",
+        "open": "18:00",
+        "start": "18:30",
+        "venue": "Live Cafe Jive",
+        "prefecture": "広島県"
+      }
+    ],
+    "notes": "広島のジャズバンドによるゲーム音楽の演奏会。",
+    "url": "http://gmj-hiroshima.weebly.com/vol07.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -8512,6 +8815,29 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2016-16bit-generator-game-musica-jake",
+    "title": "16-BIT Generator × Game Musica Jake",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "amateur": true,
+    "performers": [
+      "16-BIT Generator",
+      "Game Musica Jake"
+    ],
+    "performances": [
+      {
+        "date": "2016-09-18",
+        "open": "17:30",
+        "start": "18:00",
+        "venue": "Live Cafe Jive",
+        "prefecture": "広島県"
+      }
+    ],
+    "notes": "東京のゲーム音楽バンド 16-BIT Generator と、広島のゲーム音楽ジャズバンド Game Musica Jake のツーマンライブ。",
+    "url": "http://gmj-hiroshima.weebly.com/16-bit-generator-times-game-musica-jake.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2016-century-so-dqv",
     "title": "ドラゴンクエスト スペシャルコンサート 交響組曲「ドラゴンクエストＶ」天空の花嫁",
     "franchise": "ドラゴンクエスト",
@@ -9010,6 +9336,32 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2016-game-musica-jake-vol8",
+    "title": "Game Musica Jake 第八回演奏会",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "amateur": true,
+    "series": [
+      "大航海時代II",
+      "ぷよぷよ"
+    ],
+    "performers": [
+      "Game Musica Jake"
+    ],
+    "performances": [
+      {
+        "date": "2016-12-03",
+        "open": "12:30",
+        "start": "13:00",
+        "venue": "LIVE JUKE",
+        "prefecture": "広島県"
+      }
+    ],
+    "notes": "広島のジャズバンドによるゲーム音楽の演奏会。",
+    "url": "http://gmj-hiroshima.weebly.com/vol08.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2016-lapis-dream-6th",
     "title": "ラピスドリームオーケストラ 第六回定期演奏会",
     "franchise": "複数作品",
@@ -9172,6 +9524,33 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2017-sonic-adventure-music-experience-osaka",
+    "title": "SONIC ADVENTURE MUSIC EXPERIENCE 大阪公演",
+    "franchise": "ソニック",
+    "format": "バンド",
+    "series": [
+      "ソニックアドベンチャー",
+      "ソニックアドベンチャー2"
+    ],
+    "performers": [
+      "Jun Senoue",
+      "種子田健",
+      "Act."
+    ],
+    "performances": [
+      {
+        "date": "2017-01-09",
+        "open": "16:30",
+        "start": "17:00",
+        "venue": "梅田ESPエンタテインメント clubGARDEN",
+        "prefecture": "大阪府"
+      }
+    ],
+    "notes": "「ソニック」生誕25周年イベント。「SONIC ADVENTURE」シリーズの楽曲をライブで演奏する。",
+    "url": "http://sonic.sega.jp/SonicChannel/topics/event/20161206_001250/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2017-tmbq-dq-0110",
     "title": "すぎやまこういち × 東京メトロポリタン・ブラス・クインテット",
     "franchise": "ドラゴンクエスト",
@@ -9193,6 +9572,57 @@
       }
     ],
     "url": "http://sugimania.com/concert/2017.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-falcom-jdk-sen-musical-special-live",
+    "title": "PREMIUM 3D MUSICAL『英雄伝説 閃の軌跡』Falcom jdk BANDスペシャルLIVE",
+    "franchise": "イース・軌跡（ファルコム）",
+    "format": "バンド",
+    "series": [
+      "英雄伝説 軌跡シリーズ"
+    ],
+    "performers": [
+      "Falcom jdk BAND"
+    ],
+    "performances": [
+      {
+        "date": "2017-01-12",
+        "venue": "Zeppブルーシアター六本木",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.falcom.co.jp/jdk/2017live.html?live=20170112",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-orchestra-an-nin-2",
+    "title": "Orchestra An-Nin 第2回演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "MOTHER",
+      "スーパーマリオ",
+      "マリオカート",
+      "ゼルダの伝説",
+      "星のカービィ",
+      "ポケットモンスター"
+    ],
+    "performers": [
+      "Orchestra An-Nin"
+    ],
+    "performances": [
+      {
+        "date": "2017-01-15",
+        "open": "14:00",
+        "start": "14:30",
+        "venue": "たましんRISURUホール（立川市市民会館） 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "任天堂作品の音楽を演奏するアマチュアオーケストラの演奏会。入場無料（チケット制）。",
+    "url": "http://orchestraannin.web.fc2.com/",
     "updated_at": "2026-12-07"
   },
   {
@@ -9485,6 +9915,65 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2017-8bit-prince-symphony-concert",
+    "title": "8bit Prince Symphony Concert -For Game Music Lovers-",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "series": [
+      "ファイナルファンタジーXV",
+      "ゼノブレイド",
+      "グランブルーファンタジー",
+      "ショベルナイト"
+    ],
+    "performers": [
+      "東京交響楽団",
+      "志村健一（指揮）",
+      "下村陽子（ゲスト）",
+      "植松伸夫（ゲスト）",
+      "郡正夫（MC）"
+    ],
+    "performances": [
+      {
+        "date": "2017-03-12",
+        "open": "13:15",
+        "start": "14:00",
+        "venue": "オリンパスホール八王子",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジーXV"
+        ]
+      }
+    ],
+    "notes": "さまざまなゲーム音楽を東京交響楽団が演奏するオーケストラコンサート。",
+    "url": "http://www.2083.jp/8bitPSC/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-fire-emblem-piano-faith-engagement",
+    "title": "FIRE EMBLEM MUSIC COLLECTION : PIANO ～Faith & Engagement～ 発売記念コンサート",
+    "franchise": "ファイアーエムブレム",
+    "format": "ピアノ",
+    "series": [
+      "ファイアーエムブレム"
+    ],
+    "performers": [
+      "Keiko",
+      "Yumiko",
+      "Yui",
+      "田代万里生"
+    ],
+    "performances": [
+      {
+        "date": "2017-03-12",
+        "venue": "科学技術館 サイエンスホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "ピアノアレンジCDの発売記念コンサート。昼公演（14:00開場・15:00開演）と夜公演（18:00開場・19:00開演）の2回。",
+    "url": "http://symphony-5.com/fe_tszm0068/concert/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2017-njbp-plus-20",
     "title": "NJBP+ 20th 金管四重奏＋コントラバス",
     "franchise": "複数作品",
@@ -9526,6 +10015,49 @@
       }
     ],
     "url": "https://x.com/jagjagmo/status/813591115307749377",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-majo-to-hyakkihei-concert",
+    "title": "魔女と百騎兵コンサート 魔女たちの幻奏夜会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "series": [
+      "魔女と百騎兵",
+      "魔女と百騎兵2",
+      "魔界戦記ディスガイア"
+    ],
+    "performances": [
+      {
+        "date": "2017-03-25",
+        "open": "16:00",
+        "start": "18:00",
+        "venue": "府中の森芸術劇場 ウィーンホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "「魔女と百騎兵」シリーズを中心に、日本一ソフトウェア作品の楽曲を演奏するコンサート。",
+    "url": "http://nippon1.jp/consumer/majo100_2/news/concert/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-game-musica-jake-vol9",
+    "title": "Game Musica Jake 第9回演奏会 ～ジャズバンドによるゲーム音楽演奏会～",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "amateur": true,
+    "performers": [
+      "Game Musica Jake"
+    ],
+    "performances": [
+      {
+        "date": "2017-03-26",
+        "venue": "メイドCafeBAR グランクール",
+        "prefecture": "広島県"
+      }
+    ],
+    "notes": "ジャズバンドによるゲーム音楽の演奏会。昼の部（11:30開場・12:00開演）と夜の部（18:00開場・18:30開演）。",
+    "url": "http://gmj-hiroshima.weebly.com/vol09.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -10025,6 +10557,24 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2017-bgm-live",
+    "title": "B.G.M Live!! 2017",
+    "franchise": "複数作品",
+    "format": "歌唱",
+    "performances": [
+      {
+        "date": "2017-05-07",
+        "open": "15:45",
+        "start": "16:30",
+        "venue": "TSUTAYA O-EAST",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "美少女ゲームの主題歌を歌うアーティストが出演するライブ。",
+    "url": "http://www.pcmlive.info/2017-tokyo/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2017-kansai-game-music-joint-1st",
     "title": "第1回 関西ゲーム音楽楽団 合同演奏会",
     "franchise": "複数作品",
@@ -10104,6 +10654,24 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2017-dengeki-game-music-live-shoka",
+    "title": "電撃ゲームミュージックライブ ～初夏の陣～",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performances": [
+      {
+        "date": "2017-06-17",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "日本橋三井ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "電撃PlayStation 主催のゲームミュージックライブ。",
+    "url": "http://dengekionline.com/elem/000/001/500/1500356/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2017-njbp-live-8-re-stage-1",
     "title": "NJBP Live! #8 Re: StageⅠ",
     "franchise": "複数作品",
@@ -10153,6 +10721,77 @@
       }
     ],
     "url": "https://www.nagoyagme.org/concert.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-ito-kanako-only-game-songs-osaka",
+    "title": "いとうかなこワンマンライブ～only ゲーム songs～",
+    "franchise": "複数作品",
+    "format": "歌唱",
+    "performers": [
+      "いとうかなこ",
+      "ZIZZ BAND"
+    ],
+    "performances": [
+      {
+        "date": "2017-06-24",
+        "open": "17:30",
+        "start": "18:30",
+        "venue": "LIVE HOUSE DROP",
+        "prefecture": "大阪府"
+      }
+    ],
+    "notes": "いとうかなこのデビュー15周年記念「オンリーシリーズ」ライブの大阪公演。",
+    "url": "https://kanataro.amebaownd.com/posts/2085830",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-ito-kanako-only-kagaku-adv-songs-osaka",
+    "title": "いとうかなこワンマンライブ～only 科学ADV songs～",
+    "franchise": "複数作品",
+    "format": "歌唱",
+    "series": [
+      "科学アドベンチャーシリーズ"
+    ],
+    "performers": [
+      "いとうかなこ",
+      "ZIZZ BAND"
+    ],
+    "performances": [
+      {
+        "date": "2017-06-25",
+        "open": "17:30",
+        "start": "18:30",
+        "venue": "LIVE HOUSE DROP",
+        "prefecture": "大阪府"
+      }
+    ],
+    "notes": "いとうかなこのデビュー15周年記念「オンリーシリーズ」ライブの大阪公演。",
+    "url": "https://kanataro.amebaownd.com/posts/2085830",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-kancolle-grand-fleet-tour-osaka",
+    "title": "「艦これ」公式クラシックスタイルオーケストラ Grand Fleet Tour 2017 大阪公演",
+    "franchise": "艦隊これくしょん -艦これ-",
+    "format": "オーケストラ",
+    "series": [
+      "艦隊これくしょん -艦これ-"
+    ],
+    "performers": [
+      "関西フィルハーモニー管弦楽団",
+      "竹本泰蔵（指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2017-06-30",
+        "open": "17:00",
+        "start": "19:00",
+        "venue": "フェスティバルホール",
+        "prefecture": "大阪府"
+      }
+    ],
+    "url": "http://kancolle-orchestra.com/",
     "updated_at": "2026-12-07"
   },
   {
@@ -10372,6 +11011,155 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2017-shudengen-ensemble-7-nagoya",
+    "title": "シュデンゲンアンサンブル 第七回演奏会 名古屋公演",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "series": [
+      "MOTHER"
+    ],
+    "performers": [
+      "シュデンゲンアンサンブル"
+    ],
+    "performances": [
+      {
+        "date": "2017-08-11",
+        "venue": "熱田文化小劇場",
+        "prefecture": "愛知県"
+      }
+    ],
+    "notes": "終演後に同じ会場で、「MOTHER」の楽曲を弦楽器とピアノで演奏するミニコンサート（18:00開演）を開催。",
+    "url": "http://melodiesofcrystal.blog.fc2.com/blog-entry-118.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-falcom-jdk-tour-final-tokyo",
+    "title": "ファルコムjdkバンドツアーファイナル東京",
+    "franchise": "イース・軌跡（ファルコム）",
+    "format": "バンド",
+    "series": [
+      "イース",
+      "英雄伝説 軌跡シリーズ"
+    ],
+    "performers": [
+      "Falcom jdk BAND"
+    ],
+    "performances": [
+      {
+        "date": "2017-08-12",
+        "venue": "原宿アストロホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "上海・広州・北京を回ったジャパンアジアツアーの最終公演。",
+    "url": "https://www.falcom.co.jp/jdk/2017live.html?live=20170812",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-higurashi-kanade-tour",
+    "title": "ひぐらしのなく頃に奏 地方公演",
+    "franchise": "ひぐらしのなく頃に",
+    "format": "アンサンブル",
+    "series": [
+      "ひぐらしのなく頃に"
+    ],
+    "performers": [
+      "DEQUAR",
+      "栗原正和（ピアノ）",
+      "癒月（司会・歌）"
+    ],
+    "performances": [
+      {
+        "date": "2017-08-13",
+        "open": "13:00",
+        "start": "14:00",
+        "venue": "宮城野区文化センター パトナホール",
+        "prefecture": "宮城県"
+      },
+      {
+        "date": "2017-08-19",
+        "open": "13:00",
+        "start": "14:00",
+        "venue": "泉佐野市立文化会館 エブノ泉の森ホール 小ホール",
+        "prefecture": "大阪府"
+      },
+      {
+        "date": "2017-09-02",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "福岡市立中央市民センター ホール",
+        "prefecture": "福岡県"
+      }
+    ],
+    "notes": "弦楽四重奏とピアノによる「ひぐらしのなく頃に」のコンサート。",
+    "url": "http://oyashirosama.net/concert.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-ito-kanako-only-bgm-songs",
+    "title": "美少女ゲーム × いとうかなこ ～only B.G.M songs～",
+    "franchise": "複数作品",
+    "format": "歌唱",
+    "performers": [
+      "いとうかなこ",
+      "ZIZZ BAND"
+    ],
+    "performances": [
+      {
+        "date": "2017-08-13",
+        "venue": "代々木 Zher the ZOO",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "いとうかなこのデビュー15周年記念「オンリーシリーズ」ライブ。美少女ゲームの曲を歌う。昼公演（13:00開場・14:00開演）と夜公演（18:00開場・19:00開演）。",
+    "url": "https://kanataro.amebaownd.com/posts/2224224",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-sekaiju-10th-anniversary-live",
+    "title": "世界樹の迷宮 10th Anniversary LIVE ～イザツドエ！ボウケンシャー！！～",
+    "franchise": "世界樹の迷宮",
+    "format": "バンド",
+    "series": [
+      "世界樹の迷宮"
+    ],
+    "performers": [
+      "古代祐三（ゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2017-08-14",
+        "venue": "新宿ReNY",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "「世界樹の迷宮」シリーズ10周年記念のバンドライブ。",
+    "url": "http://www.2083.jp/sq10thlive/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-hiroshima-game-music-festival",
+    "title": "Hiroshima Game Music Festival",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "amateur": true,
+    "performers": [
+      "Game Musica Jake"
+    ],
+    "performances": [
+      {
+        "date": "2017-08-19",
+        "open": "16:30",
+        "start": "17:30",
+        "venue": "BLUE LIVE HIROSHIMA",
+        "prefecture": "広島県"
+      }
+    ],
+    "notes": "Game Musica Jake の主催10回目とバンド結成5周年の記念イベント。",
+    "url": "http://gmj-hiroshima.weebly.com/vol10.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2017-little-jack-14th",
     "title": "リトルジャックオーケストラ 第14回定期演奏会",
     "franchise": "複数作品",
@@ -10426,6 +11214,22 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2017-key-sounds-label-release-party",
+    "title": "Key Sounds Label Release Party 2017",
+    "franchise": "複数作品",
+    "format": "歌唱",
+    "performances": [
+      {
+        "date": "2017-08-27",
+        "venue": "club asia",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "Key の音楽レーベル「Key Sounds Label」のライブイベント。",
+    "url": "http://key.visualarts.gr.jp/event/ksl_release_party_2017/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2017-kyoto-so-dqix",
     "title": "トーセプレゼンツ ドラゴンクエスト スペシャルコンサート 交響組曲「ドラゴンクエストⅨ」星空の守り人 すぎやまこういち",
     "franchise": "ドラゴンクエスト",
@@ -10451,6 +11255,24 @@
       }
     ],
     "url": "http://sugimania.com/concert/2017.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-tone-works-live-fes",
+    "title": "tone work's Live Fes",
+    "franchise": "複数作品",
+    "format": "歌唱",
+    "performances": [
+      {
+        "date": "2017-09-16",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "ディファ有明",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "美少女ゲームブランド tone work's の楽曲を歌うボーカリストが出演する単独ライブ。",
+    "url": "http://toneworks.product.co.jp/livefes2017/",
     "updated_at": "2026-12-07"
   },
   {
@@ -10516,6 +11338,26 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2017-hari-no-ongakudan",
+    "title": "針の音楽団 ～吹奏楽で描く日本と幻想郷の世界",
+    "franchise": "東方Project",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "東方Project"
+    ],
+    "performances": [
+      {
+        "date": "2017-09-23",
+        "start": "15:00",
+        "venue": "川口総合文化センター・リリア メインホール",
+        "prefecture": "埼玉県"
+      }
+    ],
+    "url": "http://concert.harimusic.net/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2017-njbp-concert-0-hisho",
     "title": "NJBP Concert #0 飛翔",
     "franchise": "複数作品",
@@ -10574,6 +11416,45 @@
       }
     ],
     "url": "http://sugimania.com/concert/2017.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-autumn-leaf-12th",
+    "title": "オータムリーフ管弦楽団 第12回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "サクラノ詩",
+      "穢翼のユースティア",
+      "殻ノ少女",
+      "そらうた",
+      "にゃんにゃこにゃん",
+      "ヤミと帽子と本の旅人",
+      "祝福のカンパネラ",
+      "Ricotte～アルペンブルの歌姫～",
+      "斬魔大聖デモンベイン",
+      "凍京NECRO",
+      "Phantom -PHANTOM OF INFERNO-",
+      "装甲悪鬼村正",
+      "沙耶の唄",
+      "SNOW",
+      "Kanon"
+    ],
+    "performers": [
+      "オータムリーフ管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2017-10-08",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "タワーホール船堀 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "PCゲームの楽曲を演奏。",
+    "url": "http://autumn-leaf.org/12th/",
     "updated_at": "2026-12-07"
   },
   {
@@ -10637,6 +11518,50 @@
       }
     ],
     "url": "https://www.t-f-b.org/concert/8th/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-falcom-jdk-sen3-live",
+    "title": "ファルコムjdkバンド閃の軌跡IIIライブ",
+    "franchise": "イース・軌跡（ファルコム）",
+    "format": "バンド",
+    "series": [
+      "英雄伝説 軌跡シリーズ",
+      "イース"
+    ],
+    "performers": [
+      "Falcom jdk BAND"
+    ],
+    "performances": [
+      {
+        "date": "2017-10-14",
+        "venue": "Otsuka Deepa",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "「閃の軌跡III」の楽曲を中心に、「イース」シリーズの曲も演奏する。",
+    "url": "https://www.falcom.co.jp/jdk/2017live.html?live=20171014",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-megaten-25th-live-chaos-side",
+    "title": "『真・女神転生』生誕25周年LIVE – CHAOS SIDE –",
+    "franchise": "真・女神転生",
+    "format": "バンド",
+    "series": [
+      "真・女神転生"
+    ],
+    "performances": [
+      {
+        "date": "2017-10-23",
+        "open": "18:30",
+        "start": "19:00",
+        "venue": "新宿ReNY",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "「真・女神転生」シリーズの楽曲20曲以上を演奏するバンドライブ。",
+    "url": "http://www.4gamer.net/music/megaten25th_live/",
     "updated_at": "2026-12-07"
   },
   {
@@ -10706,6 +11631,26 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2017-motoaki-furukawa-voyager-after-halloween",
+    "title": "古川もとあき with VOYAGER LIVE !! after the Halloween",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "古川もとあき with VOYAGER"
+    ],
+    "performances": [
+      {
+        "date": "2017-11-04",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "チキンジョージ",
+        "prefecture": "兵庫県"
+      }
+    ],
+    "url": "http://www.chicken-george.co.jp/schedule/2017/11/04/1900",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2017-tales-of-orchestra-concert",
     "title": "テイルズ オブ オーケストラコンサート 2017",
     "franchise": "テイルズ オブ",
@@ -10748,6 +11693,26 @@
       }
     ],
     "url": "https://x.com/jagjagmo/status/923124651349258240",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-edp-sound-voltex-floor-anthem",
+    "title": "EDP×SOUND VOLTEX FLOOR ANTHEM 2017 私立ボルテ学園 アルティメットガクエンサイ！",
+    "franchise": "複数作品",
+    "format": "DJ",
+    "series": [
+      "SOUND VOLTEX"
+    ],
+    "performances": [
+      {
+        "date": "2017-11-11",
+        "open": "14:30",
+        "start": "15:30",
+        "venue": "豊洲PIT",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "http://edp-edp.com/event/sdvx2017/",
     "updated_at": "2026-12-07"
   },
   {
@@ -10831,6 +11796,23 @@
       }
     ],
     "url": "http://sugimania.com/concert/2017.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-kenban-man-3",
+    "title": "Guitar☆Man LIVE #038 Kenban★Man ―大人のためのゲーム音楽会3―",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performances": [
+      {
+        "date": "2017-11-22",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "内幸町ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "http://gm.fanmo.jp/guitar-man-live-038/",
     "updated_at": "2026-12-07"
   },
   {
@@ -10983,6 +11965,28 @@
       }
     ],
     "url": "http://sugimania.com/concert/2017.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-falcom-acoustic-christmas",
+    "title": "ファルコムアコースティッククリスマス",
+    "franchise": "イース・軌跡（ファルコム）",
+    "format": "バンド",
+    "series": [
+      "イース",
+      "英雄伝説 軌跡シリーズ"
+    ],
+    "performers": [
+      "Falcom jdk BAND"
+    ],
+    "performances": [
+      {
+        "date": "2017-12-23",
+        "venue": "J-SQUARE SHINAGAWA",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.falcom.co.jp/jdk/2017live.html?live=20171223e",
     "updated_at": "2026-12-07"
   },
   {
@@ -11323,6 +12327,28 @@
     ],
     "notes": "「文豪とアルケミスト ピアノ独奏音樂集」の発売記念コンサート。昼公演（13:00開場・13:30開演）と追加の夜公演（18:00開場・18:30開演）の2回。",
     "url": "http://www.noisycroakrecords.com/special/bungo_piano/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-falcom-jdk-new-year-live",
+    "title": "ファルコムjdkバンドニューイヤーライブ2018",
+    "franchise": "イース・軌跡（ファルコム）",
+    "format": "バンド",
+    "series": [
+      "イース",
+      "英雄伝説 軌跡シリーズ"
+    ],
+    "performers": [
+      "Falcom jdk BAND"
+    ],
+    "performances": [
+      {
+        "date": "2018-01-27",
+        "venue": "吉祥寺CLUB SEATA",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.falcom.co.jp/jdk/2018live.html?live=20180127g",
     "updated_at": "2026-12-07"
   },
   {
@@ -13241,6 +14267,38 @@
     ],
     "notes": "麻生かほ里が「ワイルドアームズ」シリーズの曲を歌うライブ。",
     "url": "https://ameblo.jp/kaori-asoh/entry-12392164108.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-autumn-leaf-13th",
+    "title": "オータムリーフ管弦楽団 第13回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "オトメ＊ドメイン",
+      "うたわれるもの 散りゆく者への子守唄",
+      "Kanon",
+      "まいてつ",
+      "Rewrite",
+      "月光のカルネヴァーレ",
+      "WHITE ALBUM",
+      "WHITE ALBUM2"
+    ],
+    "performers": [
+      "オータムリーフ管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2018-10-14",
+        "open": "12:30",
+        "start": "13:00",
+        "venue": "所沢市民文化センター ミューズ アークホール",
+        "prefecture": "埼玉県"
+      }
+    ],
+    "notes": "PCゲームの楽曲を演奏。",
+    "url": "http://autumn-leaf.org/13th/",
     "updated_at": "2026-12-07"
   },
   {
