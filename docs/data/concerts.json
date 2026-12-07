@@ -323,6 +323,26 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "1998-fcb-1st-live",
+    "title": "FCB 1st「の謎」",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "amateur": true,
+    "performers": [
+      "FCB（ファミコンバンド）"
+    ],
+    "performances": [
+      {
+        "date": "1998-03-24",
+        "venue": "成増アクトホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "ファミコンのゲーム音楽を演奏するバンドのライブ。",
+    "url": "http://famicomband.org/live.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "1998-family-classic-12",
     "title": "第12回ファミリークラシックコンサート ～ドラゴンクエストの世界～",
     "franchise": "ドラゴンクエスト",
@@ -349,6 +369,26 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "1999-fcb-2nd-live",
+    "title": "FCB 2nd「の10倍プロ野球」",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "amateur": true,
+    "performers": [
+      "FCB（ファミコンバンド）"
+    ],
+    "performances": [
+      {
+        "date": "1999-05-04",
+        "venue": "成増アクトホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "ファミコンのゲーム音楽を演奏するバンドのライブ。",
+    "url": "http://famicomband.org/live.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "1999-family-classic-13",
     "title": "第13回ファミリークラシックコンサート ～ドラゴンクエストの世界～",
     "franchise": "ドラゴンクエスト",
@@ -371,6 +411,26 @@
     ],
     "notes": "「ドラゴンクエスト伝説」と題し、バレエ「ドラゴンクエスト」の音楽を演奏。",
     "url": "http://sugimania.com/family/index.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2000-fcb-3rd-live",
+    "title": "FCB 3rd「の食卓」",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "amateur": true,
+    "performers": [
+      "FCB（ファミコンバンド）"
+    ],
+    "performances": [
+      {
+        "date": "2000-05-05",
+        "venue": "曳舟文化センター",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "ファミコンのゲーム音楽を演奏するバンドのライブ。",
+    "url": "http://famicomband.org/live.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -426,6 +486,26 @@
       }
     ],
     "url": "http://sugimania.com/family/index.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2002-fcb-5th-live",
+    "title": "FCB 5th「脳戦艦ガル」",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "amateur": true,
+    "performers": [
+      "FCB（ファミコンバンド）"
+    ],
+    "performances": [
+      {
+        "date": "2002-05-04",
+        "venue": "曳舟文化センター",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "ファミコンのゲーム音楽を演奏するバンドのライブ。",
+    "url": "http://famicomband.org/live.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -541,6 +621,26 @@
       }
     ],
     "url": "http://sugimania.com/concert/2003.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2003-fcb-6th-live",
+    "title": "FCB 6th「の花」",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "amateur": true,
+    "performers": [
+      "FCB（ファミコンバンド）"
+    ],
+    "performances": [
+      {
+        "date": "2003-05-04",
+        "venue": "四谷区民ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "ファミコンのゲーム音楽を演奏するバンドのライブ。",
+    "url": "http://famicomband.org/live.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -750,6 +850,37 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2004-little-jack-1st",
+    "title": "リトルジャックオーケストラ 第1回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ドラゴンクエストIII",
+      "ファイナルファンタジーI",
+      "ファイナルファンタジーII",
+      "ファイナルファンタジーIII"
+    ],
+    "performers": [
+      "リトルジャックオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2004-08-22",
+        "venue": "麻生市民館 大ホール",
+        "prefecture": "神奈川県",
+        "works": [
+          "ドラゴンクエストIII",
+          "ファイナルファンタジーI",
+          "ファイナルファンタジーII",
+          "ファイナルファンタジーIII"
+        ]
+      }
+    ],
+    "url": "https://www.littlejack.jp/history/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2004-dq-string-quartet-tsuda-hall",
     "title": "弦楽四重奏によるドラゴンクエスト・コンサート",
     "franchise": "ドラゴンクエスト",
@@ -859,6 +990,41 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2005-little-jack-2nd",
+    "title": "リトルジャックオーケストラ 第2回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーIV",
+      "ファイナルファンタジーIX",
+      "ファイナルファンタジーV",
+      "ファイナルファンタジーVII",
+      "ファイナルファンタジーVIII",
+      "ドラゴンクエストV"
+    ],
+    "performers": [
+      "リトルジャックオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2005-08-28",
+        "venue": "パルテノン多摩 大ホール",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジーIV",
+          "ファイナルファンタジーIX",
+          "ファイナルファンタジーV",
+          "ファイナルファンタジーVII",
+          "ファイナルファンタジーVIII",
+          "ドラゴンクエストV"
+        ]
+      }
+    ],
+    "url": "https://www.littlejack.jp/history/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2005-tmso-dqviii",
     "title": "東京都交響楽団 創立40周年記念 北海道公演 ファミリークラシックコンサート ～ドラゴンクエストの世界～",
     "franchise": "ドラゴンクエスト",
@@ -883,6 +1049,26 @@
       }
     ],
     "url": "http://sugimania.com/concert/2005.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2005-fcb-7th-live",
+    "title": "FCB 7th「の野望」",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "amateur": true,
+    "performers": [
+      "FCB（ファミコンバンド）"
+    ],
+    "performances": [
+      {
+        "date": "2005-10-09",
+        "venue": "江東区文化センター",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "ファミコンのゲーム音楽を演奏するバンドのライブ。",
+    "url": "http://famicomband.org/live.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -1011,6 +1197,34 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2006-tokyo-fantastic-brass-mini",
+    "title": "東京ファンタジックブラスバンド ミニコンサート",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーIX",
+      "クロノ・トリガー"
+    ],
+    "performers": [
+      "東京ファンタジックブラスバンド"
+    ],
+    "performances": [
+      {
+        "date": "2006-03-12",
+        "start": "14:00",
+        "venue": "調布グリーンホール 小ホール",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジーIX",
+          "クロノ・トリガー"
+        ]
+      }
+    ],
+    "url": "https://www.t-f-b.org/concert/mini/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2006-tmso-dq",
     "title": "東京都交響楽団　富山・小杉公演 すぎやまこういちがやってきた！ ～ヒット曲からドラゴンクエストまで～",
     "franchise": "ドラゴンクエスト",
@@ -1038,6 +1252,32 @@
       }
     ],
     "url": "http://sugimania.com/concert/2006.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2006-fcb-8th-live",
+    "title": "FCB 8th「の栄光」",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "amateur": true,
+    "series": [
+      "ドラゴンバスター",
+      "SPY VS SPY",
+      "マイク・タイソン・パンチアウト!!",
+      "ロードランナー"
+    ],
+    "performers": [
+      "FCB（ファミコンバンド）"
+    ],
+    "performances": [
+      {
+        "date": "2006-07-09",
+        "venue": "松戸市民会館",
+        "prefecture": "千葉県"
+      }
+    ],
+    "notes": "ファミコンのゲーム音楽を演奏するバンドのライブ。",
+    "url": "http://famicomband.org/live.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -1106,6 +1346,36 @@
       }
     ],
     "url": "http://sugimania.com/concert/2006.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2006-little-jack-3rd",
+    "title": "リトルジャックオーケストラ 第3回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ドラゴンクエストII",
+      "ロマンシング サ・ガ3",
+      "ファイナルファンタジーX"
+    ],
+    "performers": [
+      "リトルジャックオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2006-08-27",
+        "open": "14:00",
+        "start": "14:30",
+        "venue": "世田谷区民会館 ホール",
+        "prefecture": "東京都",
+        "works": [
+          "ドラゴンクエストII",
+          "ファイナルファンタジーX"
+        ]
+      }
+    ],
+    "url": "https://www.littlejack.jp/history/",
     "updated_at": "2026-12-07"
   },
   {
@@ -1200,6 +1470,33 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2007-little-jack-winter",
+    "title": "リトルジャックオーケストラ 冬季演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーIV"
+    ],
+    "performers": [
+      "リトルジャックオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2007-02-11",
+        "open": "13:00",
+        "start": "13:30",
+        "venue": "多摩市民館 ホール",
+        "prefecture": "神奈川県",
+        "works": [
+          "ファイナルファンタジーIV"
+        ]
+      }
+    ],
+    "url": "https://www.littlejack.jp/history/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2007-tmso-dqviii",
     "title": "都響・調布シリーズ No.8 すぎやまこういちがやってきた！ ～ヒット曲からドラゴンクエストまで～",
     "franchise": "ドラゴンクエスト",
@@ -1255,6 +1552,26 @@
       }
     ],
     "url": "http://sugimania.com/concert/2007.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2007-the-music-mages-1st",
+    "title": "FINAL FANTASY on Electone",
+    "franchise": "ファイナルファンタジー",
+    "format": "アンサンブル",
+    "amateur": true,
+    "performers": [
+      "THE MUSIC MAGES"
+    ],
+    "performances": [
+      {
+        "date": "2007-06-02",
+        "venue": "ヤマハエレクトーンシティ渋谷",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "エレクトーンによる「ファイナルファンタジー」の演奏会。",
+    "url": "https://music-mages.com/",
     "updated_at": "2026-12-07"
   },
   {
@@ -1377,6 +1694,37 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2007-little-jack-4th",
+    "title": "リトルジャックオーケストラ 第4回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "イー・アル・カンフー",
+      "グラディウス",
+      "ツインビー",
+      "がんばれゴエモン",
+      "悪魔城ドラキュラ",
+      "月風魔伝",
+      "ドラゴンクエストIV"
+    ],
+    "performers": [
+      "リトルジャックオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2007-08-26",
+        "venue": "パルテノン多摩 大ホール",
+        "prefecture": "東京都",
+        "works": [
+          "ドラゴンクエストIV"
+        ]
+      }
+    ],
+    "url": "https://www.littlejack.jp/history/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2007-tmso-dqv",
     "title": "東京都交響楽団　札幌公演 すぎやまこういちがやってきた！ ～ヒット曲からドラゴンクエストまで～",
     "franchise": "ドラゴンクエスト",
@@ -1401,6 +1749,55 @@
       }
     ],
     "url": "http://sugimania.com/concert/2007.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2007-tokyo-fantastic-brass-2nd",
+    "title": "東京ファンタジックブラスバンド 第2回演奏会",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーIV",
+      "聖剣伝説3",
+      "ロックマン2"
+    ],
+    "performers": [
+      "東京ファンタジックブラスバンド"
+    ],
+    "performances": [
+      {
+        "date": "2007-10-07",
+        "start": "13:30",
+        "venue": "横浜みなとみらいホール 小ホール",
+        "prefecture": "神奈川県",
+        "works": [
+          "ファイナルファンタジーIV",
+          "聖剣伝説3",
+          "ロックマン2"
+        ]
+      }
+    ],
+    "url": "https://www.t-f-b.org/concert/2nd/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2007-cosmosky-1st",
+    "title": "コスモスカイオーケストラ 第1回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "performers": [
+      "コスモスカイオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2007-10-08",
+        "venue": "練馬文化センター",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://cosmosky.jp/history",
     "updated_at": "2026-12-07"
   },
   {
@@ -1641,6 +2038,33 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2008-little-jack-5th",
+    "title": "リトルジャックオーケストラ 第5回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "聖剣伝説2",
+      "聖剣伝説3",
+      "ドラゴンクエストVI"
+    ],
+    "performers": [
+      "リトルジャックオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2008-08-24",
+        "venue": "大田区民ホール・アプリコ 大ホール",
+        "prefecture": "東京都",
+        "works": [
+          "ドラゴンクエストVI"
+        ]
+      }
+    ],
+    "url": "https://www.littlejack.jp/history/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2008-kyoto-so-dqv",
     "title": "トーセ・プレゼンツ ドラゴンクエスト・スペシャルコンサート in 京都コンサートホール",
     "franchise": "ドラゴンクエスト",
@@ -1665,6 +2089,61 @@
       }
     ],
     "url": "http://sugimania.com/concert/2008.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2008-the-music-mages-2nd",
+    "title": "FINAL FANTASY on Electone 2nd STAGE (FF7)",
+    "franchise": "ファイナルファンタジー",
+    "format": "アンサンブル",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーVII"
+    ],
+    "performers": [
+      "THE MUSIC MAGES",
+      "橋本寛樹（Violin・ゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2008-09-20",
+        "venue": "ヤマハエレクトーンシティ渋谷",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジーVII"
+        ]
+      }
+    ],
+    "notes": "エレクトーンによる「ファイナルファンタジー」の演奏会。",
+    "url": "https://music-mages.com/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2008-fcb-9th-live",
+    "title": "FCB 9th「の挑戦状」",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "amateur": true,
+    "series": [
+      "たけしの挑戦状",
+      "アクトレイザー",
+      "ファイナルファンタジーIV"
+    ],
+    "performers": [
+      "FCB（ファミコンバンド）"
+    ],
+    "performances": [
+      {
+        "date": "2008-10-12",
+        "venue": "川崎市教育文化会館",
+        "prefecture": "神奈川県",
+        "works": [
+          "ファイナルファンタジーIV"
+        ]
+      }
+    ],
+    "notes": "ファミコンのゲーム音楽を演奏するバンドのライブ。",
+    "url": "http://famicomband.org/live.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -1806,6 +2285,60 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2009-cosmosky-2nd",
+    "title": "コスモスカイオーケストラ 第2回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーVI"
+    ],
+    "performers": [
+      "コスモスカイオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2009-03-07",
+        "venue": "練馬文化センター",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジーVI"
+        ]
+      }
+    ],
+    "notes": "オペラ歌手を招き、ファイナルファンタジーVIのオペラ「マリアとドラクゥ」を再現。",
+    "url": "https://cosmosky.jp/history",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2009-tokyo-fantastic-brass-3rd",
+    "title": "東京ファンタジックブラスバンド 第3回演奏会",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーIX",
+      "ファイアーエムブレム 聖戦の系譜"
+    ],
+    "performers": [
+      "東京ファンタジックブラスバンド"
+    ],
+    "performances": [
+      {
+        "date": "2009-03-21",
+        "start": "13:30",
+        "venue": "曳舟文化センター",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジーIX",
+          "ファイアーエムブレム 聖戦の系譜"
+        ]
+      }
+    ],
+    "url": "https://www.t-f-b.org/concert/3rd/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2009-shin-nagoya-so-dqiii",
     "title": "新名古屋交響楽団　～第1回特別演奏会～ すぎやまこういち 交響組曲「ドラゴンクエストIII」そして伝説へ・・・",
     "franchise": "ドラゴンクエスト",
@@ -1857,6 +2390,33 @@
       }
     ],
     "url": "http://sugimania.com/concert/2009.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2009-little-jack-6th",
+    "title": "リトルジャックオーケストラ 第6回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーVI"
+    ],
+    "performers": [
+      "リトルジャックオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2009-08-23",
+        "open": "12:00",
+        "start": "13:00",
+        "venue": "横浜みなとみらいホール 大ホール",
+        "prefecture": "神奈川県",
+        "works": [
+          "ファイナルファンタジーVI"
+        ]
+      }
+    ],
+    "url": "https://www.littlejack.jp/history/",
     "updated_at": "2026-12-07"
   },
   {
@@ -1991,6 +2551,33 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2010-the-music-mages-3rd",
+    "title": "FINAL FANTASY on Electone 3rd STAGE (FF4)",
+    "franchise": "ファイナルファンタジー",
+    "format": "アンサンブル",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーIV"
+    ],
+    "performers": [
+      "THE MUSIC MAGES",
+      "伊田恵美（Vocal・ゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2010-02-13",
+        "venue": "ヤマハエレクトーンシティ渋谷",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジーIV"
+        ]
+      }
+    ],
+    "notes": "エレクトーンによる「ファイナルファンタジー」の演奏会。",
+    "url": "https://music-mages.com/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2010-kyushu-so-dqix",
     "title": "LEVEL-5 プレゼンツ　ファミリークラシックコンサート ドラゴンクエストの世界 in 福岡",
     "franchise": "ドラゴンクエスト",
@@ -2100,6 +2687,49 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2010-little-jack-10th-anniversary",
+    "title": "リトルジャックオーケストラ 創立10周年記念演奏会～リバイバトル～",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ドラゴンクエスト",
+      "ファイナルファンタジーI",
+      "ファイナルファンタジーII",
+      "ファイナルファンタジーIII",
+      "ファイナルファンタジーIV",
+      "ファイナルファンタジーV",
+      "ファイナルファンタジーVI",
+      "ファイナルファンタジーVII",
+      "ファイナルファンタジーVIII"
+    ],
+    "performers": [
+      "リトルジャックオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2010-05-23",
+        "open": "12:00",
+        "start": "13:00",
+        "venue": "世田谷区民会館 ホール",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジーI",
+          "ファイナルファンタジーII",
+          "ファイナルファンタジーIII",
+          "ファイナルファンタジーIV",
+          "ファイナルファンタジーV",
+          "ファイナルファンタジーVI",
+          "ファイナルファンタジーVII",
+          "ファイナルファンタジーVIII"
+        ]
+      }
+    ],
+    "notes": "第1部はドラゴンクエストシリーズ、第2部はファイナルファンタジーシリーズ。過去の演奏会の曲目から選曲。",
+    "url": "https://www.littlejack.jp/history/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2010-family-classic-24",
     "title": "第24回 ファミリークラシックコンサート ～ドラゴンクエストの世界～",
     "franchise": "ドラゴンクエスト",
@@ -2151,6 +2781,84 @@
       }
     ],
     "url": "http://sugimania.com/concert/2010.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2010-cosmosky-3rd",
+    "title": "コスモスカイオーケストラ 第3回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "performers": [
+      "コスモスカイオーケストラ",
+      "コール・クリスタル・マナ（合唱）"
+    ],
+    "performances": [
+      {
+        "date": "2010-10-02",
+        "venue": "江戸川区総合文化センター",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://cosmosky.jp/history",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2010-tokyo-fantastic-brass-4th",
+    "title": "東京ファンタジックブラスバンド 第4回演奏会",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "モンスターハンター",
+      "サガフロンティア2",
+      "幻想水滸伝"
+    ],
+    "performers": [
+      "東京ファンタジックブラスバンド"
+    ],
+    "performances": [
+      {
+        "date": "2010-10-03",
+        "start": "13:30",
+        "venue": "練馬文化センター 小ホール",
+        "prefecture": "東京都",
+        "works": [
+          "モンスターハンター",
+          "サガフロンティア2",
+          "幻想水滸伝"
+        ]
+      }
+    ],
+    "url": "https://www.t-f-b.org/concert/4th/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2010-fcb-10th-live",
+    "title": "FCB 10th「のさんすうあそび」",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーVI",
+      "ウィザードリィ",
+      "熱血行進曲"
+    ],
+    "performers": [
+      "FCB（ファミコンバンド）"
+    ],
+    "performances": [
+      {
+        "date": "2010-10-17",
+        "venue": "川崎市教育文化会館",
+        "prefecture": "神奈川県",
+        "works": [
+          "ファイナルファンタジーVI"
+        ]
+      }
+    ],
+    "notes": "ファミコンのゲーム音楽を演奏するバンドのライブ。",
+    "url": "http://famicomband.org/live.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -2230,6 +2938,80 @@
     ],
     "notes": "ゲームの映像をスクリーンに映しながら演奏するオーケストラコンサート。",
     "url": "https://www.jp.square-enix.com/music/event/articles/Distant_Worlds_Returning_home.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2010-little-jack-7th",
+    "title": "リトルジャックオーケストラ 第7回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ドラゴンクエストI",
+      "クロノ・トリガー",
+      "クロノ・クロス"
+    ],
+    "performers": [
+      "リトルジャックオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2010-11-14",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "パルテノン多摩 大ホール",
+        "prefecture": "東京都",
+        "works": [
+          "ドラゴンクエストI"
+        ]
+      }
+    ],
+    "url": "https://www.littlejack.jp/history/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2010-lapis-dream-ensemble",
+    "title": "ラピスドリームオーケストラ アンサンブル演奏会",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "performers": [
+      "ラピスドリームオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2010-12-11",
+        "venue": "クレオ大阪東 ホール",
+        "prefecture": "大阪府"
+      }
+    ],
+    "url": "https://www.lapisdream.org/?page_id=1173",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2011-shikashi-mp-1st",
+    "title": "ゲーム音楽吹奏楽団 しかしMPがたりない 第1回演奏会「MPのない音楽会」",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "ポケットモンスター",
+      "ロマンシング サ・ガ",
+      "ファイナルファンタジー シリーズ"
+    ],
+    "performers": [
+      "ゲーム音楽吹奏楽団 しかしMPがたりない"
+    ],
+    "performances": [
+      {
+        "date": "2011-01-16",
+        "open": "13:00",
+        "start": "13:30",
+        "venue": "仙台市戦災復興記念館 記念ホール",
+        "prefecture": "宮城県"
+      }
+    ],
+    "url": "https://lackofmp.com/about.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -2469,6 +3251,41 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2011-little-jack-8th",
+    "title": "リトルジャックオーケストラ 第8回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "聖剣伝説2",
+      "聖剣伝説3",
+      "ファイナルファンタジーVI",
+      "ロマンシング サ・ガ3",
+      "コナミワイワイワールド",
+      "聖剣伝説 LEGEND OF MANA",
+      "フロントミッション",
+      "LIVE A LIVE",
+      "キングダム ハーツ"
+    ],
+    "performers": [
+      "リトルジャックオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2011-08-28",
+        "open": "12:00",
+        "start": "13:00",
+        "venue": "横浜みなとみらいホール 大ホール",
+        "prefecture": "神奈川県",
+        "works": [
+          "ファイナルファンタジーVI"
+        ]
+      }
+    ],
+    "url": "https://www.littlejack.jp/history/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2011-tmso-dqiii",
     "title": "東京都交響楽団 ドラゴンクエストの世界 交響組曲「ドラゴンクエストⅢ」そして伝説へ…",
     "franchise": "ドラゴンクエスト",
@@ -2550,6 +3367,34 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2011-shikashi-mp-2nd",
+    "title": "ゲーム音楽吹奏楽団 しかしMPがたりない 第2回演奏会「MPのない音楽会2～みんな大好きえむぴ魂～」",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジー シリーズ",
+      "聖剣伝説 シリーズ",
+      "英雄伝説IV 朱紅い雫",
+      "マリオカート",
+      "F-ZERO"
+    ],
+    "performers": [
+      "ゲーム音楽吹奏楽団 しかしMPがたりない"
+    ],
+    "performances": [
+      {
+        "date": "2011-09-25",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "仙台市青年文化センター シアターホール",
+        "prefecture": "宮城県"
+      }
+    ],
+    "url": "https://lackofmp.com/about.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2011-tmbq-dqvi-vii-ix",
     "title": "すぎやまこういちと 東京メトロポリタン・ブラス・クインテット コンサート",
     "franchise": "ドラゴンクエスト",
@@ -2576,6 +3421,82 @@
       }
     ],
     "url": "http://sugimania.com/concert/2011.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2011-ritter-der-musik-1st",
+    "title": "Ritter der Musik 第一回演奏会",
+    "franchise": "ファイアーエムブレム",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ファイアーエムブレム 紋章の謎",
+      "ファイアーエムブレム 封印の剣",
+      "ファイアーエムブレム 烈火の剣",
+      "ファイアーエムブレム 聖魔の光石",
+      "ファイアーエムブレム 聖戦の系譜",
+      "ファイアーエムブレム トラキア776",
+      "ファイアーエムブレム 新・紋章の謎"
+    ],
+    "performers": [
+      "Ritter der Musik"
+    ],
+    "performances": [
+      {
+        "date": "2011-10-16",
+        "open": "13:00",
+        "start": "13:30",
+        "venue": "江東区亀戸文化センター カメリアホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://rdmwebpage.sonnabakana.com/history.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2011-the-music-mages-4th",
+    "title": "FINAL FANTASY on Electone 4th STAGE (FF8)",
+    "franchise": "ファイナルファンタジー",
+    "format": "アンサンブル",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーVIII"
+    ],
+    "performers": [
+      "THE MUSIC MAGES",
+      "清田愛未（Vocal・ゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2011-10-23",
+        "venue": "ヤマハエレクトーンシティ渋谷",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジーVIII"
+        ]
+      }
+    ],
+    "notes": "エレクトーンによる「ファイナルファンタジー」の演奏会。",
+    "url": "https://music-mages.com/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2011-lapis-dream-1st",
+    "title": "ラピスドリームオーケストラ 第一回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "performers": [
+      "ラピスドリームオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2011-12-11",
+        "venue": "神戸芸術センター 芸術劇場",
+        "prefecture": "兵庫県"
+      }
+    ],
+    "url": "https://www.lapisdream.org/?page_id=1173",
     "updated_at": "2026-12-07"
   },
   {
@@ -2671,6 +3592,36 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2012-tokyo-fantastic-brass-5th",
+    "title": "東京ファンタジックブラスバンド 第5回演奏会",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "ポケモン不思議のダンジョン",
+      "BEMANI シリーズ",
+      "英雄伝説III 白き魔女"
+    ],
+    "performers": [
+      "東京ファンタジックブラスバンド"
+    ],
+    "performances": [
+      {
+        "date": "2012-03-18",
+        "start": "13:30",
+        "venue": "江戸川区総合文化センター 大ホール",
+        "prefecture": "東京都",
+        "works": [
+          "ポケモン不思議のダンジョン",
+          "BEMANI シリーズ",
+          "英雄伝説III 白き魔女"
+        ]
+      }
+    ],
+    "url": "https://www.t-f-b.org/concert/5th/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2012-tmso-dqi-ii",
     "title": "東京都交響楽団「ドラゴンクエストの世界」",
     "franchise": "ドラゴンクエスト",
@@ -2754,6 +3705,67 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2012-nagoya-gme-1st",
+    "title": "名古屋ゲームミュージックアンサンブル 第1回演奏会",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "performers": [
+      "名古屋ゲームミュージックアンサンブル"
+    ],
+    "performances": [
+      {
+        "date": "2012-05-12",
+        "venue": "中川文化小劇場",
+        "prefecture": "愛知県"
+      }
+    ],
+    "url": "https://www.nagoyagme.org/concert.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2012-cosmosky-4th",
+    "title": "コスモスカイオーケストラ 第4回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "performers": [
+      "コスモスカイオーケストラ",
+      "コール・クリスタル・マナ（合唱）",
+      "東京滝野川少年少女合唱団",
+      "三枝ちえ",
+      "ゆげみわこ"
+    ],
+    "performances": [
+      {
+        "date": "2012-05-26",
+        "venue": "文京シビックホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://cosmosky.jp/history",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2012-lapis-dream-ensemble",
+    "title": "ラピスドリームオーケストラ アンサンブル演奏会",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "performers": [
+      "ラピスドリームオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2012-06-23",
+        "venue": "大阪市立男女共同参画センター 西部館（クレオ大阪西）",
+        "prefecture": "大阪府"
+      }
+    ],
+    "url": "https://www.lapisdream.org/?page_id=1173",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2012-kyoto-so-dqvii",
     "title": "トーセプレゼンツ ドラゴンクエスト スペシャルコンサート 交響組曲「ドラゴンクエストⅦ」エデンの戦士たち",
     "franchise": "ドラゴンクエスト",
@@ -2805,6 +3817,45 @@
       }
     ],
     "url": "http://sugimania.com/concert/2012.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2012-little-jack-9th",
+    "title": "リトルジャックオーケストラ 第9回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーVIII",
+      "ファイナルファンタジーXI",
+      "ファイナルファンタジーI",
+      "ファイナルファンタジーII",
+      "ファイナルファンタジーIII",
+      "ファイナルファンタジーV",
+      "ファイナルファンタジーVII"
+    ],
+    "performers": [
+      "リトルジャックオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2012-08-12",
+        "open": "11:30",
+        "start": "12:30",
+        "venue": "横浜みなとみらいホール 大ホール",
+        "prefecture": "神奈川県",
+        "works": [
+          "ファイナルファンタジーVIII",
+          "ファイナルファンタジーXI",
+          "ファイナルファンタジーI",
+          "ファイナルファンタジーII",
+          "ファイナルファンタジーIII",
+          "ファイナルファンタジーV",
+          "ファイナルファンタジーVII"
+        ]
+      }
+    ],
+    "url": "https://www.littlejack.jp/history/",
     "updated_at": "2026-12-07"
   },
   {
@@ -2928,6 +3979,63 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2012-fcb-11th-live",
+    "title": "FCB 11th「の樹の下で」",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "amateur": true,
+    "series": [
+      "ときめきメモリアル",
+      "ソルスティス",
+      "ファイナルファンタジーV"
+    ],
+    "performers": [
+      "FCB（ファミコンバンド）"
+    ],
+    "performances": [
+      {
+        "date": "2012-10-07",
+        "venue": "川崎市教育文化会館",
+        "prefecture": "神奈川県",
+        "works": [
+          "ファイナルファンタジーV"
+        ]
+      }
+    ],
+    "notes": "ファミコンのゲーム音楽を演奏するバンドのライブ。",
+    "url": "http://famicomband.org/live.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2012-the-music-mages-5th",
+    "title": "THE MUSIC MAGES 5th STAGE (FF1)",
+    "franchise": "ファイナルファンタジー",
+    "format": "アンサンブル",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーI"
+    ],
+    "performers": [
+      "THE MUSIC MAGES",
+      "はもえれ（ゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2012-10-27",
+        "venue": "ヤマハエレクトーンシティ渋谷",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2012-10-28",
+        "venue": "ヤマハエレクトーンシティ渋谷",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "エレクトーンによる「ファイナルファンタジー」の演奏会。",
+    "url": "https://music-mages.com/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2012-tmso-chamber-talk-concert-13",
     "title": "都響メンバーによる室内楽トークコンサート Vol.13 輝けるドラゴンクエスト",
     "franchise": "ドラゴンクエスト",
@@ -2987,6 +4095,26 @@
       }
     ],
     "url": "http://sugimania.com/concert/2012.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2012-the-music-mages-sendai",
+    "title": "THE MUSIC MAGES 仙台公演",
+    "franchise": "ファイナルファンタジー",
+    "format": "アンサンブル",
+    "amateur": true,
+    "performers": [
+      "THE MUSIC MAGES"
+    ],
+    "performances": [
+      {
+        "date": "2012-11-24",
+        "venue": "仙台市青年文化センター",
+        "prefecture": "宮城県"
+      }
+    ],
+    "notes": "エレクトーンによる「ファイナルファンタジー」の演奏会。",
+    "url": "https://music-mages.com/",
     "updated_at": "2026-12-07"
   },
   {
@@ -3069,6 +4197,52 @@
       }
     ],
     "url": "https://www.jp.square-enix.com/music/event/articles/subarashiki_Crossover.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2012-lapis-dream-2nd",
+    "title": "ラピスドリームオーケストラ 第二回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "performers": [
+      "ラピスドリームオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2012-12-09",
+        "venue": "西宮市民会館 アミティホール",
+        "prefecture": "兵庫県"
+      }
+    ],
+    "url": "https://www.lapisdream.org/?page_id=1173",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2012-shikashi-mp-3rd",
+    "title": "ゲーム音楽吹奏楽団 しかしMPがたりない 第3回演奏会「MPのない音楽会3～演奏会が4000倍楽しくなるクーポン券つき～」",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "スーパーマリオRPG",
+      "ポケットモンスター ルビー・サファイア・エメラルド",
+      "サクラ大戦",
+      "英雄伝説 空の軌跡"
+    ],
+    "performers": [
+      "ゲーム音楽吹奏楽団 しかしMPがたりない"
+    ],
+    "performances": [
+      {
+        "date": "2012-12-22",
+        "open": "17:30",
+        "start": "18:00",
+        "venue": "仙台市青年文化センター シアターホール",
+        "prefecture": "宮城県"
+      }
+    ],
+    "url": "https://lackofmp.com/about.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -3266,6 +4440,60 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2013-tokyo-fantastic-brass-10th-anniversary",
+    "title": "東京ファンタジックブラスバンド 10周年記念コンサート",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "ゼルダの伝説",
+      "ドラゴンクエスト",
+      "MOTHER2"
+    ],
+    "performers": [
+      "東京ファンタジックブラスバンド"
+    ],
+    "performances": [
+      {
+        "date": "2013-06-30",
+        "start": "13:00",
+        "venue": "タワーホール船堀 大ホール",
+        "prefecture": "東京都",
+        "works": [
+          "ゼルダの伝説",
+          "ドラゴンクエスト",
+          "MOTHER2"
+        ]
+      }
+    ],
+    "url": "https://www.t-f-b.org/concert/10years/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2013-cosmosky-5th",
+    "title": "コスモスカイオーケストラ 第5回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "パーフェクトワールド"
+    ],
+    "performers": [
+      "コスモスカイオーケストラ",
+      "ファミ箏",
+      "Bunny's（ゴスペル）"
+    ],
+    "performances": [
+      {
+        "date": "2013-07-28",
+        "venue": "文京シビックホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://cosmosky.jp/history",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2013-kyoto-so-dqx",
     "title": "トーセプレゼンツ ドラゴンクエスト スペシャルコンサート 交響組曲「ドラゴンクエストⅩ」目覚めし五つの種族",
     "franchise": "ドラゴンクエスト",
@@ -3317,6 +4545,35 @@
       }
     ],
     "url": "http://sugimania.com/concert/2013.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2013-little-jack-10th",
+    "title": "リトルジャックオーケストラ 第10回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーVI",
+      "ファイナルファンタジーIX"
+    ],
+    "performers": [
+      "リトルジャックオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2013-08-18",
+        "open": "13:00",
+        "start": "14:00",
+        "venue": "横浜みなとみらいホール 大ホール",
+        "prefecture": "神奈川県",
+        "works": [
+          "ファイナルファンタジーVI",
+          "ファイナルファンタジーIX"
+        ]
+      }
+    ],
+    "url": "https://www.littlejack.jp/history/",
     "updated_at": "2026-12-07"
   },
   {
@@ -3428,6 +4685,59 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2013-ritter-der-musik-2nd",
+    "title": "Ritter der Musik 第二回演奏会",
+    "franchise": "ファイアーエムブレム",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ティアリングサーガ",
+      "ファイアーエムブレム 封印の剣",
+      "ファイアーエムブレム 紋章の謎",
+      "ファイアーエムブレム 新・紋章の謎",
+      "ファイアーエムブレム 聖魔の光石",
+      "ファイアーエムブレム 聖戦の系譜",
+      "ファイアーエムブレム 外伝",
+      "ファイアーエムブレム 暁の女神",
+      "ファイアーエムブレム 烈火の剣",
+      "ファイアーエムブレム 覚醒"
+    ],
+    "performers": [
+      "Ritter der Musik"
+    ],
+    "performances": [
+      {
+        "date": "2013-09-22",
+        "open": "13:00",
+        "start": "13:30",
+        "venue": "タワーホール船堀 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://rdmwebpage.sonnabakana.com/history.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2013-the-music-mages-gaiden",
+    "title": "THE MUSIC MAGES 外伝（ラスボス祭）",
+    "franchise": "ファイナルファンタジー",
+    "format": "アンサンブル",
+    "amateur": true,
+    "performers": [
+      "THE MUSIC MAGES"
+    ],
+    "performances": [
+      {
+        "date": "2013-09-29",
+        "venue": "エポックなかはら",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "notes": "エレクトーンによる「ファイナルファンタジー」の演奏会。",
+    "url": "https://music-mages.com/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2013-lightning-returns-ffxiii-special-live",
     "title": "ライトニング リターンズ ファイナルファンタジー XIII〜スペシャル・ライブ・イベント〜",
     "franchise": "ファイナルファンタジー",
@@ -3453,6 +4763,89 @@
     ],
     "notes": "発売前の「ライトニング リターンズ ファイナルファンタジーXIII」の音楽を映像付きで演奏するライブ。トークコーナーあり。",
     "url": "https://www.promax.co.jp/archives/event/20212703",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2013-shikashi-mp-4th",
+    "title": "ゲーム音楽吹奏楽団 しかしMPがたりない 第4回演奏会「MPのない音楽会IV～BOSS～」",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "幻想水滸伝"
+    ],
+    "performers": [
+      "ゲーム音楽吹奏楽団 しかしMPがたりない"
+    ],
+    "performances": [
+      {
+        "date": "2013-12-01",
+        "venue": "仙台市太白区文化センター 楽楽楽ホール",
+        "prefecture": "宮城県"
+      }
+    ],
+    "url": "https://lackofmp.com/about.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2013-chor-crystal-mana-shokai",
+    "title": "Chor Crystal Mana 初回限定版 ～大合唱！ゲーム音楽伝説～",
+    "franchise": "複数作品",
+    "format": "歌唱",
+    "amateur": true,
+    "series": [
+      "クロノ・トリガー",
+      "MOTHER",
+      "ファイナルファンタジーVI",
+      "ACE COMBAT 5",
+      "すれちがいMii広場",
+      "ボンバーキング",
+      "星のカービィ スーパーデラックス",
+      "スペランカー",
+      "ペルソナ シリーズ",
+      "ファイナルファンタジーVII",
+      "ファイナルファンタジーV",
+      "ファイアーエムブレム 暗黒竜と光の剣",
+      "ファイナルファンタジーIII",
+      "聖剣伝説 シリーズ"
+    ],
+    "performers": [
+      "Chor Crystal Mana"
+    ],
+    "performances": [
+      {
+        "date": "2013-12-07",
+        "venue": "江東区亀戸文化センター カメリアホール",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジーVI",
+          "ファイナルファンタジーVII",
+          "ファイナルファンタジーV",
+          "ファイナルファンタジーIII"
+        ]
+      }
+    ],
+    "notes": "ゲーム音楽の合唱団による演奏会。",
+    "url": "https://www.chorcrystalmana.net/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2013-lapis-dream-3rd",
+    "title": "ラピスドリームオーケストラ 第三回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "performers": [
+      "ラピスドリームオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2013-12-22",
+        "venue": "西宮市民会館 アミティホール",
+        "prefecture": "兵庫県"
+      }
+    ],
+    "url": "https://www.lapisdream.org/?page_id=1173",
     "updated_at": "2026-12-07"
   },
   {
@@ -3513,6 +4906,33 @@
       }
     ],
     "url": "http://sugimania.com/concert/2014.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2014-little-jack-10-2",
+    "title": "リトルジャックオーケストラ 第10-2回演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ドラゴンクエストIII"
+    ],
+    "performers": [
+      "リトルジャックオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2014-02-08",
+        "open": "13:00",
+        "start": "14:00",
+        "venue": "ティアラこうとう 大ホール",
+        "prefecture": "東京都",
+        "works": [
+          "ドラゴンクエストIII"
+        ]
+      }
+    ],
+    "url": "https://www.littlejack.jp/history/",
     "updated_at": "2026-12-07"
   },
   {
@@ -3659,6 +5079,25 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2014-nagoya-gme-2nd",
+    "title": "名古屋ゲームミュージックアンサンブル 第2回演奏会",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "performers": [
+      "名古屋ゲームミュージックアンサンブル"
+    ],
+    "performances": [
+      {
+        "date": "2014-06-08",
+        "venue": "刈谷市総合文化センター アイリス 大ホール",
+        "prefecture": "愛知県"
+      }
+    ],
+    "url": "https://www.nagoyagme.org/concert.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2014-kyoto-so-dqvi",
     "title": "トーセプレゼンツ ドラゴンクエスト スペシャルコンサート 交響組曲「ドラゴンクエストⅥ」幻の大地",
     "franchise": "ドラゴンクエスト",
@@ -3766,6 +5205,38 @@
       }
     ],
     "url": "http://sugimania.com/concert/2014.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2014-little-jack-11th",
+    "title": "リトルジャックオーケストラ 第11回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーI",
+      "アークザラッド",
+      "聖剣伝説2",
+      "幻想水滸伝",
+      "キングダム ハーツ",
+      "ロマンシング サ・ガ"
+    ],
+    "performers": [
+      "リトルジャックオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2014-08-24",
+        "open": "12:00",
+        "start": "13:00",
+        "venue": "横浜みなとみらいホール 大ホール",
+        "prefecture": "神奈川県",
+        "works": [
+          "ファイナルファンタジーI"
+        ]
+      }
+    ],
+    "url": "https://www.littlejack.jp/history/",
     "updated_at": "2026-12-07"
   },
   {
@@ -3879,6 +5350,154 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2014-tokyo-fantastic-brass-6th",
+    "title": "東京ファンタジックブラスバンド 第6回演奏会",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "クロノ・クロス",
+      "グラディウスII",
+      "ネオロマンス シリーズ"
+    ],
+    "performers": [
+      "東京ファンタジックブラスバンド"
+    ],
+    "performances": [
+      {
+        "date": "2014-09-28",
+        "start": "13:30",
+        "venue": "サンパール荒川 大ホール",
+        "prefecture": "東京都",
+        "works": [
+          "クロノ・クロス",
+          "グラディウスII",
+          "ネオロマンス シリーズ"
+        ]
+      }
+    ],
+    "url": "https://www.t-f-b.org/concert/6th/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2014-fcb-12th-live",
+    "title": "FCB 12th Live in KyouBun",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "amateur": true,
+    "series": [
+      "信長の野望"
+    ],
+    "performers": [
+      "FCB（ファミコンバンド）"
+    ],
+    "performances": [
+      {
+        "date": "2014-10-05",
+        "venue": "川崎市教育文化会館",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "notes": "ファミコンのゲーム音楽を演奏するバンドのライブ。",
+    "url": "http://famicomband.org/live.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2014-ngms-1st",
+    "title": "名古屋ゲームミュージックストリングス 第1回演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ドラゴンクエスト",
+      "ファイナルファンタジー",
+      "艦隊これくしょん -艦これ-"
+    ],
+    "performers": [
+      "名古屋ゲームミュージックストリングス"
+    ],
+    "performances": [
+      {
+        "date": "2014-10-19",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "名古屋市南文化小劇場",
+        "prefecture": "愛知県"
+      }
+    ],
+    "url": "http://ngmstrings.org/concert/concert-info.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2014-lapis-dream-4th",
+    "title": "ラピスドリームオーケストラ 第四回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "performers": [
+      "ラピスドリームオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2014-10-25",
+        "venue": "京都コンサートホール 大ホール",
+        "prefecture": "京都府"
+      }
+    ],
+    "url": "https://www.lapisdream.org/?page_id=1173",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2014-cosmosky-6th",
+    "title": "コスモスカイオーケストラ 第6回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "逆転裁判5"
+    ],
+    "performers": [
+      "コスモスカイオーケストラ",
+      "コール・クリスタル・マナ（合唱）"
+    ],
+    "performances": [
+      {
+        "date": "2014-12-07",
+        "venue": "神奈川県民ホール",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "notes": "岩垂徳行の編曲による「逆転裁判5 法廷組曲」を演奏。",
+    "url": "https://cosmosky.jp/history",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2014-the-music-mages-6th",
+    "title": "THE MUSIC MAGES 6th STAGE (FF6)",
+    "franchise": "ファイナルファンタジー",
+    "format": "アンサンブル",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーVI"
+    ],
+    "performers": [
+      "THE MUSIC MAGES"
+    ],
+    "performances": [
+      {
+        "date": "2014-12-13",
+        "venue": "タワーホール船堀 大ホール",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジーVI"
+        ]
+      }
+    ],
+    "notes": "エレクトーンによる「ファイナルファンタジー」の演奏会。",
+    "url": "https://music-mages.com/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2014-yamakyo-dqiii",
     "title": "宮城県民会館開館50周年記念 東京エレクトロンホール宮城がお届けするクリスマスコンサート ～ドラゴンクエストの世界～ 交響組曲「ドラゴンクエストⅢ」そして伝説へ…",
     "franchise": "ドラゴンクエスト",
@@ -3939,6 +5558,31 @@
       }
     ],
     "url": "https://www.jp.square-enix.com/music/event/articles/Distant_Worlds_THE_JOURNEY_OF_100.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2015-shikashi-mp-5th",
+    "title": "ゲーム音楽吹奏楽団 しかしMPがたりない 第5回演奏会「MPのない音楽会V～犯人はヤス～」",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "スーパーマリオギャラクシー2",
+      "ゼルダの伝説 神々のトライフォース2"
+    ],
+    "performers": [
+      "ゲーム音楽吹奏楽団 しかしMPがたりない"
+    ],
+    "performances": [
+      {
+        "date": "2015-01-24",
+        "open": "17:00",
+        "start": "17:30",
+        "venue": "仙台市太白区文化センター 楽楽楽ホール",
+        "prefecture": "宮城県"
+      }
+    ],
+    "url": "https://lackofmp.com/about.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -4286,6 +5930,25 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2015-nagoya-gme-3rd",
+    "title": "名古屋ゲームミュージックアンサンブル 第3回演奏会",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "performers": [
+      "名古屋ゲームミュージックアンサンブル"
+    ],
+    "performances": [
+      {
+        "date": "2015-06-21",
+        "venue": "名古屋文理大学文化フォーラム 大ホール",
+        "prefecture": "愛知県"
+      }
+    ],
+    "url": "https://www.nagoyagme.org/concert.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2015-kyoto-so-dqiii",
     "title": "トーセプレゼンツ ドラゴンクエスト スペシャルコンサート 交響組曲「ドラゴンクエストⅢ」そして伝説へ…",
     "franchise": "ドラゴンクエスト",
@@ -4339,6 +6002,34 @@
       }
     ],
     "url": "http://sugimania.com/concert/2015.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2015-little-jack-12th",
+    "title": "リトルジャックオーケストラ 第12回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "聖剣伝説 〜ファイナルファンタジー外伝〜",
+      "ロマンシング サ・ガ3"
+    ],
+    "performers": [
+      "リトルジャックオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2015-08-23",
+        "open": "12:00",
+        "start": "13:00",
+        "venue": "横浜みなとみらいホール 大ホール",
+        "prefecture": "神奈川県",
+        "works": [
+          "聖剣伝説 〜ファイナルファンタジー外伝〜"
+        ]
+      }
+    ],
+    "url": "https://www.littlejack.jp/history/",
     "updated_at": "2026-12-07"
   },
   {
@@ -4537,6 +6228,28 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2015-cosmosky-revival",
+    "title": "コスモスカイオーケストラ 創立10周年記念 リバイバルコンサート",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "performers": [
+      "コスモスカイオーケストラ",
+      "コール・クリスタル・マナ（合唱）",
+      "東京滝野川少年少女合唱団"
+    ],
+    "performances": [
+      {
+        "date": "2015-10-12",
+        "venue": "オリンパスホール八王子",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "過去の演奏会のセットリストから選んだ曲を演奏。",
+    "url": "https://cosmosky.jp/history",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2015-century-so-dqv",
     "title": "ドラゴンクエスト　スペシャルコンサート 交響組曲「ドラゴンクエストⅤ」天空の花嫁",
     "franchise": "ドラゴンクエスト",
@@ -4562,6 +6275,33 @@
       }
     ],
     "url": "http://sugimania.com/concert/2015.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2015-ngms-2nd",
+    "title": "名古屋ゲームミュージックストリングス 第2回演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーVII"
+    ],
+    "performers": [
+      "名古屋ゲームミュージックストリングス"
+    ],
+    "performances": [
+      {
+        "date": "2015-11-22",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "名古屋市青少年文化センター アートピアホール",
+        "prefecture": "愛知県",
+        "works": [
+          "ファイナルファンタジーVII"
+        ]
+      }
+    ],
+    "url": "http://ngmstrings.org/concert/concert-info.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -4616,6 +6356,25 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2015-lapis-dream-5th",
+    "title": "ラピスドリームオーケストラ 第五回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "performers": [
+      "ラピスドリームオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2015-12-13",
+        "venue": "神戸文化ホール 大ホール",
+        "prefecture": "兵庫県"
+      }
+    ],
+    "url": "https://www.lapisdream.org/?page_id=1173",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2016-seiken-densetsu-live-echoes-of-mana",
     "title": "聖剣伝説LIVE ～Echoes of Mana～",
     "franchise": "聖剣伝説",
@@ -4647,6 +6406,55 @@
       }
     ],
     "url": "https://www.promax.co.jp/archives/event/20211539",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-shikashi-mp-6th",
+    "title": "ゲーム音楽吹奏楽団 しかしMPがたりない 第6回演奏会「MPのない音楽会VI～えむぴ帝国の逆襲～」",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "performers": [
+      "ゲーム音楽吹奏楽団 しかしMPがたりない"
+    ],
+    "performances": [
+      {
+        "date": "2016-02-21",
+        "open": "14:30",
+        "start": "15:00",
+        "venue": "東北大学百周年記念会館 川内萩ホール",
+        "prefecture": "宮城県"
+      }
+    ],
+    "url": "https://lackofmp.com/about.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-tokyo-fantastic-brass-7th",
+    "title": "東京ファンタジックブラスバンド 第7回演奏会",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "伝説のオウガバトル",
+      "モンスターファーム"
+    ],
+    "performers": [
+      "東京ファンタジックブラスバンド"
+    ],
+    "performances": [
+      {
+        "date": "2016-03-06",
+        "start": "13:00",
+        "venue": "板橋区立文化会館",
+        "prefecture": "東京都",
+        "works": [
+          "伝説のオウガバトル",
+          "モンスターファーム"
+        ]
+      }
+    ],
+    "url": "https://www.t-f-b.org/concert/7th/",
     "updated_at": "2026-12-07"
   },
   {
@@ -4701,6 +6509,36 @@
       }
     ],
     "url": "http://sugimania.com/concert/2016.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-ritter-der-musik-3rd",
+    "title": "Ritter der Musik 第三回演奏会",
+    "franchise": "ファイアーエムブレム",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ファイアーエムブレム トラキア776",
+      "ファイアーエムブレム 覚醒",
+      "ファイアーエムブレム 蒼炎の軌跡",
+      "ファイアーエムブレム 烈火の剣",
+      "ファイアーエムブレム 聖戦の系譜",
+      "ファイアーエムブレム 暗黒竜と光の剣",
+      "ファイアーエムブレム 新・紋章の謎",
+      "ファイアーエムブレム 紋章の謎",
+      "ファイアーエムブレム if"
+    ],
+    "performers": [
+      "Ritter der Musik"
+    ],
+    "performances": [
+      {
+        "date": "2016-03-12",
+        "venue": "森のホール21 小ホール",
+        "prefecture": "千葉県"
+      }
+    ],
+    "url": "https://rdmwebpage.sonnabakana.com/history.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -4994,6 +6832,100 @@
       }
     ],
     "url": "http://sugimania.com/concert/2016.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-chor-crystal-mana-tsujoban",
+    "title": "Chor Crystal Mana II常版（つーじょうばん）～きみのためなら歌える～",
+    "franchise": "複数作品",
+    "format": "歌唱",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジー零式",
+      "beatmania IIDX",
+      "ロマンシング サ・ガ3",
+      "すれちがいMii広場",
+      "ゼノサーガ エピソードI",
+      "幻想水滸伝II",
+      "聖剣伝説 LEGEND OF MANA",
+      "クロノ・トリガー",
+      "クロノ・クロス"
+    ],
+    "performers": [
+      "Chor Crystal Mana"
+    ],
+    "performances": [
+      {
+        "date": "2016-05-28",
+        "venue": "江東区文化センター",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジー零式"
+        ]
+      }
+    ],
+    "notes": "ゲーム音楽の合唱団による演奏会。",
+    "url": "https://www.chorcrystalmana.net/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-nagoya-gme-4th",
+    "title": "名古屋ゲームミュージックアンサンブル 第4回演奏会",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "performers": [
+      "名古屋ゲームミュージックアンサンブル"
+    ],
+    "performances": [
+      {
+        "date": "2016-05-28",
+        "venue": "刈谷市総合文化センター アイリス 大ホール",
+        "prefecture": "愛知県"
+      }
+    ],
+    "url": "https://www.nagoyagme.org/concert.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-the-music-mages-gaiden2",
+    "title": "THE MUSIC MAGES 外伝2～下村陽子の世界～",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "performers": [
+      "THE MUSIC MAGES",
+      "竹本準也（Piano・ゲスト）",
+      "西村真紀（Piano・ゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2016-05-29",
+        "venue": "タワーホール船堀 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "エレクトーンによる、下村陽子が作曲したゲーム音楽の演奏会。",
+    "url": "https://music-mages.com/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-lapis-dream-encore",
+    "title": "ラピスドリームオーケストラ アンコール演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "performers": [
+      "ラピスドリームオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2016-06-04",
+        "venue": "東リ いたみホール",
+        "prefecture": "兵庫県"
+      }
+    ],
+    "url": "https://www.lapisdream.org/?page_id=1173",
     "updated_at": "2026-12-07"
   },
   {
@@ -5386,6 +7318,41 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2016-little-jack-13th",
+    "title": "リトルジャックオーケストラ 第13回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーIV",
+      "ファイナルファンタジーV",
+      "ファイナルファンタジーVI",
+      "クロノ・トリガー",
+      "LIVE A LIVE",
+      "聖剣伝説 〜ファイナルファンタジー外伝〜"
+    ],
+    "performers": [
+      "リトルジャックオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2016-08-21",
+        "open": "13:00",
+        "start": "14:00",
+        "venue": "横浜みなとみらいホール 大ホール",
+        "prefecture": "神奈川県",
+        "works": [
+          "ファイナルファンタジーIV",
+          "ファイナルファンタジーV",
+          "ファイナルファンタジーVI",
+          "聖剣伝説 〜ファイナルファンタジー外伝〜"
+        ]
+      }
+    ],
+    "url": "https://www.littlejack.jp/history/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2016-mh-shuryo-ongakusai",
     "title": "モンスターハンター オーケストラコンサート 狩猟音楽祭2016",
     "franchise": "モンスターハンター",
@@ -5698,6 +7665,59 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2016-fcb-13th-live",
+    "title": "FCB 13th「キョウブンに消ゆ」",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "amateur": true,
+    "series": [
+      "北海道連鎖殺人 オホーツクに消ゆ",
+      "熱血硬派くにおくん",
+      "信長の野望",
+      "ファイナルファンタジーIII"
+    ],
+    "performers": [
+      "FCB（ファミコンバンド）"
+    ],
+    "performances": [
+      {
+        "date": "2016-10-30",
+        "venue": "川崎市教育文化会館",
+        "prefecture": "神奈川県",
+        "works": [
+          "ファイナルファンタジーIII"
+        ]
+      }
+    ],
+    "notes": "ファミコンのゲーム音楽を演奏するバンドのライブ。",
+    "url": "http://famicomband.org/live.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-ngms-3rd",
+    "title": "名古屋ゲームミュージックストリングス 第3回演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "スーパーマリオRPG"
+    ],
+    "performers": [
+      "名古屋ゲームミュージックストリングス"
+    ],
+    "performances": [
+      {
+        "date": "2016-10-30",
+        "open": "13:00",
+        "start": "14:00",
+        "venue": "東海市芸術劇場 大ホール",
+        "prefecture": "愛知県"
+      }
+    ],
+    "url": "http://ngmstrings.org/concert/concert-info.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2016-century-so-dqviii",
     "title": "エンジョイ・センチュリーシリーズ ドラゴンクエスト スペシャルコンサート 交響組曲「ドラゴンクエストVIII」空と海と大地と呪われし姫君",
     "franchise": "ドラゴンクエスト",
@@ -5822,6 +7842,25 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2016-cosmosky-ensemble-1",
+    "title": "コスモスカイオーケストラ アンサンブルコンサート Vol.1",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "performers": [
+      "コスモスカイオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2016-11-27",
+        "venue": "豊洲シビックセンター",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://cosmosky.jp/history",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2016-tales-of-orchestra-concert",
     "title": "テイルズ オブ オーケストラコンサート2016",
     "franchise": "テイルズ オブ",
@@ -5843,6 +7882,25 @@
       }
     ],
     "url": "https://www.promax.co.jp/archives/event/20211912",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-lapis-dream-6th",
+    "title": "ラピスドリームオーケストラ 第六回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "performers": [
+      "ラピスドリームオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2016-12-18",
+        "venue": "あましんアルカイックホール",
+        "prefecture": "兵庫県"
+      }
+    ],
+    "url": "https://www.lapisdream.org/?page_id=1173",
     "updated_at": "2026-12-07"
   },
   {
@@ -5871,6 +7929,35 @@
       }
     ],
     "url": "http://sugimania.com/concert/2016.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-lewo-10th-anniversary",
+    "title": "ラストエリクサーウィンドオーケストラ 10周年記念演奏会 〜仲間たちと共に〜",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーVI",
+      "ロマンシング サ・ガ",
+      "ICO",
+      "スーパーマリオギャラクシー",
+      "スターフォックス64"
+    ],
+    "performers": [
+      "ラストエリクサーウィンドオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2017-01-08",
+        "venue": "尼崎市総合文化センター あましんアルカイックホール",
+        "prefecture": "兵庫県",
+        "works": [
+          "ファイナルファンタジーVI"
+        ]
+      }
+    ],
+    "url": "https://lewo.osaka.jp/concertinfo/",
     "updated_at": "2026-12-07"
   },
   {
@@ -5922,6 +8009,30 @@
       }
     ],
     "url": "http://sugimania.com/concert/2017.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-shikashi-mp-7th",
+    "title": "ゲーム音楽吹奏楽団 しかしMPがたりない 第7回演奏会「MPのない音楽会VII～好敵手(ライバルズ)～」",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "ポケットモンスター ダイヤモンド・パール"
+    ],
+    "performers": [
+      "ゲーム音楽吹奏楽団 しかしMPがたりない"
+    ],
+    "performances": [
+      {
+        "date": "2017-01-29",
+        "open": "16:30",
+        "start": "17:00",
+        "venue": "東北大学百周年記念会館 川内萩ホール",
+        "prefecture": "宮城県"
+      }
+    ],
+    "url": "https://lackofmp.com/about.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -6552,6 +8663,37 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2017-kansai-game-music-joint-1st",
+    "title": "第1回 関西ゲーム音楽楽団 合同演奏会",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "幻想水滸伝",
+      "スーパーマリオギャラクシー",
+      "ファイナルファンタジーV",
+      "大乱闘スマッシュブラザーズ for Wii U"
+    ],
+    "performers": [
+      "ラストエリクサーウィンドオーケストラ",
+      "Another World Fantasia",
+      "ラピスドリームオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2017-05-13",
+        "venue": "尼崎市総合文化センター あましんアルカイックホール",
+        "prefecture": "兵庫県",
+        "works": [
+          "ファイナルファンタジーV"
+        ]
+      }
+    ],
+    "notes": "関西のゲーム音楽楽団による合同演奏会。オーケストラ、バンドと吹奏楽、合同演奏の3部構成。",
+    "url": "https://lewo.osaka.jp/concertinfo/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2017-tmso-dqv",
     "title": "すぎやまこういち×東京都交響楽団 ドラゴンクエストコンサート 交響組曲「ドラゴンクエストV」天空の花嫁",
     "franchise": "ドラゴンクエスト",
@@ -6576,6 +8718,25 @@
       }
     ],
     "url": "http://sugimania.com/concert/2017.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-nagoya-gme-5th",
+    "title": "名古屋ゲームミュージックアンサンブル 第5回演奏会",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "performers": [
+      "名古屋ゲームミュージックアンサンブル"
+    ],
+    "performances": [
+      {
+        "date": "2017-06-18",
+        "venue": "常滑市民文化会館 大ホール",
+        "prefecture": "愛知県"
+      }
+    ],
+    "url": "https://www.nagoyagme.org/concert.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -6605,6 +8766,27 @@
       }
     ],
     "url": "http://sugimania.com/concert/2017.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-cosmosky-7th",
+    "title": "コスモスカイオーケストラ 第7回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "performers": [
+      "コスモスカイオーケストラ",
+      "コール・クリスタル・マナ（合唱）",
+      "ピコピコーラス（合唱）"
+    ],
+    "performances": [
+      {
+        "date": "2017-07-09",
+        "venue": "さいたま市文化センター",
+        "prefecture": "埼玉県"
+      }
+    ],
+    "url": "https://cosmosky.jp/history",
     "updated_at": "2026-12-07"
   },
   {
@@ -6750,6 +8932,30 @@
       }
     ],
     "url": "https://www.promax.co.jp/archives/event/20212966",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-little-jack-14th",
+    "title": "リトルジャックオーケストラ 第14回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "クロノ・トリガー"
+    ],
+    "performers": [
+      "リトルジャックオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2017-08-20",
+        "open": "12:30",
+        "start": "13:30",
+        "venue": "横浜みなとみらいホール 大ホール",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "url": "https://www.littlejack.jp/history/",
     "updated_at": "2026-12-07"
   },
   {
@@ -6900,6 +9106,69 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2017-ngms-4th",
+    "title": "名古屋ゲームミュージックストリングス 第4回演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーV",
+      "スーパードンキーコング2",
+      "テイルズ オブ ゼスティリア",
+      "牧場物語 ハーベストムーン",
+      "クラッシュ・オブ・クラン",
+      "ファイナルファンタジーX"
+    ],
+    "performers": [
+      "名古屋ゲームミュージックストリングス"
+    ],
+    "performances": [
+      {
+        "date": "2017-10-08",
+        "open": "13:00",
+        "start": "14:00",
+        "venue": "東海市芸術劇場 大ホール",
+        "prefecture": "愛知県",
+        "works": [
+          "ファイナルファンタジーV",
+          "ファイナルファンタジーX"
+        ]
+      }
+    ],
+    "url": "http://ngmstrings.org/concert/concert-info.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-tokyo-fantastic-brass-8th",
+    "title": "東京ファンタジックブラスバンド 第8回演奏会",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "pop'n music 10",
+      "洞窟物語",
+      "スターオーシャン"
+    ],
+    "performers": [
+      "東京ファンタジックブラスバンド"
+    ],
+    "performances": [
+      {
+        "date": "2017-10-08",
+        "start": "13:00",
+        "venue": "かつしかシンフォニーヒルズ モーツァルトホール",
+        "prefecture": "東京都",
+        "works": [
+          "pop'n music 10",
+          "洞窟物語",
+          "スターオーシャン"
+        ]
+      }
+    ],
+    "url": "https://www.t-f-b.org/concert/8th/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2017-century-so-dqvi",
     "title": "エンジョイ・センチュリーシリーズ ドラゴンクエスト　スペシャルコンサート 交響組曲「ドラゴンクエストVI」幻の大地",
     "franchise": "ドラゴンクエスト",
@@ -6949,6 +9218,34 @@
       }
     ],
     "url": "https://www.promax.co.jp/archives/event/20212202",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-senzoku-gmb-1st",
+    "title": "ゲーム音楽ブラス（洗足学園音楽大学 大学祭企画）",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "モンスターハンター",
+      "ドラゴンクエスト",
+      "ファイナルファンタジー",
+      "ゼルダの伝説 ブレス オブ ザ ワイルド",
+      "ポケットモンスター オメガルビー・アルファサファイア",
+      "スーパーマリオ オデッセイ"
+    ],
+    "performers": [
+      "洗足ゲーム音楽ブラス"
+    ],
+    "performances": [
+      {
+        "date": "2017-11-11",
+        "start": "12:30",
+        "venue": "洗足学園音楽大学 シルバーマウンテン",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "url": "https://sites.google.com/view/senzokugmb/過去の演奏会他",
     "updated_at": "2026-12-07"
   },
   {
@@ -7007,6 +9304,34 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2017-the-music-mages-7th",
+    "title": "THE MUSIC MAGES 7th STAGE (FF9)",
+    "franchise": "ファイナルファンタジー",
+    "format": "アンサンブル",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーIX"
+    ],
+    "performers": [
+      "THE MUSIC MAGES",
+      "伊田恵美（Vocal・ゲスト）",
+      "水城賢二（Piano・ゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2017-11-23",
+        "venue": "タワーホール船堀 大ホール",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジーIX"
+        ]
+      }
+    ],
+    "notes": "エレクトーンによる「ファイナルファンタジー」の演奏会。",
+    "url": "https://music-mages.com/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2017-distant-worlds-jiritsu",
     "title": "FINAL FANTASY 30th Anniversary Distant Worlds: music from FINAL FANTASY JIRITSU / 而立",
     "franchise": "ファイナルファンタジー",
@@ -7037,6 +9362,25 @@
       }
     ],
     "url": "https://www.jp.square-enix.com/music/event/articles/Distant_Worlds_JIRITSU.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-lapis-dream-7th",
+    "title": "ラピスドリームオーケストラ 第七回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "performers": [
+      "ラピスドリームオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2017-12-09",
+        "venue": "西宮市民会館 アミティホール",
+        "prefecture": "兵庫県"
+      }
+    ],
+    "url": "https://www.lapisdream.org/?page_id=1173",
     "updated_at": "2026-12-07"
   },
   {
@@ -7311,6 +9655,31 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2018-shikashi-mp-8th",
+    "title": "ゲーム音楽吹奏楽団 しかしMPがたりない 第8回演奏会「MPのない音楽会VIII～失われた旋律を求めて～」",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "マリオカート8",
+      "ロマンシング サ・ガ3"
+    ],
+    "performers": [
+      "ゲーム音楽吹奏楽団 しかしMPがたりない"
+    ],
+    "performances": [
+      {
+        "date": "2018-01-21",
+        "open": "14:30",
+        "start": "15:00",
+        "venue": "東北大学百周年記念会館 川内萩ホール",
+        "prefecture": "宮城県"
+      }
+    ],
+    "url": "https://lackofmp.com/about.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2018-cityphil-dqviii",
     "title": "東京シティ・フィルのドラゴンクエスト 交響組曲「ドラゴンクエストⅧ」空と海と大地と呪われし姫君",
     "franchise": "ドラゴンクエスト",
@@ -7580,6 +9949,35 @@
       }
     ],
     "url": "http://sugimania.com/concert/2018.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-ritter-der-musik-4th",
+    "title": "Ritter der Musik 第四回演奏会",
+    "franchise": "ファイアーエムブレム",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ファイアーエムブレム Echoes もうひとりの英雄王",
+      "ファイアーエムブレム 聖戦の系譜",
+      "ファイアーエムブレム 覚醒",
+      "ファイアーエムブレム if",
+      "ファイアーエムブレム 蒼炎の軌跡",
+      "ファイアーエムブレム 暁の女神"
+    ],
+    "performers": [
+      "Ritter der Musik"
+    ],
+    "performances": [
+      {
+        "date": "2018-02-25",
+        "open": "13:00",
+        "start": "13:30",
+        "venue": "エポックなかはら ホール",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "url": "https://rdmwebpage.sonnabakana.com/history.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -8023,6 +10421,25 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2018-nagoya-gme-6th",
+    "title": "名古屋ゲームミュージックアンサンブル 第6回演奏会",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "performers": [
+      "名古屋ゲームミュージックアンサンブル"
+    ],
+    "performances": [
+      {
+        "date": "2018-06-03",
+        "venue": "名古屋文理大学文化フォーラム",
+        "prefecture": "愛知県"
+      }
+    ],
+    "url": "https://www.nagoyagme.org/concert.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2018-gyakuten-saiban-live-objection",
     "title": "逆転裁判LIVE OBJECTION！2018",
     "franchise": "逆転裁判",
@@ -8171,6 +10588,25 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2018-cosmosky-ensemble-2",
+    "title": "コスモスカイオーケストラ アンサンブルコンサート Vol.2",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "performers": [
+      "コスモスカイオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2018-07-16",
+        "venue": "南大沢文化会館",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://cosmosky.jp/history",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2018-cityphil-dqv",
     "title": "東京シティ・フィルのドラゴンクエスト 交響組曲「ドラゴンクエストⅤ」天空の花嫁",
     "franchise": "ドラゴンクエスト",
@@ -8309,6 +10745,33 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2018-little-jack-15th",
+    "title": "リトルジャックオーケストラ 第15回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーVII"
+    ],
+    "performers": [
+      "リトルジャックオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2018-08-26",
+        "open": "12:00",
+        "start": "13:00",
+        "venue": "横浜みなとみらいホール 大ホール",
+        "prefecture": "神奈川県",
+        "works": [
+          "ファイナルファンタジーVII"
+        ]
+      }
+    ],
+    "url": "https://www.littlejack.jp/history/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2018-tmso-dqx",
     "title": "すぎやまこういち×東京都交響楽団 ドラゴンクエストコンサート 交響組曲「ドラゴンクエストⅩ」目覚めし五つの種族 Ver２、Ver３",
     "franchise": "ドラゴンクエスト",
@@ -8385,6 +10848,61 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2018-lewo-6th",
+    "title": "ラストエリクサーウィンドオーケストラ 第6回演奏会 Sequel 〜新たなる旅立ち〜",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "ブレイブリーデフォルト",
+      "スーパーマリオRPG",
+      "UNDERTALE",
+      "星のカービィWii",
+      "グランディア",
+      "英雄伝説 空の軌跡",
+      "ワイルドアームズ"
+    ],
+    "performers": [
+      "ラストエリクサーウィンドオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2018-09-23",
+        "open": "13:00",
+        "start": "13:30",
+        "venue": "東リ いたみホール 大ホール",
+        "prefecture": "兵庫県"
+      }
+    ],
+    "url": "https://lewo.osaka.jp/concertinfo/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-shikashi-mp-9th",
+    "title": "ゲーム音楽吹奏楽団 しかしMPがたりない 第9回演奏会「MPのない音楽会9～Pの逆襲～」",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "MOTHER2",
+      "UNDERTALE"
+    ],
+    "performers": [
+      "ゲーム音楽吹奏楽団 しかしMPがたりない"
+    ],
+    "performances": [
+      {
+        "date": "2018-09-23",
+        "open": "16:00",
+        "start": "16:30",
+        "venue": "東北大学百周年記念会館 川内萩ホール",
+        "prefecture": "宮城県"
+      }
+    ],
+    "url": "https://lackofmp.com/about.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2018-cityphil-dqxi",
     "title": "東京シティ・フィルのドラゴンクエスト 交響組曲「ドラゴンクエストXI」過ぎ去りし時を求めて",
     "franchise": "ドラゴンクエスト",
@@ -8433,6 +10951,36 @@
       }
     ],
     "url": "https://www.promax.co.jp/archives/event/20211424",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-ngms-5th",
+    "title": "名古屋ゲームミュージックストリングス 第5回演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ポケットモンスター ブラック・ホワイト",
+      "レイトン教授 シリーズ",
+      "聖剣伝説 LEGEND OF MANA",
+      "ルイージマンション",
+      "魔界戦記ディスガイア",
+      "カービィのエアライド",
+      "Fate/Grand Order"
+    ],
+    "performers": [
+      "名古屋ゲームミュージックストリングス"
+    ],
+    "performances": [
+      {
+        "date": "2018-10-14",
+        "open": "13:15",
+        "start": "14:00",
+        "venue": "東海市芸術劇場 大ホール",
+        "prefecture": "愛知県"
+      }
+    ],
+    "url": "http://ngmstrings.org/concert/concert-info.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -8591,6 +11139,38 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2018-senzoku-gmb-2nd",
+    "title": "第2回 洗足ゲーム音楽ブラス",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "クロノ・トリガー",
+      "ポケットモンスター ブラック・ホワイト",
+      "MOTHER2",
+      "UNDERTALE",
+      "スーパーマリオ オデッセイ",
+      "洞窟物語",
+      "カービィのエアライド",
+      "ゼルダの伝説 ブレス オブ ザ ワイルド",
+      "モンスターハンター：ワールド"
+    ],
+    "performers": [
+      "洗足ゲーム音楽ブラス"
+    ],
+    "performances": [
+      {
+        "date": "2018-11-24",
+        "open": "13:00",
+        "start": "13:30",
+        "venue": "横浜市鶴見区文化センター サルビアホール",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "url": "https://sites.google.com/view/senzokugmb/過去の演奏会他",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2018-yamakyo-dqiii",
     "title": "～ドラゴンクエストの世界～ すぎやまこういち 交響組曲「ドラゴンクエストⅢ」そして伝説へ…",
     "franchise": "ドラゴンクエスト",
@@ -8698,6 +11278,25 @@
       }
     ],
     "url": "http://sugimania.com/concert/2018.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-lapis-dream-8th",
+    "title": "ラピスドリームオーケストラ 第八回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "performers": [
+      "ラピスドリームオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2018-12-24",
+        "venue": "豊中市立文化芸術センター 大ホール",
+        "prefecture": "大阪府"
+      }
+    ],
+    "url": "https://www.lapisdream.org/?page_id=1173",
     "updated_at": "2026-12-07"
   },
   {
@@ -11519,6 +14118,37 @@
     ],
     "url": "http://albaorizzonte.web.fc2.com/concert.html",
     "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2019-ngms-6th",
+    "title": "名古屋ゲームミュージックストリングス 第6回演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "世界樹の迷宮",
+      "ゼルダの伝説 ブレス オブ ザ ワイルド",
+      "オクトパストラベラー",
+      "聖剣伝説 LEGEND OF MANA",
+      "ドクターマリオ",
+      "ぷよぷよ",
+      "桃太郎電鉄",
+      "UNDERTALE"
+    ],
+    "performers": [
+      "名古屋ゲームミュージックストリングス"
+    ],
+    "performances": [
+      {
+        "date": "2019-10-27",
+        "open": "13:15",
+        "start": "14:00",
+        "venue": "名古屋市青少年文化センター アートピアホール",
+        "prefecture": "愛知県"
+      }
+    ],
+    "url": "http://ngmstrings.org/concert/concert-info.html",
+    "updated_at": "2026-12-07"
   },
   {
     "id": "2019-azur-itsutsuboshi-ensemble",
@@ -17413,6 +20043,25 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2022-lapis-dream-11th",
+    "title": "ラピスドリームオーケストラ 第11回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "performers": [
+      "ラピスドリームオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2022-12-11",
+        "venue": "枚方市総合文化芸術センター 関西医大 大ホール",
+        "prefecture": "大阪府"
+      }
+    ],
+    "url": "https://www.lapisdream.org/?page_id=1173",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2022-uematsu-nobuo-contiki-show",
     "title": "植松伸夫 conTIKI SHOW",
     "franchise": "ファイナルファンタジー",
@@ -20350,6 +22999,25 @@
     "url": "https://dainashiband.localinfo.jp/posts/48496460",
     "notes": "ダイナ四バンドのワンマンライブ。昼は男性限定、夜は女性限定の2公演。",
     "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2023-lapis-dream-12th",
+    "title": "ラピスドリームオーケストラ 第12回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "performers": [
+      "ラピスドリームオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2023-12-17",
+        "venue": "枚方市総合文化芸術センター 関西医大 大ホール",
+        "prefecture": "大阪府"
+      }
+    ],
+    "url": "https://www.lapisdream.org/?page_id=1173",
+    "updated_at": "2026-12-07"
   },
   {
     "id": "2023-sq-foe-band-live",

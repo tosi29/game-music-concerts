@@ -64,7 +64,7 @@
   - 幻想水滸伝 × JAGMO Orchestra Concert Tour（7/15・8/10・9/15）：日付・会場・時刻。gamer.ne.jp が403（`2019-genso-suikoden-jagmo-tour`）
   - BRASS EXCEED TOKYO 吹奏楽で奏でるゲーム音楽 in 越谷（11/3）：日付・会場・時刻・曲目。ローチケのページに接続できない（`2019-brass-exceed-tokyo-koshigaya`）
 - [ ] NHK音楽祭2022 特別公演（2022/10/19）：ドラゴンクエストの曲目（どのナンバリングか）を確認できず、`works` を省いている（`2022-nhk-music-festival-tmso-dq`）
-
+- [ ] 名古屋ゲームミュージックアンサンブル 第1回（2012/5/12）・第4回（2016/5/28）：公式サイトの演奏会一覧では日付に［日］と書かれているが、どちらの日付も土曜日。日付か曜日のどちらかが誤っている
 - [ ] 公式の告知（主催者・権利元・出演者・会場の公式サイトか公式X）が見つからず、`url` や `source` がニュース記事・イベント情報サイトのままのもの。公式の告知で日付・会場を確認できたら差し替える。見つからなければ掲載を続けるか決める
   - 2019年：SEGA 音ゲーピアノコンサート ver.CHUNITHM vol.1（`2019-sega-otoge-piano-chunithm-1`）、JAGMO 愛の交響詩（`2019-jagmo-ai-no-koukyoushi`）、ゲームセンターCX Symphony（`2019-gamecenter-cx-symphony-jagmo`）、幻想郷の交響楽団 夢幻繚乱花（`2019-jagmo-touhou-7`）、Key オーケストラ・コンサート2019（`2019-key-orchestra-concert`）、幻想水滸伝 × JAGMO ツアー（`2019-genso-suikoden-jagmo-tour`）、ドールズフロントライン オーケストラコンサート（`2019-dolls-frontline-orchestra-concert`）、4starオーケストラ2019（`2019-4star-orchestra`）、UNDERTALE × JAGMO ツアー（`2019-undertale-orchestra-concert-tour-jagmo`）、Score Re;fire #2（`2019-score-refire-2-wild-arms`）
   - 2020〜2022年：UNDERTALE × JAGMO ツアー 2020（`2020-undertale-orchestra-concert-tour-jagmo`）、メタルギア in コンサート 2020（`2020-metal-gear-in-concert`）、SEGA 60th ANNIVERSARY LIVE（`2020-sega-60th-anniversary-live`）、KENJI ITO 30th Anniversary Concert（`2021-kenji-ito-30th-anniversary-concert`）、シンパシー2021（`2021-pso-sympathy-2021`）、TOKYO GAME MUSIC FES（`2021-tokyo-game-music-fes`）、福岡ゲームミュージック吹奏楽団 デビューコンサート（`2022-fukuoka-vgm-brass-debut`）、ルセッタアミュゼ吹奏楽団 第9回（`2022-recette-amuze-9th`）、刀剣乱舞 宴奏会-2022-（`2022-toukenranbu-ensoukai`）
@@ -75,10 +75,17 @@
 
 ## まだ掲載していないもの（確認できたら追加）
 
-- [ ] Hollow Knight の小編成オーケストラ公演（2027/1/30、三鷹市芸術文化センター 風のホール）：公式サイトに日付・会場が載っている。未掲載
-
 公演の存在は知られているが、公式情報で日付や会場を確認できていないもの。
 
+- [ ] Hollow Knight の小編成オーケストラ公演（2027/1/30、三鷹市芸術文化センター 風のホール）：公式サイトに日付・会場が載っている。未掲載
+- [ ] 2018年以前のアマチュア楽団の演奏会のうち、公式サイトに日付や会場が残っていないもの
+  - ラストエリクサーウィンドオーケストラ 第1〜5回（2007〜2015年ごろ）：公式サイトの演奏会情報は2017年以降のみ。旧ブログに残っている可能性がある
+  - オータムリーフ管弦楽団 第1〜14回（2005〜2019年ごろ）：公式サイトの一覧は第16回以降。活動報告ブログに残っている可能性がある
+  - フィルハーモニア・アンサンブル・アトラース 第1〜3回：公式サイトの一覧は第5回以降
+  - Another World Fantasia 第一回定期演奏会（2016/6/12）・第2回不定期演奏会（2018/10/20）：公式サイトに日付はあるが会場がない
+  - 交響艦隊 AlbaOrizzonte Philharmonie の音楽祭（2016/2/11、2017/6/25）：公式サイトに日付はあるが会場がない
+  - ファミ箏の2018年以前の演奏会：公式サイトの記事は2019年以降のみ
+  - Game Addict's Music Ensemble（4th 2013/1/26、6th 2017/6/17）、Orchestra An-Nin 第2回（2014/11/29）、Gloria Angelicus（2018/2/11）：Chor Crystal Mana の活動履歴に賛助出演の記録があるが、各団体の公式サイトを見つけていない
 - [ ] モンスターハンター 狩猟音楽祭の初回（2009年）と、逆転裁判オーケストラコンサートの2017年より前の2回：制作会社の実績一覧に載っていない
 - [ ] スクウェア・エニックスの初期のFFコンサート：20020220～music from FINAL FANTASY（2002/2/20、東京国際フォーラム ホールA）、TOUR de JAPON（2004/3/12〜4/16の6公演）、VOICES music from FINAL FANTASY（2006/2/18、パシフィコ横浜 国立大ホール）。公式の過去公演アーカイブで日付と会場は確認できるが、編成・出演者の記載がない
 - [ ] サガ オーケストラコンサート 2016 の大阪公演（日本センチュリー交響楽団）：公式の過去公演アーカイブは出演者欄に大阪公演があるが、日程欄には東京公演しかない
