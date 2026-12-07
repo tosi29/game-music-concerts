@@ -1072,6 +1072,34 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2005-autumn-leaf-1st",
+    "title": "オータムリーフ管弦楽団 第1回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "CLANNAD",
+      "Quartett!",
+      "BALDR FORCE",
+      "Routes"
+    ],
+    "performers": [
+      "オータムリーフ管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2005-10-10",
+        "open": "15:30",
+        "start": "16:00",
+        "venue": "武蔵野公会堂",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "PCゲームの楽曲を演奏（アニメの曲も含む）。",
+    "url": "https://autumn-leaf.org/2005/10/10/%e7%ac%ac1%e5%9b%9e%e5%ae%9a%e6%9c%9f%e6%bc%94%e5%a5%8f%e4%bc%9a/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2005-tmbq-dq",
     "title": "東京都交響楽団の精鋭 東京メトロポリタン・ブラス・クインテット 金管五重奏による「ドラゴンクエスト」コンサート ドラゴンクエストと金管五重奏の出逢い！",
     "franchise": "ドラゴンクエスト",
@@ -1255,6 +1283,36 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2006-recette-amuze-1st",
+    "title": "ルセッタアミュゼ吹奏楽団 第1回定期演奏会",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "ドラゴンクエストIII",
+      "ファイナルファンタジー",
+      "テイルズ オブ シンフォニア",
+      "サクラ大戦"
+    ],
+    "performers": [
+      "ルセッタアミュゼ吹奏楽団"
+    ],
+    "performances": [
+      {
+        "date": "2006-05-07",
+        "venue": "亀戸文化センター カメリアホール",
+        "prefecture": "東京都",
+        "works": [
+          "ドラゴンクエストIII",
+          "ファイナルファンタジー"
+        ]
+      }
+    ],
+    "notes": "アニメ・ゲーム音楽を演奏。ゲーム音楽は『ドラゴンクエストIII』『ファイナルファンタジー』シリーズ、『テイルズ オブ シンフォニア』、『サクラ大戦』のほか、PCゲームの曲など。",
+    "url": "https://recette-amuze.jp/concert/1st_concert.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2006-fcb-8th-live",
     "title": "FCB 8th「の栄光」",
     "franchise": "複数作品",
@@ -1435,6 +1493,34 @@
       }
     ],
     "url": "http://sugimania.com/concert/2006.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2006-autumn-leaf-2nd",
+    "title": "オータムリーフ管弦楽団 第2回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ぶらばん！",
+      "Kanon",
+      "AIR",
+      "夜明け前より瑠璃色な"
+    ],
+    "performers": [
+      "オータムリーフ管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2006-11-26",
+        "open": "16:30",
+        "start": "17:00",
+        "venue": "江戸川区総合文化センター 小ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "PCゲームの楽曲を演奏（アニメの曲も含む）。",
+    "url": "https://autumn-leaf.org/2006/11/26/%e7%ac%ac2%e5%9b%9e%e5%ae%9a%e6%9c%9f%e6%bc%94%e5%a5%8f%e4%bc%9a/",
     "updated_at": "2026-12-07"
   },
   {
@@ -1752,6 +1838,38 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2007-autumn-leaf-3rd",
+    "title": "オータムリーフ管弦楽団 第3回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ぶらばん！",
+      "ONE ～輝く季節へ～",
+      "とらいあんぐるハート",
+      "Quartett!",
+      "AIR",
+      "つよきす",
+      "CLANNAD",
+      "Routes"
+    ],
+    "performers": [
+      "オータムリーフ管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2007-09-24",
+        "open": "15:30",
+        "start": "16:00",
+        "venue": "保谷こもれびホール メインホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "PCゲームの楽曲を演奏。",
+    "url": "https://autumn-leaf.org/2007/06/24/%e7%ac%ac3%e5%9b%9e%e5%ae%9a%e6%9c%9f%e6%bc%94%e5%a5%8f%e4%bc%9a/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2007-tokyo-fantastic-brass-2nd",
     "title": "東京ファンタジックブラスバンド 第2回演奏会",
     "franchise": "複数作品",
@@ -1859,6 +1977,37 @@
       }
     ],
     "url": "http://sugimania.com/concert/2007.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2007-recette-amuze-2nd",
+    "title": "ルセッタアミュゼ吹奏楽団 第2回定期演奏会",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "ドラゴンクエストII",
+      "ファイナルファンタジーVI",
+      "ファイナルファンタジータクティクス",
+      "東方Project"
+    ],
+    "performers": [
+      "ルセッタアミュゼ吹奏楽団"
+    ],
+    "performances": [
+      {
+        "date": "2007-11-24",
+        "venue": "行徳文化ホールI&I",
+        "prefecture": "千葉県",
+        "works": [
+          "ドラゴンクエストII",
+          "ファイナルファンタジーVI",
+          "ファイナルファンタジータクティクス"
+        ]
+      }
+    ],
+    "notes": "アニメ・ゲーム音楽を演奏。ゲーム音楽は『ドラゴンクエストII』『ファイナルファンタジーVI』『ファイナルファンタジータクティクス』『東方妖々夢』のほか、PCゲームの曲など。",
+    "url": "https://recette-amuze.jp/concert/2nd_concert.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -2139,6 +2288,36 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2008-autumn-leaf-4th",
+    "title": "オータムリーフ管弦楽団 第4回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ef - the first tale.",
+      "Fate/stay night",
+      "シンフォニック＝レイン",
+      "AIR",
+      "School Days",
+      "Routes"
+    ],
+    "performers": [
+      "オータムリーフ管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2008-10-12",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "志木市民会館パルシティ",
+        "prefecture": "埼玉県"
+      }
+    ],
+    "notes": "PCゲームの楽曲を演奏。",
+    "url": "https://autumn-leaf.org/2008/10/12/%e7%ac%ac4%e5%9b%9e%e5%ae%9a%e6%9c%9f%e6%bc%94%e5%a5%8f%e4%bc%9a/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2008-fcb-9th-live",
     "title": "FCB 9th「の挑戦状」",
     "franchise": "複数作品",
@@ -2406,6 +2585,37 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2009-recette-amuze-3rd",
+    "title": "ルセッタアミュゼ吹奏楽団 第3回定期演奏会",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "サクラ大戦3",
+      "ドラゴンクエストV",
+      "ゼルダの伝説 時のオカリナ",
+      "MOTHER",
+      "ポケットモンスター",
+      "東方Project"
+    ],
+    "performers": [
+      "ルセッタアミュゼ吹奏楽団"
+    ],
+    "performances": [
+      {
+        "date": "2009-06-21",
+        "venue": "江戸川区総合文化センター 小ホール",
+        "prefecture": "東京都",
+        "works": [
+          "ドラゴンクエストV"
+        ]
+      }
+    ],
+    "notes": "アニメ・ゲーム音楽を演奏。ゲーム音楽は『サクラ大戦3』『ドラゴンクエストV』『ゼルダの伝説 時のオカリナ』『MOTHER』『ファイナルファンタジー』シリーズ、『東方妖々夢』など。",
+    "url": "https://recette-amuze.jp/concert/3rd_concert.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2009-family-classic-23",
     "title": "第23回ファミリークラシックコンサート ～ドラゴンクエストの世界～",
     "franchise": "ドラゴンクエスト",
@@ -2607,6 +2817,68 @@
       }
     ],
     "url": "http://sugimania.com/concert/2009.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2009-autumn-leaf-5th",
+    "title": "オータムリーフ管弦楽団 第5回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "リトルバスターズ！",
+      "こなたよりかなたまで",
+      "ユメミルクスリ",
+      "顔のない月",
+      "ef - a fairy tale of the two.",
+      "CLANNAD"
+    ],
+    "performers": [
+      "オータムリーフ管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2009-10-11",
+        "open": "14:00",
+        "start": "14:30",
+        "venue": "江戸川区総合文化センター 小ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "PCゲームの楽曲を演奏。",
+    "url": "https://autumn-leaf.org/2009/10/11/%e7%ac%ac5%e5%9b%9e%e5%ae%9a%e6%9c%9f%e6%bc%94%e5%a5%8f%e4%bc%9a/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2009-lewo-2nd",
+    "title": "ラストエリクサーウィンドオーケストラ 第二回演奏会 〜おとなもこどもも、おね〜さんも〜",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "ドラゴンクエストIX",
+      "桃太郎電鉄",
+      "ロックマン",
+      "ロマンシング サ・ガ",
+      "星のカービィ スーパーデラックス",
+      "MOTHER2"
+    ],
+    "performers": [
+      "ラストエリクサーウィンドオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2009-10-11",
+        "open": "13:00",
+        "start": "13:30",
+        "venue": "尼崎市総合文化センター アルカイックホール・オクト",
+        "prefecture": "兵庫県",
+        "works": [
+          "ドラゴンクエストIX"
+        ]
+      }
+    ],
+    "url": "http://lewo.cocolog-nifty.com/blog/2009/10/",
     "updated_at": "2026-12-07"
   },
   {
@@ -2898,6 +3170,79 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2010-piano-collections-ffxiii-concert",
+    "title": "『Piano Collections FINAL FANTASY XIII』浜渦正志×黒田亜樹トーク＆ピアノコンサート",
+    "franchise": "ファイナルファンタジー",
+    "format": "ピアノ",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーXIII"
+    ],
+    "performers": [
+      "黒田亜樹（ピアノ）",
+      "浜渦正志（トーク）"
+    ],
+    "performances": [
+      {
+        "date": "2010-08-29",
+        "open": "14:30",
+        "start": "15:00",
+        "venue": "千里ヤマハホール",
+        "prefecture": "大阪府",
+        "works": [
+          "ファイナルファンタジーXIII"
+        ]
+      },
+      {
+        "date": "2010-09-03",
+        "open": "18:30",
+        "start": "19:00",
+        "venue": "ヤマハ横浜店 B1F Music Harbor",
+        "prefecture": "神奈川県",
+        "works": [
+          "ファイナルファンタジーXIII"
+        ]
+      }
+    ],
+    "notes": "CD「ピアノ・コレクションズ ファイナルファンタジーXIII」の発売を記念した、作曲家・浜渦正志とピアニスト・黒田亜樹によるトーク＆ピアノコンサート。",
+    "url": "http://www.monomusik.com/pcsp.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2010-recette-amuze-4th",
+    "title": "ルセッタアミュゼ吹奏楽団 第4回定期演奏会",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "ドラゴンクエストIV",
+      "ドラゴンクエストV",
+      "ドラゴンクエストVI",
+      "サクラ大戦4",
+      "聖剣伝説3",
+      "MOTHER2",
+      "東方Project"
+    ],
+    "performers": [
+      "ルセッタアミュゼ吹奏楽団"
+    ],
+    "performances": [
+      {
+        "date": "2010-09-25",
+        "venue": "タワーホール船堀 大ホール",
+        "prefecture": "東京都",
+        "works": [
+          "ドラゴンクエストIV",
+          "ドラゴンクエストV",
+          "ドラゴンクエストVI"
+        ]
+      }
+    ],
+    "notes": "アニメ・ゲーム音楽を演奏。ゲーム音楽は『ドラゴンクエストIV・V・VI』『サクラ大戦4』『聖剣伝説3』『MOTHER2』『東方地霊殿』など。",
+    "url": "https://recette-amuze.jp/concert/4th_concert.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2010-cosmosky-3rd",
     "title": "コスモスカイオーケストラ 第3回定期演奏会",
     "franchise": "複数作品",
@@ -2915,6 +3260,36 @@
       }
     ],
     "url": "https://cosmosky.jp/history",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2010-autumn-leaf-6th",
+    "title": "オータムリーフ管弦楽団 第6回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "祝福のカンパネラ",
+      "水月",
+      "うたわれるもの",
+      "車輪の国、向日葵の少女",
+      "天神乱漫",
+      "SHUFFLE!"
+    ],
+    "performers": [
+      "オータムリーフ管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2010-10-03",
+        "open": "15:30",
+        "start": "16:00",
+        "venue": "江戸川区総合文化センター 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "PCゲームの楽曲を演奏。",
+    "url": "https://autumn-leaf.org/2010/10/03/%e7%ac%ac6%e5%9b%9e%e5%ae%9a%e6%9c%9f%e6%bc%94%e5%a5%8f%e4%bc%9a/",
     "updated_at": "2026-12-07"
   },
   {
@@ -3019,6 +3394,34 @@
       }
     ],
     "url": "http://sugimania.com/concert/2010.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2010-lewo-gaiden",
+    "title": "ULTIMATE HITS ラストエリクサーウィンドオーケストラ外伝",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "クロノ・トリガー",
+      "ファイナルファンタジーVI"
+    ],
+    "performers": [
+      "ラストエリクサーウィンドオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2010-10-31",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "茨木市市民会館ユーアイホール",
+        "prefecture": "大阪府",
+        "works": [
+          "ファイナルファンタジーVI"
+        ]
+      }
+    ],
+    "url": "http://lewo.cocolog-nifty.com/blog/2010/10/",
     "updated_at": "2026-12-07"
   },
   {
@@ -3382,6 +3785,30 @@
       }
     ],
     "url": "http://sugimania.com/concert/2011.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2011-recette-amuze-mini",
+    "title": "ルセッタアミュゼ吹奏楽団 2011ミニコンサート",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "pop'n music",
+      "東方Project"
+    ],
+    "performers": [
+      "ルセッタアミュゼ吹奏楽団"
+    ],
+    "performances": [
+      {
+        "date": "2011-08-27",
+        "venue": "小松川さくらホール 多目的ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "団内のアンサンブルチームによるミニコンサート。アニメ・ゲーム音楽を演奏する。",
+    "url": "https://recette-amuze.jp/concert/miniconcert.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -3762,6 +4189,27 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2011-lewo-3rd",
+    "title": "ラストエリクサーウィンドオーケストラ 第三回演奏会〜天空と幻想の絆〜",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "performers": [
+      "ラストエリクサーウィンドオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2011-10-09",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "茨木市市民会館ユーアイホール",
+        "prefecture": "大阪府"
+      }
+    ],
+    "url": "http://lewo.cocolog-nifty.com/blog/2011/07/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2011-ritter-der-musik-1st",
     "title": "Ritter der Musik 第一回演奏会",
     "franchise": "ファイアーエムブレム",
@@ -3816,6 +4264,35 @@
     ],
     "notes": "エレクトーンによる「ファイナルファンタジー」の演奏会。",
     "url": "https://music-mages.com/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2011-autumn-leaf-7th",
+    "title": "オータムリーフ管弦楽団 第7回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "君が望む永遠",
+      "D.C. ～ダ・カーポ～",
+      "るいは智を呼ぶ",
+      "ユメミルクスリ",
+      "ef - the first tale."
+    ],
+    "performers": [
+      "オータムリーフ管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2011-11-06",
+        "open": "13:00",
+        "start": "13:30",
+        "venue": "所沢市民文化センター ミューズ アークホール",
+        "prefecture": "埼玉県"
+      }
+    ],
+    "notes": "PCゲームの楽曲を演奏（アニメの曲も含む）。",
+    "url": "https://autumn-leaf.org/2011/11/06/%e7%ac%ac7%e5%9b%9e%e5%ae%9a%e6%9c%9f%e6%bc%94%e5%a5%8f%e4%bc%9a/",
     "updated_at": "2026-12-07"
   },
   {
@@ -4072,6 +4549,38 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2012-autumn-leaf-patch1",
+    "title": "オータムリーフ管弦楽団 定期演奏会修正パッチ Ver.1",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "Quartett!",
+      "夜明け前より瑠璃色な",
+      "Clover Heart's",
+      "リトルバスターズ！",
+      "シンフォニック＝レイン",
+      "ef - a fairy tale of the two.",
+      "君が望む永遠",
+      "AIR"
+    ],
+    "performers": [
+      "オータムリーフ管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2012-04-15",
+        "open": "13:00",
+        "start": "13:30",
+        "venue": "所沢市民文化センター ミューズ アークホール",
+        "prefecture": "埼玉県"
+      }
+    ],
+    "notes": "過去の定期演奏会で演奏したPCゲームの楽曲を、再び演奏する演奏会。",
+    "url": "https://autumn-leaf.org/2012/04/15/%e5%ae%9a%e6%9c%9f%e6%bc%94%e5%a5%8f%e4%bc%9a%e4%bf%ae%e6%ad%a3%e3%83%91%e3%83%83%e3%83%81-ver-1/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2012-tmso-dqi-ii",
     "title": "東京都交響楽団「ドラゴンクエストの世界」",
     "franchise": "ドラゴンクエスト",
@@ -4269,6 +4778,33 @@
       }
     ],
     "url": "https://www.lapisdream.org/?page_id=1173",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2012-recette-amuze-5th",
+    "title": "ルセッタアミュゼ吹奏楽団 第5回定期演奏会",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "ポケットモンスター ブラック・ホワイト",
+      "聖剣伝説 LEGEND OF MANA",
+      "星のカービィ",
+      "第2次スーパーロボット大戦α",
+      "東方Project"
+    ],
+    "performers": [
+      "ルセッタアミュゼ吹奏楽団"
+    ],
+    "performances": [
+      {
+        "date": "2012-07-07",
+        "venue": "保谷こもれびホール メインホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "アニメ・ゲーム音楽を演奏。ゲーム音楽は『ポケットモンスター ブラック・ホワイト』『聖剣伝説 LEGEND OF MANA』『星のカービィ』『第2次スーパーロボット大戦α』『東方星蓮船』など。",
+    "url": "https://recette-amuze.jp/concert/5th_concert.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -4532,6 +5068,36 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2012-lewo-4th",
+    "title": "ラストエリクサーウィンドオーケストラ 第4回演奏会 -BRIGHT DREAMERS-",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "クロノ・クロス",
+      "逆転裁判",
+      "ポケットモンスター",
+      "モンスターハンター",
+      "初音ミク -Project DIVA- 2nd",
+      "THE LAST STORY",
+      "アンリミテッド:サガ"
+    ],
+    "performers": [
+      "ラストエリクサーウィンドオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2012-10-21",
+        "open": "12:45",
+        "start": "13:30",
+        "venue": "高槻現代劇場 大ホール",
+        "prefecture": "大阪府"
+      }
+    ],
+    "url": "http://lewo.cocolog-nifty.com/blog/2012/08/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2012-the-music-mages-5th",
     "title": "THE MUSIC MAGES 5th STAGE (FF1)",
     "franchise": "ファイナルファンタジー",
@@ -4558,6 +5124,35 @@
     ],
     "notes": "エレクトーンによる「ファイナルファンタジー」の演奏会。",
     "url": "https://music-mages.com/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2012-autumn-leaf-8th",
+    "title": "オータムリーフ管弦楽団 第8回定期演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "マブラヴ オルタネイティヴ",
+      "痕 ―きずあと―",
+      "穢翼のユースティア",
+      "斬魔大聖デモンベイン",
+      "つよきす"
+    ],
+    "performers": [
+      "オータムリーフ管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2012-10-28",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "パルテノン多摩 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "PCゲームの楽曲を演奏。",
+    "url": "https://autumn-leaf.org/2013/02/23/%e7%ac%ac8%e5%9b%9e%e5%ae%9a%e6%9c%9f%e6%bc%94%e5%a5%8f%e4%bc%9a/",
     "updated_at": "2026-12-07"
   },
   {
@@ -5089,6 +5684,35 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2013-autumn-leaf-patch2",
+    "title": "オータムリーフ管弦楽団 定期演奏会修正パッチVer.2",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "祝福のカンパネラ",
+      "車輪の国、向日葵の少女",
+      "水月",
+      "CLANNAD",
+      "ef - a fairy tale of the two."
+    ],
+    "performers": [
+      "オータムリーフ管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2013-05-12",
+        "open": "13:00",
+        "start": "13:30",
+        "venue": "所沢市民文化センター ミューズ マーキーホール",
+        "prefecture": "埼玉県"
+      }
+    ],
+    "notes": "過去の定期演奏会で演奏したPCゲームの楽曲を、再び演奏する演奏会。",
+    "url": "https://autumn-leaf.org/2013/05/17/%e5%ae%9a%e6%9c%9f%e6%bc%94%e5%a5%8f%e4%bc%9a%e4%bf%ae%e6%ad%a3%e3%83%91%e3%83%83%e3%83%81ver-2-2/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2013-garden-orchestra-special",
     "title": "ガーデンオーケストラ スペシャルコンサート～愛と友情、勇気の大作戦～",
     "franchise": "ファイナルファンタジー",
@@ -5616,6 +6240,30 @@
     ],
     "notes": "エレクトーンによる「ファイナルファンタジー」の演奏会。",
     "url": "https://music-mages.com/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2013-lewo-gaiden2",
+    "title": "ラストエリクサーウィンドオーケストラ 外伝Ⅱ",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "MOTHER2"
+    ],
+    "performers": [
+      "ラストエリクサーウィンドオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2013-10-13",
+        "open": "12:15",
+        "start": "13:00",
+        "venue": "八幡市文化センター 大ホール",
+        "prefecture": "京都府"
+      }
+    ],
+    "url": "http://lewo.cocolog-nifty.com/blog/2013/07/",
     "updated_at": "2026-12-07"
   },
   {
@@ -6296,6 +6944,30 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2014-recette-amuze-6th",
+    "title": "ルセッタアミュゼ吹奏楽団 第6回定期演奏会",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "モンスターハンター",
+      "ブレイブリーデフォルト"
+    ],
+    "performers": [
+      "ルセッタアミュゼ吹奏楽団"
+    ],
+    "performances": [
+      {
+        "date": "2014-08-03",
+        "venue": "タワーホール船堀 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "アニメ・ゲーム音楽を演奏。ゲーム音楽は『モンスターハンター』『ブレイブリーデフォルト』など。",
+    "url": "https://recette-amuze.jp/concert/6th_concert.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2014-family-classic-28",
     "title": "第28回ファミリークラシックコンサート ～ドラゴンクエストの世界～ 交響組曲「ドラゴンクエストⅢ」そして伝説へ…",
     "franchise": "ドラゴンクエスト",
@@ -6613,6 +7285,34 @@
     ],
     "notes": "ファミコンのゲーム音楽を演奏するバンドのライブ。",
     "url": "http://famicomband.org/live.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2014-lewo-5th",
+    "title": "ラストエリクサーウィンドオーケストラ 第5回演奏会 〜約束〜",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーVII",
+      "バハムートラグーン",
+      "みんなのリズム天国"
+    ],
+    "performers": [
+      "ラストエリクサーウィンドオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2014-10-05",
+        "start": "13:00",
+        "venue": "八尾市文化会館 プリズムホール",
+        "prefecture": "大阪府",
+        "works": [
+          "ファイナルファンタジーVII"
+        ]
+      }
+    ],
+    "url": "http://lewo.cocolog-nifty.com/blog/2014/07/",
     "updated_at": "2026-12-07"
   },
   {
@@ -8742,6 +9442,31 @@
     ],
     "notes": "ゲーム音楽を演奏するバンドが出演するライブイベント。",
     "url": "http://gmj-hiroshima.weebly.com/gamegamegame8546.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-recette-amuze-10th-anniversary",
+    "title": "ルセッタアミュゼ吹奏楽団 10周年記念演奏会",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "サクラ大戦3",
+      "第2次スーパーロボット大戦α",
+      "東方Project"
+    ],
+    "performers": [
+      "ルセッタアミュゼ吹奏楽団"
+    ],
+    "performances": [
+      {
+        "date": "2016-01-30",
+        "venue": "タワーホール船堀 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "アニメ・ゲーム音楽を演奏。ゲーム音楽は『サクラ大戦3』『第2次スーパーロボット大戦α』『東方星蓮船』など。",
+    "url": "https://recette-amuze.jp/concert/10tn_anniversary.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -12698,6 +13423,29 @@
       }
     ],
     "url": "http://sugimania.com/concert/2017.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-recette-amuze-7th",
+    "title": "ルセッタアミュゼ吹奏楽団 第7回定期演奏会",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "第3次スーパーロボット大戦α 終焉の銀河へ"
+    ],
+    "performers": [
+      "ルセッタアミュゼ吹奏楽団"
+    ],
+    "performances": [
+      {
+        "date": "2017-07-30",
+        "venue": "江戸川区総合文化センター 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "アニメ・ゲーム音楽を演奏。ゲーム音楽は『第3次スーパーロボット大戦α』など。",
+    "url": "https://recette-amuze.jp/concert/7th_concert.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -18346,6 +19094,32 @@
     ],
     "url": "http://sugimania.com/concert/2019.html",
     "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2019-recette-amuze-8th",
+    "title": "ルセッタアミュゼ吹奏楽団 第8回定期演奏会",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "スーパーマリオ オデッセイ",
+      "サクラ大戦V",
+      "大神",
+      "ポケットモンスター 金・銀"
+    ],
+    "performers": [
+      "ルセッタアミュゼ吹奏楽団"
+    ],
+    "performances": [
+      {
+        "date": "2019-06-30",
+        "venue": "タワーホール船堀 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "アニメ・ゲーム音楽を演奏。ゲーム音楽は『スーパーマリオ オデッセイ』『サクラ大戦V』『大神』、ゲームボーイのメドレー、『ポケットモンスター 金・銀』など。",
+    "url": "https://recette-amuze.jp/concert/8th_concert.html",
+    "updated_at": "2026-12-07"
   },
   {
     "id": "2019-furukawa-motoaki-kinoko-kunimoto-joint-live",
@@ -24743,7 +25517,7 @@
         "prefecture": "東京都"
       }
     ],
-    "url": "https://www.concertsquare.jp/blog/2022/2022081715.html",
+    "url": "https://recette-amuze.jp/concert/9th_concert.html",
     "notes": "アニメ・ゲーム音楽を演奏。ゲーム音楽は『オクトパストラベラー』のメドレー、『ファイアーエムブレムif』、『アトリエ』シリーズ、『ACE COMBAT 5』など。",
     "updated_at": "2026-12-06"
   },
