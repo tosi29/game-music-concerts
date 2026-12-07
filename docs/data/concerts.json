@@ -5613,6 +5613,31 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2015-persona-super-live",
+    "title": "PERSONA SUPER LIVE 2015 ～in 日本武道館 -NIGHT OF THE PHANTOM-",
+    "franchise": "ペルソナ",
+    "format": "歌唱",
+    "series": [
+      "ペルソナ"
+    ],
+    "performers": [
+      "川村ゆみ",
+      "平田志穂子",
+      "Lotus Juice",
+      "目黒将司"
+    ],
+    "performances": [
+      {
+        "date": "2015-02-05",
+        "venue": "日本武道館",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://p-ch.jp/live/",
+    "notes": "「ペルソナ」シリーズの楽曲によるライブ。",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2015-zelda-symphony-majoras-mask-3d",
     "title": "ゼルダの伝説シンフォニー ムジュラの仮面 3D発売記念コンサート",
     "franchise": "ゼルダの伝説",
