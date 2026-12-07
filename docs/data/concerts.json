@@ -13098,6 +13098,29 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2017-falcom-jdk-tokyo-live",
+    "title": "ファルコムjdkバンド東京ライブ2017",
+    "franchise": "イース・軌跡（ファルコム）",
+    "format": "バンド",
+    "amateur": true,
+    "series": [
+      "イース",
+      "英雄伝説 軌跡シリーズ"
+    ],
+    "performers": [
+      "Falcom jdk BAND"
+    ],
+    "performances": [
+      {
+        "date": "2017-03-19",
+        "venue": "Zirco Tokyo",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.falcom.co.jp/jdk/2017live.html?live=20170319",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2017-ii-con-recital",
     "title": "II魂 発表会2017",
     "franchise": "複数作品",
@@ -17499,6 +17522,30 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2018-falcom-jdk-sen4-live",
+    "title": "Falcom jdk BAND「閃の軌跡IV」発売直前LIVE",
+    "franchise": "イース・軌跡（ファルコム）",
+    "format": "バンド",
+    "amateur": true,
+    "series": [
+      "英雄伝説 軌跡シリーズ"
+    ],
+    "performers": [
+      "Falcom jdk BAND"
+    ],
+    "performances": [
+      {
+        "date": "2018-09-23",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "秋葉原 CLUB GOODMAN",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.falcom.co.jp/jdk/2018live.html?live=20180923c",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2018-lewo-6th",
     "title": "ラストエリクサーウィンドオーケストラ 第6回演奏会 Sequel 〜新たなる旅立ち〜",
     "franchise": "複数作品",
@@ -18279,6 +18326,38 @@
     ],
     "url": "https://anime.eiga.com/event/131385/",
     "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2019-falcom-jdk-new-year-live",
+    "title": "Falcom jdk BANDニューイヤーライブ2019",
+    "franchise": "イース・軌跡（ファルコム）",
+    "format": "バンド",
+    "amateur": true,
+    "series": [
+      "イース",
+      "英雄伝説 軌跡シリーズ"
+    ],
+    "performers": [
+      "Falcom jdk BAND"
+    ],
+    "performances": [
+      {
+        "date": "2019-01-19",
+        "open": "14:00",
+        "start": "15:00",
+        "venue": "Zirco Tokyo",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2019-01-19",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "Zirco Tokyo",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.falcom.co.jp/jdk/2019live.html?live=20190119c",
+    "updated_at": "2026-12-07"
   },
   {
     "id": "2019-cityphil-dq9-shinjuku",
@@ -33457,6 +33536,34 @@
     "url": "http://sugimania.com/concert/2024.html",
     "notes": "公演名はそれぞれ「山形交響楽団『ドラゴンクエストの世界』in由利本荘」「同 in一関」。主催：AKT秋田テレビ・ニイタカプラス（由利本荘）、めんこいテレビ・ニイタカプラス（一関）。",
     "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-another-world-fantasia-4",
+    "title": "Another World Fantasia 第4回演奏会",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "スーパーマリオギャラクシー",
+      "花帰葬",
+      "クロノ・トリガー",
+      "AIR",
+      "ゼルダの伝説 時のオカリナ"
+    ],
+    "performers": [
+      "Another World Fantasia"
+    ],
+    "performances": [
+      {
+        "date": "2024-11-30",
+        "start": "13:30",
+        "venue": "尼崎市立小田南生涯学習プラザ ホール",
+        "prefecture": "兵庫県"
+      }
+    ],
+    "notes": "アニメ・ゲーム音楽を演奏。",
+    "url": "http://anotherworldfantasia.web.fc2.com/eventpast1.html",
+    "updated_at": "2026-12-07"
   },
   {
     "id": "2024-yamakyo-dq6-miyagi",
