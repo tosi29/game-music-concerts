@@ -5617,6 +5617,19 @@
         ]
       },
       {
+        "date": "2018-04-08",
+        "open": "14:30",
+        "start": "15:00",
+        "venue": "成田国際文化会館",
+        "prefecture": "千葉県",
+        "works": [
+          "ドラゴンクエストI",
+          "ドラゴンクエストII",
+          "ドラゴンクエストIII"
+        ],
+        "source": "https://www.tkwo.jp/concert/others/dorakuenarita.html"
+      },
+      {
         "date": "2018-04-22",
         "open": "14:30",
         "start": "15:00",
