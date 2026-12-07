@@ -7750,6 +7750,51 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2016-nier-music-concert-talk-live",
+    "title": "NieR Music Concert & Talk Live 滅ビノ シロ 再生ノ クロ",
+    "franchise": "NieR",
+    "format": "アンサンブル",
+    "series": [
+      "ニーア ゲシュタルト/レプリカント"
+    ],
+    "performances": [
+      {
+        "date": "2016-04-16",
+        "venue": "EX THEATER ROPPONGI",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "「ニーア」シリーズの音楽のコンサートとトークライブ。",
+    "url": "http://www.jp.square-enix.com/nier-new/info/concert/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-sangokushi-30th-concert",
+    "title": "「三國志」30周年記念コンサート",
+    "franchise": "三國志",
+    "format": "オーケストラ",
+    "series": [
+      "三國志"
+    ],
+    "performers": [
+      "神奈川フィルハーモニー管弦楽団",
+      "山下康介（指揮）",
+      "一青窈（ゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2016-04-16",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "ミューザ川崎シンフォニーホール",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "notes": "「三國志」シリーズ初のフルオーケストラコンサート。",
+    "url": "http://www.gamecity.ne.jp/sangokushi30th/event_concert.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2016-njbp-plus-13",
     "title": "NJBP+ 13th 金管四重奏",
     "franchise": "複数作品",
@@ -8008,6 +8053,26 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2016-gourmetmania-10th-gmx",
+    "title": "グルメマニア10周年ライブ GMX",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "グルメマニア"
+    ],
+    "performances": [
+      {
+        "date": "2016-05-21",
+        "open": "17:00",
+        "venue": "京都祇園シルバーウイングス",
+        "prefecture": "京都府"
+      }
+    ],
+    "notes": "ゲーム音楽を演奏するバンド「グルメマニア」の結成10周年ライブ。",
+    "url": "http://gourmetmania.net/gmx/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2016-njbp-plus-14",
     "title": "NJBP+ 14th 弦楽五重奏",
     "franchise": "複数作品",
@@ -8026,6 +8091,27 @@
     ],
     "notes": "新日本BGMフィルの小編成によるサロンコンサート。編成は弦楽五重奏。",
     "url": "https://njbp.org/concert/plus14/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-boy-deli-festa",
+    "title": "ボイ☆デリフェスタ 2016",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "古川もとあき with VOYAGER",
+      "GAMADELIC"
+    ],
+    "performances": [
+      {
+        "date": "2016-05-28",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "チキンジョージ",
+        "prefecture": "兵庫県"
+      }
+    ],
+    "url": "http://www.chicken-george.co.jp/schedule/2016/05/28/1900",
     "updated_at": "2026-12-07"
   },
   {
@@ -8120,6 +8206,22 @@
       }
     ],
     "url": "https://www.lapisdream.org/?page_id=1173",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-windmill-live",
+    "title": "Windmill Live 2016",
+    "franchise": "複数作品",
+    "format": "歌唱",
+    "performances": [
+      {
+        "date": "2016-06-11",
+        "venue": "品川ステラボール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "美少女ゲームブランド「ういんどみる」の15周年記念の初の単独ライブ。",
+    "url": "http://windmill.suki.jp/WL2016/",
     "updated_at": "2026-12-07"
   },
   {
@@ -8296,6 +8398,26 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2016-bemani-rock-fes",
+    "title": "BEMANI ROCK FES '16",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "series": [
+      "BEMANI シリーズ"
+    ],
+    "performances": [
+      {
+        "date": "2016-07-10",
+        "open": "14:00",
+        "start": "15:00",
+        "venue": "品川ステラボール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "http://edp-edp.com/event/brf2016/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2016-njbp-plus-15",
     "title": "NJBP+ 15th 金管四重奏",
     "franchise": "複数作品",
@@ -8402,6 +8524,31 @@
       }
     ],
     "url": "https://www.jp.square-enix.com/music/event/articles/KH_FB.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-august-live",
+    "title": "AUGUST LIVE! 2016",
+    "franchise": "複数作品",
+    "format": "歌唱",
+    "performances": [
+      {
+        "date": "2016-08-12",
+        "open": "15:30",
+        "start": "16:30",
+        "venue": "ディファ有明",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2016-08-13",
+        "open": "15:30",
+        "start": "16:30",
+        "venue": "ディファ有明",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "美少女ゲームブランド「オーガスト」のライブ。2日間でセットリストが一部異なる。",
+    "url": "http://www.side-connection.com/august-live2016/",
     "updated_at": "2026-12-07"
   },
   {
@@ -8737,6 +8884,47 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2016-geisai-game-sound-ensemble",
+    "title": "東京藝術大学「藝祭2016」Game Sound Ensemble",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "performances": [
+      {
+        "date": "2016-09-03",
+        "open": "10:40",
+        "venue": "東京藝術大学 4号館 第6ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "東京藝術大学の学園祭「藝祭」での、学生によるゲーム音楽の演奏会。",
+    "url": "http://gameorch2015gs.wixsite.com/geidaigamesound",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-kancolle-seihou-kantai-kansai-phil",
+    "title": "「艦これ」クラシックスタイルオーケストラ 西方艦隊 with 関西フィルハーモニー管弦楽団",
+    "franchise": "艦隊これくしょん -艦これ-",
+    "format": "オーケストラ",
+    "series": [
+      "艦隊これくしょん -艦これ-"
+    ],
+    "performers": [
+      "関西フィルハーモニー管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2016-09-06",
+        "open": "17:00",
+        "start": "19:00",
+        "venue": "ザ・シンフォニーホール",
+        "prefecture": "大阪府"
+      }
+    ],
+    "url": "http://kansaiphil.jp/concert/%E3%80%8C%E8%89%A6%E3%81%93%E3%82%8C%E3%80%8D%E3%82%AF%E3%83%A9%E3%82%B7%E3%83%83%E3%82%AF%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%AB%E3%82%AA%E3%83%BC%E3%82%B1%E3%82%B9%E3%83%88%E3%83%A9-%E8%A5%BF%E6%96%B9%E8%89%A6/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2016-njbp-plus-17",
     "title": "NJBP+ 17th クラリネット五重奏",
     "franchise": "複数作品",
@@ -9013,6 +9201,36 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2016-yoko-shimomura-pianistique",
+    "title": "Yoko Shimomura Birthday Concert \"pianistique\"",
+    "franchise": "複数作品",
+    "format": "ピアノ",
+    "series": [
+      "ファイナルファンタジーXV",
+      "キングダム ハーツ"
+    ],
+    "performers": [
+      "中山博之",
+      "岸田勇気",
+      "森下唯"
+    ],
+    "performances": [
+      {
+        "date": "2016-10-09",
+        "open": "13:00",
+        "start": "13:30",
+        "venue": "トッパンホール",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジーXV"
+        ]
+      }
+    ],
+    "notes": "下村陽子の誕生日記念のピアノコンサート。下村陽子が選んだ5名のピアニストが、ソロで演奏する。",
+    "url": "http://www.2083.jp/pianistique/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2016-oek-dqv",
     "title": "ドラゴンクエスト スペシャルコンサート 交響組曲「ドラゴンクエストＶ」天空の花嫁",
     "franchise": "ドラゴンクエスト",
@@ -9224,6 +9442,25 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2016-tama-g-game-music-maniax",
+    "title": "たまG！～たまに聴くならこんなゲームミュージック×GameMusicM@niax！～",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "amateur": true,
+    "performances": [
+      {
+        "date": "2016-11-06",
+        "open": "15:30",
+        "start": "16:00",
+        "venue": "Studio 蔵",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "ゲーム音楽のコピーバンド6組が出演するライブイベント。",
+    "url": "http://aoipu2.wixsite.com/tamag",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2016-cityphil-dqi-ii-iii",
     "title": "東京シティ・フィルのドラゴンクエスト 交響組曲「ドラゴンクエストⅠ～Ⅵ」ベストセレクション",
     "franchise": "ドラゴンクエスト",
@@ -9265,6 +9502,29 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2016-lien-cc2-20th-special-live",
+    "title": "サイバーコネクトツー設立20周年記念 LieN-リアン- スペシャルライブ",
+    "franchise": "複数作品",
+    "format": "歌唱",
+    "series": [
+      ".hack"
+    ],
+    "performers": [
+      "LieN"
+    ],
+    "performances": [
+      {
+        "date": "2016-11-23",
+        "start": "13:00",
+        "venue": "ヴィーナスフォート 教会広場",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "サイバーコネクトツーの設立20周年を記念した無料ライブ。",
+    "url": "http://www.cc2.co.jp/20th/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2016-saga-orchestra-concert",
     "title": "サガ オーケストラコンサート 2016",
     "franchise": "サガ",
@@ -9274,6 +9534,7 @@
     ],
     "performers": [
       "東京フィルハーモニー交響楽団",
+      "日本センチュリー交響楽団",
       "山下康介（指揮）",
       "河津秋敏（ゲスト）",
       "植松伸夫（ゲスト）",
@@ -9287,9 +9548,59 @@
         "date": "2016-11-23",
         "venue": "Bunkamuraオーチャードホール",
         "prefecture": "東京都"
+      },
+      {
+        "date": "2016-12-10",
+        "open": "16:00",
+        "start": "17:00",
+        "venue": "ザ・シンフォニーホール",
+        "prefecture": "大阪府",
+        "source": "http://www.square-enix.co.jp/music/sem/page/saga/orchestra2016/"
       }
     ],
     "url": "https://www.jp.square-enix.com/music/event/articles/SaGa_Orchestra_Concert_2016.html",
+    "updated_at": "2026-12-07",
+    "notes": "東京公演は東京フィルハーモニー交響楽団、大阪公演は日本センチュリー交響楽団が演奏。"
+  },
+  {
+    "id": "2016-sekaiju-live",
+    "title": "世界樹の迷宮LIVE 2016",
+    "franchise": "世界樹の迷宮",
+    "format": "バンド",
+    "series": [
+      "世界樹の迷宮"
+    ],
+    "performances": [
+      {
+        "date": "2016-11-23",
+        "open": "14:30",
+        "start": "15:00",
+        "venue": "吉祥寺CLUB SEATA",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "「世界樹の迷宮」シリーズの楽曲だけによるバンドライブ。",
+    "url": "http://www.2083.jp/sqlive2016/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-azuki-button-live-babel",
+    "title": "アズキボタンライブ 秋の夜長のバベルノンキック",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "アズキボタン"
+    ],
+    "performances": [
+      {
+        "date": "2016-11-27",
+        "open": "18:30",
+        "venue": "江古田Buddy",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "ゲーム音楽バンド「アズキボタン」のライブ。",
+    "url": "https://tiget.net/events/6668",
     "updated_at": "2026-12-07"
   },
   {
@@ -9359,6 +9670,54 @@
     ],
     "notes": "広島のジャズバンドによるゲーム音楽の演奏会。",
     "url": "http://gmj-hiroshima.weebly.com/vol08.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-playing-hamauzu-4",
+    "title": "第四回プレイング浜渦演奏会「天翔ける翼の演奏会」",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "series": [
+      "アンリミテッド:サガ"
+    ],
+    "performers": [
+      "プレイング浜渦"
+    ],
+    "performances": [
+      {
+        "date": "2016-12-03",
+        "venue": "仙川フィックスホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "作曲家・浜渦正志の楽曲を演奏するファン団体の演奏会。「アンリミテッド：サガ」の曲だけを演奏する。",
+    "url": "http://playing-hamauzu.com/ph4/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-famikoto-4th",
+    "title": "ファミ箏「第四回演奏会」",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "series": [
+      "ポケットモンスター 赤・緑"
+    ],
+    "performers": [
+      "ファミ箏",
+      "HIDE×HIDE"
+    ],
+    "performances": [
+      {
+        "date": "2016-12-17",
+        "open": "13:00",
+        "start": "13:30",
+        "venue": "トッパンホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "邦楽器の奏者によるゲーム音楽ユニット「ファミ箏」の演奏会。",
+    "url": "http://www.2083.jp/famikoto2016/",
     "updated_at": "2026-12-07"
   },
   {
