@@ -9221,6 +9221,27 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2017-jagmo-touhou-mugen-ongakusai",
+    "title": "東方Project × JAGMO『幻想郷の交響楽団 -夢幻音楽祭-』",
+    "franchise": "東方Project",
+    "format": "オーケストラ",
+    "series": [
+      "東方Project"
+    ],
+    "performers": [
+      "JAGMO"
+    ],
+    "performances": [
+      {
+        "date": "2017-11-10",
+        "venue": "東京オペラシティ コンサートホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://x.com/jagjagmo/status/923124651349258240",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2017-senzoku-gmb-1st",
     "title": "ゲーム音楽ブラス（洗足学園音楽大学 大学祭企画）",
     "franchise": "複数作品",
