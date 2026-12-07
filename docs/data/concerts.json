@@ -5448,6 +5448,30 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2014-lien-music-live-voyage",
+    "title": "LieN －リアン－ MUSIC LIVE 2014～Voyage～",
+    "franchise": "複数作品",
+    "format": "歌唱",
+    "series": [
+      ".hack"
+    ],
+    "performers": [
+      "LieN"
+    ],
+    "performances": [
+      {
+        "date": "2014-02-16",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "マウントレーニアホール渋谷 プレジャープレジャー",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "サイバーコネクトツーの音楽ユニット「LieN」の初の単独ライブ。",
+    "url": "http://www.cc2.co.jp/lien/voyage/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2014-ii-con-recital",
     "title": "II魂 発表会2014",
     "franchise": "複数作品",
@@ -5492,6 +5516,58 @@
       }
     ],
     "url": "http://sugimania.com/concert/2014.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2014-nobunaga-30th-concert",
+    "title": "「信長の野望」30周年記念コンサート",
+    "franchise": "信長の野望",
+    "format": "オーケストラ",
+    "series": [
+      "信長の野望"
+    ],
+    "performers": [
+      "山下康介（指揮）",
+      "神奈川フィルハーモニー管弦楽団",
+      "平原綾香（ゲスト）",
+      "グレース・マーヤ（ゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2014-03-29",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "横浜みなとみらいホール",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "notes": "「信長の野望」シリーズ30周年記念のオーケストラ・コンサート。キャンペーン当選者を招待する完全招待制で、チケットの販売はなかった。",
+    "url": "http://www.gamecity.ne.jp/nobunaga30th/campaign_fuyu.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2014-shudengen-chamber-orchestra-2",
+    "title": "シュデンゲン室内管弦楽団 第2回演奏会",
+    "franchise": "サガ",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "サガ フロンティア2"
+    ],
+    "performers": [
+      "シュデンゲン室内管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2014-04-12",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "小松川さくらホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "「サガ フロンティア2」の楽曲の演奏会。",
+    "url": "http://melodiesofcrystal.blog.fc2.com/blog-entry-32.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -5611,6 +5687,27 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2014-boy-deli-festa",
+    "title": "古川もとあき with VOYAGER/GAMADELIC ボイ☆デリ フェスタ2014",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "古川もとあき with VOYAGER",
+      "GAMADELIC"
+    ],
+    "performances": [
+      {
+        "date": "2014-05-31",
+        "open": "17:30",
+        "start": "18:30",
+        "venue": "チキンジョージ",
+        "prefecture": "兵庫県"
+      }
+    ],
+    "url": "http://www.chicken-george.co.jp/schedule/2014/05/31/1830",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2014-game-musica-jake-vol3",
     "title": "Game Musica Jake 第三回演奏会",
     "franchise": "複数作品",
@@ -5649,6 +5746,40 @@
       }
     ],
     "url": "https://www.nagoyagme.org/concert.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2014-ridge-racer-night-2",
+    "title": "SweepRecord Presents RIDGE RACER NIGHT 2",
+    "franchise": "リッジレーサー",
+    "format": "DJ",
+    "series": [
+      "リッジレーサー"
+    ],
+    "performers": [
+      "細江慎治",
+      "佐宗綾子",
+      "佐野電磁",
+      "相原隆行",
+      "大久保博",
+      "中西哲一",
+      "渡辺量",
+      "井上拓",
+      "三宅優",
+      "遠山明孝",
+      "寺本秀雄"
+    ],
+    "performances": [
+      {
+        "date": "2014-06-15",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "渋谷 amate-raxi",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "「リッジレーサー」20周年記念CD「RIDGE RACER 20TH ANNIVERSARY REMIX」のリリースパーティ。",
+    "url": "http://sweeprecord.com/?page_id=7558",
     "updated_at": "2026-12-07"
   },
   {
@@ -5875,6 +6006,27 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2014-raiden-vs-kyukyoku-tiger-otsuka",
+    "title": "雷電vs究極タイガー in 大塚ウェルカムバック",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "Heavy Metal Raiden",
+      "U-brand"
+    ],
+    "performances": [
+      {
+        "date": "2014-09-27",
+        "start": "20:00",
+        "venue": "大塚ウェルカムバック",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "佐藤豪と上村建也のバンドによるライブツアーの第1弾。",
+    "url": "http://blog02.mi-ka-do.net/?eid=1034506",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2014-tmbq-dqvii-x",
     "title": "八雲町「花の首飾り」まちづくりコンサート 東京メトロポリタン・ブラス・クインテット八雲公演",
     "franchise": "ドラゴンクエスト",
@@ -6096,6 +6248,87 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2014-20-november",
+    "title": "20,November",
+    "franchise": "BEMANI",
+    "format": "DJ",
+    "series": [
+      "beatmania"
+    ],
+    "performers": [
+      "いたずら黒うずめ",
+      "tom2"
+    ],
+    "performances": [
+      {
+        "date": "2014-11-20",
+        "start": "18:00",
+        "venue": "MOGRA",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "beatmania（5鍵）の楽曲で構成するDJイベント。",
+    "url": "http://club-mogra.jp/2014/11/20/2127/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2014-onion-str-3rd",
+    "title": "オニオン弦楽合奏団 第三回演奏会",
+    "franchise": "ファイナルファンタジー",
+    "format": "アンサンブル",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーVI"
+    ],
+    "performers": [
+      "オニオン弦楽合奏団"
+    ],
+    "performances": [
+      {
+        "date": "2014-11-29",
+        "start": "17:00",
+        "venue": "小松川さくらホール",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジーVI"
+        ]
+      }
+    ],
+    "notes": "「ファイナルファンタジーVI」の楽曲を中心に演奏。",
+    "url": "http://melodiesofcrystal.blog.fc2.com/blog-entry-44.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2014-game-music-dj-touzai-taikousen",
+    "title": "ゲームミュージックDJ東西対抗戦2014 ～それゆけ大運動会～",
+    "franchise": "複数作品",
+    "format": "DJ",
+    "performers": [
+      "いたずら黒うずめ",
+      "tom2",
+      "斎藤総助",
+      "つっちぃ",
+      "Rainwood",
+      "AOiRO Manbow",
+      "石川はむイチ",
+      "G☆E",
+      "いわし",
+      "KAZ a.k.a.HIGE"
+    ],
+    "performances": [
+      {
+        "date": "2014-12-06",
+        "open": "14:00",
+        "start": "14:00",
+        "venue": "MOGRA",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "東西のゲームミュージックDJが対決するDJイベント。",
+    "url": "http://club-mogra.jp/2014/12/06/2169/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2014-cosmosky-6th",
     "title": "コスモスカイオーケストラ 第6回定期演奏会",
     "franchise": "複数作品",
@@ -6117,6 +6350,32 @@
     ],
     "notes": "岩垂徳行の編曲による「逆転裁判5 法廷組曲」を演奏。",
     "url": "https://cosmosky.jp/history",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2014-shudengen-ensemble-765",
+    "title": "シュデンゲンアンサンブル「室内楽による765の調べ」",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "series": [
+      "風のクロノア",
+      "ワルキューレの冒険 時の鍵伝説",
+      "ヴィーナス&ブレイブス"
+    ],
+    "performers": [
+      "シュデンゲンアンサンブル"
+    ],
+    "performances": [
+      {
+        "date": "2014-12-13",
+        "start": "14:00",
+        "venue": "大田芸術文化の森",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "ナムコ作品の楽曲を、弦楽器・打楽器・ピアノのアンサンブルで演奏。",
+    "url": "http://melodiesofcrystal.blog.fc2.com/blog-entry-44.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -6171,6 +6430,54 @@
       }
     ],
     "url": "http://sugimania.com/concert/2014.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2014-pianoschlacht-2",
+    "title": "ベンヤミン・ヌス ピアノリサイタル Pianoschlacht II mit Kammermusik ～浜渦正志作品集～",
+    "franchise": "複数作品",
+    "format": "ピアノ",
+    "series": [
+      "ファイナルファンタジーXIII",
+      "サガ フロンティア2"
+    ],
+    "performers": [
+      "ベンヤミン・ヌス（ピアノ）",
+      "桑野聖（ヴァイオリン）",
+      "結城貴弘（チェロ）"
+    ],
+    "performances": [
+      {
+        "date": "2014-12-21",
+        "open": "14:30",
+        "start": "15:00",
+        "venue": "ローゼンビート・クライネルザール",
+        "prefecture": "兵庫県"
+      },
+      {
+        "date": "2014-12-21",
+        "open": "18:00",
+        "start": "18:30",
+        "venue": "ローゼンビート・クライネルザール",
+        "prefecture": "兵庫県"
+      },
+      {
+        "date": "2014-12-23",
+        "open": "13:00",
+        "start": "13:30",
+        "venue": "音楽の友ホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2014-12-23",
+        "open": "17:30",
+        "start": "18:00",
+        "venue": "音楽の友ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "ピアニストのベンヤミン・ヌスによる、作曲家・浜渦正志の作品のリサイタル。",
+    "url": "http://monomusik.com/piasch2.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -6990,6 +7297,28 @@
     ],
     "notes": "伊藤賢治のロックバンドによる、サガシリーズのバトル曲のライブ。",
     "url": "https://www.promax.co.jp/archives/event/20212687",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2015-gameband-5th",
+    "title": "Game Addict's Music Ensemble 5th Concert ～がんばれ神々の怪盗ペイントフロンティア～",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "performers": [
+      "GAMEバンド（Game Addict's Music Ensemble）"
+    ],
+    "performances": [
+      {
+        "date": "2015-05-16",
+        "open": "15:00",
+        "start": "15:30",
+        "venue": "習志野文化ホール",
+        "prefecture": "千葉県"
+      }
+    ],
+    "notes": "入場無料。",
+    "url": "http://www.gameband.net/5th/",
     "updated_at": "2026-12-07"
   },
   {
