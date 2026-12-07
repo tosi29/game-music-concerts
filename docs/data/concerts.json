@@ -5159,6 +5159,37 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2014-awf-kyoto-wind-guild-joint",
+    "title": "アニメとゲームのすいそうがく（Kyoto Wind Guild・Another World Fantasia 合同演奏会）",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "ドラゴンクエスト",
+      "クロノ・トリガー",
+      "ファイナルファンタジーV",
+      "聖剣伝説 シリーズ",
+      "ロマンシング サガ -ミンストレルソング-"
+    ],
+    "performers": [
+      "Kyoto Wind Guild",
+      "Another World Fantasia"
+    ],
+    "performances": [
+      {
+        "date": "2014-02-09",
+        "venue": "京都呉竹文化センター 大ホール",
+        "prefecture": "京都府",
+        "works": [
+          "ファイナルファンタジーV"
+        ]
+      }
+    ],
+    "notes": "アニメのステージとゲームのステージの2部構成。",
+    "url": "http://anotherworldfantasia.web.fc2.com/eventpast1.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2014-tmbq-dqvii",
     "title": "第3回 東京メトロポリタン・ブラス・クインテット 京都公演 ～バッハからドラゴンクエストまで～ TMBQ×すぎやまこういち",
     "franchise": "ドラゴンクエスト",
@@ -7370,6 +7401,39 @@
       }
     ],
     "url": "https://www.lapisdream.org/?page_id=1173",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-another-world-fantasia-1st",
+    "title": "Another World Fantasia 第1回演奏会 アニメとゲームの吹奏楽",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "ベヨネッタ",
+      "謎の村雨城",
+      "ゼルダの伝説",
+      "モンスターハンター",
+      "ファイナルファンタジーVIII",
+      "伝説のオウガバトル",
+      "二ノ国"
+    ],
+    "performers": [
+      "Another World Fantasia"
+    ],
+    "performances": [
+      {
+        "date": "2016-06-12",
+        "start": "13:30",
+        "venue": "寝屋川市立市民会館 大ホール",
+        "prefecture": "大阪府",
+        "works": [
+          "ファイナルファンタジーVIII"
+        ]
+      }
+    ],
+    "notes": "アニメの曲も演奏。",
+    "url": "http://anotherworldfantasia.web.fc2.com/eventpast1.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -11673,6 +11737,32 @@
       }
     ],
     "url": "http://ngmstrings.org/concert/concert-info.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-another-world-fantasia-2nd",
+    "title": "Another World Fantasia 第2回演奏会 イカライブ",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "モンスターハンター",
+      "スプラトゥーン",
+      "スプラトゥーン2"
+    ],
+    "performers": [
+      "Another World Fantasia"
+    ],
+    "performances": [
+      {
+        "date": "2018-10-20",
+        "start": "13:30",
+        "venue": "大東市立サーティホール",
+        "prefecture": "大阪府"
+      }
+    ],
+    "notes": "第2部は「スプラトゥーン」シリーズの曲。アニメの曲も演奏。",
+    "url": "http://anotherworldfantasia.web.fc2.com/eventpast1.html",
     "updated_at": "2026-12-07"
   },
   {
