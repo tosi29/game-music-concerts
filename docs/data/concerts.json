@@ -2487,6 +2487,25 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2009-persona-music-live",
+    "title": "PERSONA MUSIC LIVE 2009 -Velvetroom in Wel City Tokyo-",
+    "franchise": "ペルソナ",
+    "format": "歌唱",
+    "series": [
+      "ペルソナ"
+    ],
+    "performances": [
+      {
+        "date": "2009-09-19",
+        "venue": "ウェルシティ東京",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "「ペルソナ」シリーズの楽曲によるライブ。",
+    "url": "http://www.aniplex.co.jp/persona-live/news/index.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2009-tokyo-so-dqix",
     "title": "東京交響楽団 札幌公演 すぎやまこういちがやってきた！ ～ヒット曲からドラゴンクエストまで～",
     "franchise": "ドラゴンクエスト",
@@ -2787,6 +2806,41 @@
     ],
     "notes": "第1部はドラゴンクエストシリーズ、第2部はファイナルファンタジーシリーズ。過去の演奏会の曲目から選曲。",
     "url": "https://www.littlejack.jp/history/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2010-persona-music-tour",
+    "title": "PERSONA MUSIC TOUR 2010",
+    "franchise": "ペルソナ",
+    "format": "歌唱",
+    "series": [
+      "ペルソナ"
+    ],
+    "performances": [
+      {
+        "date": "2010-08-06",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "大阪 BIG CAT",
+        "prefecture": "大阪府"
+      },
+      {
+        "date": "2010-08-07",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "名古屋 E.L.L",
+        "prefecture": "愛知県"
+      },
+      {
+        "date": "2010-08-14",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "SHIBUYA-AX",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "「ペルソナ」シリーズの楽曲によるライブの東名阪ツアー。",
+    "url": "http://www.aniplex.co.jp/persona-live/2010live/ticket.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -3818,6 +3872,27 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2012-sega-sound-unit-h-1st-album-live",
+    "title": "セガサウンドユニット[H.] 1st Album発売記念ライブ",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "セガサウンドユニット[H.]"
+    ],
+    "performances": [
+      {
+        "date": "2012-01-29",
+        "open": "19:15",
+        "start": "19:30",
+        "venue": "新大久保 CLUB Voice",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "[H.]の結成10周年記念アルバムの発売記念ライブ。",
+    "url": "http://www.wave-master.com/ent/h10th/information07.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2012-tmbq-dqi-ii-vi-0221",
     "title": "東京都交響楽団の精鋭たちによる すぎやまこういち ポップス＆ドラゴンクエスト",
     "franchise": "ドラゴンクエスト",
@@ -3876,6 +3951,36 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2012-asobi-no-ongaku",
+    "title": "アソビのオンガク",
+    "franchise": "複数作品",
+    "format": "DJ",
+    "performers": [
+      "松前公高",
+      "並木晃一",
+      "古川もとあき",
+      "hally（司会）",
+      "200gavas",
+      "ヤマシタ",
+      "Longfi",
+      "xanadujin",
+      "bELi",
+      "You-Key",
+      "KAZ a.k.a.HIGE"
+    ],
+    "performances": [
+      {
+        "date": "2012-03-03",
+        "start": "17:00",
+        "venue": "なんば紅鶴",
+        "prefecture": "大阪府"
+      }
+    ],
+    "notes": "ゲーム音楽のDJイベント。作曲家のトークコーナーあり。",
+    "url": "http://benitsuru.net/archives/1812",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2012-ii-con-recital",
     "title": "II魂 発表会2012",
     "franchise": "複数作品",
@@ -3923,6 +4028,47 @@
       }
     ],
     "url": "https://www.t-f-b.org/concert/5th/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2012-famikoto-1st",
+    "title": "第一回ファミ箏演奏会",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "performers": [
+      "ファミ箏"
+    ],
+    "performances": [
+      {
+        "date": "2012-04-06",
+        "open": "18:45",
+        "start": "19:30",
+        "venue": "深川江戸資料館 小劇場",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "箏などの邦楽器でゲーム音楽を演奏する「ファミ箏」の第1回演奏会。「がんばれゴエモン」「月風魔伝」などを演奏。",
+    "url": "http://okimasa.exblog.jp/15509734/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2012-persona-music-live",
+    "title": "PERSONA MUSIC LIVE 2012 -MAYONAKA TV in Tokyo International Forum-",
+    "franchise": "ペルソナ",
+    "format": "歌唱",
+    "series": [
+      "ペルソナ"
+    ],
+    "performances": [
+      {
+        "date": "2012-04-08",
+        "start": "18:00",
+        "venue": "東京国際フォーラム ホールA",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "「ペルソナ」シリーズの楽曲によるライブ。全国の映画館でも生中継された。",
+    "url": "http://www.aniplex.co.jp/persona-live/news/index.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -3979,6 +4125,62 @@
       }
     ],
     "url": "http://sugimania.com/concert/2012.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2012-asobi-no-ongaku-2",
+    "title": "アソビのオンガク vol.2",
+    "franchise": "複数作品",
+    "format": "DJ",
+    "performers": [
+      "コロニー落とし（国本剛章）",
+      "松前公高（SPDJ）",
+      "Tomoko（民族楽器ゲーム音楽演奏）",
+      "KAZ a.k.a.HIGE",
+      "200gavas",
+      "ヤマシタ",
+      "Longfi",
+      "xanadujin"
+    ],
+    "performances": [
+      {
+        "date": "2012-05-04",
+        "start": "17:00",
+        "venue": "なんば紅鶴",
+        "prefecture": "大阪府"
+      }
+    ],
+    "notes": "ゲーム音楽のDJイベント。民族楽器によるゲーム音楽の演奏もある。",
+    "url": "http://benitsuru.net/archives/2248",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2012-go01",
+    "title": "go01",
+    "franchise": "複数作品",
+    "format": "DJ",
+    "performers": [
+      "Jupiter-B",
+      "鉄矩脳恥",
+      "ヨナオケイシ",
+      "DJ TECHNORCH",
+      "三宅優 aka eutron",
+      "渡部恭久",
+      "高橋コウタ a.k.a. SOLIDSTATE",
+      "なかやまらいでん",
+      "switchworks"
+    ],
+    "performances": [
+      {
+        "date": "2012-05-04",
+        "open": "14:30",
+        "start": "14:30",
+        "venue": "MOGRA",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "ゲームミュージシャンがDJとして出演するイベント。",
+    "url": "http://club-mogra.jp/2012/05/04/1226/",
     "updated_at": "2026-12-07"
   },
   {
@@ -4256,6 +4458,25 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2012-area-picopico88-5th",
+    "title": "エリアピコピコ88 五周年感謝祭",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "セガサウンドユニット[H.]"
+    ],
+    "performances": [
+      {
+        "date": "2012-08-25",
+        "venue": "川崎市教育文化会館",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "notes": "ゲームミュージックイベント「エリアピコピコ88」の5周年記念イベント。",
+    "url": "http://www.wave-master.com/ent/h10th/information13.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2012-kyushu-so-dqv",
     "title": "ドラゴンクエストの世界 in 久留米 すぎやまこういちと九州交響楽団 ～ドラゴンクエストⅤ 天空の花嫁～",
     "franchise": "ドラゴンクエスト",
@@ -4473,6 +4694,28 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2012-pioneerdj-namco-sounds-dj-meeting",
+    "title": "PioneerDJ × ナムコサウンズ DJミーティング",
+    "franchise": "複数作品",
+    "format": "DJ",
+    "performers": [
+      "ナムコサウンズ（大久保博、AJURIKA、渡辺量、井上拓、船田純一）",
+      "佐野電磁（ゲストDJ）",
+      "TEAM PioneerDJ's"
+    ],
+    "performances": [
+      {
+        "date": "2012-11-25",
+        "start": "15:00",
+        "venue": "MOGRA",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "バンダイナムコスタジオのサウンドチームが出演するDJイベント。",
+    "url": "http://club-mogra.jp/2012/11/25/1480/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2012-tmbq-dq",
     "title": "東京メトロポリタン・ブラス・クインテット 湧別公演 ドラゴンクエストのすぎやまこういちが湧別にやってくる！",
     "franchise": "ドラゴンクエスト",
@@ -4542,6 +4785,23 @@
       }
     ],
     "url": "https://www.lapisdream.org/?page_id=1173",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2012-game-music-dj-touzai-taikousen",
+    "title": "ゲームミュージックDJ東西対抗戦 ～熱チュー日本シリーズ 関東戦～",
+    "franchise": "複数作品",
+    "format": "DJ",
+    "performances": [
+      {
+        "date": "2012-12-15",
+        "start": "13:00",
+        "venue": "MOGRA",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "東西のゲームミュージックDJが対決するDJイベント。",
+    "url": "http://club-mogra.jp/2012/12/15/1498/",
     "updated_at": "2026-12-07"
   },
   {
@@ -4684,6 +4944,29 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2013-segata-sanshiro-gekijo-h",
+    "title": "せがた三四郎劇場feat.藤岡弘、＆セガサウンドユニット[H.] ～真面目に遊ばぬ奴らに喝！～",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "セガサウンドユニット[H.]",
+      "藤岡弘、",
+      "能登有沙"
+    ],
+    "performances": [
+      {
+        "date": "2013-03-16",
+        "open": "19:30",
+        "start": "20:00",
+        "venue": "東京テレビセンター",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "セガサウンドユニット[H.]によるセガ作品の楽曲のライブと、「せがた三四郎」の藤岡弘、のトークの2部構成。",
+    "url": "http://livesega.sega.jp/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2013-kyushu-so-dqx",
     "title": "ファミリークラシックコンサート ドラゴンクエストの世界 in 福岡 九州交響楽団×すぎやまこういち",
     "franchise": "ドラゴンクエスト",
@@ -4728,6 +5011,33 @@
     ],
     "notes": "入場無料。",
     "url": "https://ii-con.net/event.html?p=7",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2013-go02",
+    "title": "go02",
+    "franchise": "複数作品",
+    "format": "DJ",
+    "performers": [
+      "Jupiter-B",
+      "ニセTECHNOuchi",
+      "ヨナオケイシ",
+      "DJ TECHNORCH",
+      "三宅優 aka eutron",
+      "渡部恭久",
+      "switchworks"
+    ],
+    "performances": [
+      {
+        "date": "2013-05-04",
+        "open": "14:00",
+        "start": "14:00",
+        "venue": "MOGRA",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "ゲームコンポーザーがDJとして出演するイベント。",
+    "url": "http://club-mogra.jp/2013/05/04/1628/",
     "updated_at": "2026-12-07"
   },
   {
@@ -4776,6 +5086,35 @@
       }
     ],
     "url": "https://www.jp.square-enix.com/music/event/articles/subarashiki_Crossover_2nd.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2013-garden-orchestra-special",
+    "title": "ガーデンオーケストラ スペシャルコンサート～愛と友情、勇気の大作戦～",
+    "franchise": "ファイナルファンタジー",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーVIII"
+    ],
+    "performers": [
+      "ガーデンオーケストラ",
+      "後藤正樹（指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2013-05-18",
+        "open": "12:30",
+        "start": "13:30",
+        "venue": "ティアラこうとう",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジーVIII"
+        ]
+      }
+    ],
+    "notes": "交響組曲「FINAL FANTASY VIII」を演奏。入場無料。",
+    "url": "http://gardenorchestra.com/",
     "updated_at": "2026-12-07"
   },
   {
@@ -4833,6 +5172,43 @@
       }
     ],
     "url": "https://www.t-f-b.org/concert/10years/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2013-makai-wars-live-ep1",
+    "title": "日本一ソフトウェア20周年記念ライブイベント「魔界ウォーズLive episode1 アサギの逆襲」",
+    "franchise": "複数作品",
+    "format": "歌唱",
+    "performers": [
+      "ULTRA-PRISM",
+      "川村万梨阿",
+      "佐藤天平 with MissKiss",
+      "茅原実里",
+      "三森すずこ",
+      "妖精帝國",
+      "新田恵海",
+      "久保ユリカ",
+      "徳井青空",
+      "楠田亜衣奈"
+    ],
+    "performances": [
+      {
+        "date": "2013-07-13",
+        "open": "14:00",
+        "start": "14:30",
+        "venue": "横浜BLITZ",
+        "prefecture": "神奈川県"
+      },
+      {
+        "date": "2013-07-13",
+        "open": "18:00",
+        "start": "18:30",
+        "venue": "横浜BLITZ",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "notes": "日本一ソフトウェアの20周年記念ライブ。",
+    "url": "http://nippon1.jp/20th/event/makai_wars_ep1/",
     "updated_at": "2026-12-07"
   },
   {
@@ -5135,6 +5511,31 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2013-nitro-super-sonic",
+    "title": "NITRO SUPER SONIC 2013",
+    "franchise": "複数作品",
+    "format": "歌唱",
+    "performances": [
+      {
+        "date": "2013-09-21",
+        "open": "16:00",
+        "start": "17:00",
+        "venue": "東京国際フォーラム ホールA",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2013-09-22",
+        "open": "16:00",
+        "start": "17:00",
+        "venue": "東京国際フォーラム ホールA",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "ニトロプラスの楽曲を映像と生演奏で振り返るライブ。",
+    "url": "http://www.nitroplus.co.jp/special/nss2013/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2013-ritter-der-musik-2nd",
     "title": "Ritter der Musik 第二回演奏会",
     "franchise": "ファイアーエムブレム",
@@ -5165,6 +5566,36 @@
       }
     ],
     "url": "https://rdmwebpage.sonnabakana.com/history.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2013-alcot-10th-live",
+    "title": "ALcot 10周年記念ライブ",
+    "franchise": "複数作品",
+    "format": "歌唱",
+    "performers": [
+      "片霧烈火",
+      "kaya",
+      "榊原ゆい",
+      "霜月はるか",
+      "民安ともえ",
+      "tohko",
+      "nao",
+      "葉月",
+      "真理絵",
+      "Rita"
+    ],
+    "performances": [
+      {
+        "date": "2013-09-28",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "東京キネマ倶楽部",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "美少女ゲームブランド「ALcot」の10周年記念ライブ。",
+    "url": "http://www.alcot.biz/page_ev/ev_liv/index.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -5308,6 +5739,36 @@
     ],
     "notes": "ゲーム音楽の合唱団による演奏会。",
     "url": "https://www.chorcrystalmana.net/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2013-game-music-dj-touzai-taikousen",
+    "title": "ゲームミュージックDJ東西対抗戦 2013 決定版",
+    "franchise": "複数作品",
+    "format": "DJ",
+    "performers": [
+      "HIGE",
+      "アツシオハラ",
+      "beli",
+      "L-eye",
+      "ARM",
+      "マスカット大統領",
+      "SIV",
+      "yusuke 3rd",
+      "Yanagi",
+      "うずめ"
+    ],
+    "performances": [
+      {
+        "date": "2013-12-14",
+        "open": "14:00",
+        "start": "14:00",
+        "venue": "MOGRA",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "東西のゲームミュージックDJが対決するDJイベント。",
+    "url": "http://club-mogra.jp/2013/12/14/1852/",
     "updated_at": "2026-12-07"
   },
   {
