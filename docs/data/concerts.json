@@ -5505,32 +5505,6 @@
     "updated_at": "2026-12-06"
   },
   {
-    "id": "2021-brass-exceed-tokyo-kumagaya",
-    "title": "GAME MUSIC on BRASS 〜冒険の世界へいざなう〜",
-    "franchise": "複数作品",
-    "format": "吹奏楽",
-    "series": [
-      "ドラゴンクエスト",
-      "ファイナルファンタジー シリーズ"
-    ],
-    "performers": [
-      "津堅直弘（指揮）",
-      "ブラスエクシードトウキョウ"
-    ],
-    "performances": [
-      {
-        "date": "2021-06-27",
-        "open": "14:00",
-        "start": "15:00",
-        "venue": "熊谷文化創造館さくらめいと 太陽のホール",
-        "prefecture": "埼玉県"
-      }
-    ],
-    "url": "https://www.2083.jp/concert/20210627gmbrass.html",
-    "notes": "「ドラゴンクエスト」ロト三部作や「ファイナルファンタジー」シリーズなどを演奏。",
-    "updated_at": "2026-12-06"
-  },
-  {
     "id": "2021-oswo-dq1-3-kochi",
     "title": "Osaka Shion Wind Orchestra ドラゴンクエストコンサート in 高知",
     "franchise": "ドラゴンクエスト",
@@ -6094,26 +6068,19 @@
       "アナザーエデン 時空を超える猫"
     ],
     "performers": [
-      "ホシノオトシモノ",
-      "園崎未恵",
-      "香里有佐",
-      "小寺可南子",
-      "MoeMi",
       "土屋俊輔（ゲスト）",
       "マリアム・アボンナサー（ゲスト）"
     ],
     "performances": [
       {
         "date": "2021-11-06",
-        "open": "15:15",
-        "start": "16:00",
         "venue": "和光市民文化センター サンアゼリア",
         "prefecture": "埼玉県"
       }
     ],
-    "url": "https://www.2083.jp/concert/20210809anothereden.html",
-    "notes": "ビクター主催のアナザーエデン コンサート第2弾。公式バンド「ホシノオトシモノ」とゲストシンガーによる公演。8月9日の予定から緊急事態宣言を受けて延期して開催。オンライン配信あり。",
-    "updated_at": "2026-12-06"
+    "url": "https://procyon-studio.co.jp/news/2021/0408_1.html",
+    "notes": "ビクター主催のアナザーエデン コンサート第2弾。8月9日の予定から延期して開催。",
+    "updated_at": "2026-12-07"
   },
   {
     "id": "2021-cityphil-dq1-3-koshigaya",
@@ -21358,11 +21325,18 @@
       "伊藤賢治 作品"
     ],
     "performers": [
-      "伊藤賢治",
-      "上倉紀行",
-      "森空青",
-      "坂田善也",
-      "池尻晴乃介"
+      "伊藤賢治（Key.）",
+      "上倉紀行（Key.&Gt.）",
+      "森空青（Gt.）",
+      "坂田善也（Gt.）",
+      "池尻晴乃介（Ba.）",
+      "岡島俊治（Dr.）",
+      "寺前甲（Gt.）",
+      "宮﨑大介（Gt.）",
+      "榎本敦（Ba.）",
+      "土屋玲子（Vn.）",
+      "MIZ（Vn.）",
+      "水谷美月（Vn.）"
     ],
     "performances": [
       {
@@ -21373,9 +21347,9 @@
         "prefecture": "埼玉県"
       }
     ],
-    "url": "https://www.2083.jp/concert/20260221itoken.html",
-    "notes": "作曲家・伊藤賢治の作曲家生活35周年記念ライブ。終演19:00予定（休憩含む約5時間）。主催：gentle echo。",
-    "updated_at": "2026-12-05"
+    "url": "https://www.sonic-city.or.jp/media/a1941",
+    "notes": "作曲家・伊藤賢治の作曲家生活35周年記念ライブ。主催：gentle echo。",
+    "updated_at": "2026-12-07"
   },
   {
     "id": "2026-njbp-live-17-orchestra-invasion",
@@ -21735,33 +21709,6 @@
       }
     ],
     "url": "https://www.t-f-b.org/concert/%e6%9d%b1%e4%ba%ac%e3%83%95%e3%82%a1%e3%83%b3%e3%82%bf%e3%82%b8%e3%83%83%e3%82%af%e3%83%96%e3%83%a9%e3%82%b9%e3%83%90%e3%83%b3%e3%83%89%e7%ac%ac12%e5%9b%9e%e6%bc%94%e5%a5%8f%e4%bc%9a/",
-    "updated_at": "2026-12-05"
-  },
-  {
-    "id": "2026-higashino-miki-beyond-orizzonte",
-    "title": "Beyond ORIZZONTE",
-    "franchise": "幻想水滸伝",
-    "format": "アンサンブル",
-    "series": [
-      "幻想水滸伝",
-      "幻想水滸伝II"
-    ],
-    "performers": [
-      "東野美紀",
-      "川村紀子"
-    ],
-    "performances": [
-      {
-        "date": "2026-03-04",
-        "open": "17:15",
-        "start": "18:00",
-        "venue": "YOSHUホール",
-        "prefecture": "大阪府"
-      }
-    ],
-    "url": "https://www.2083.jp/concert/20260304higashino.html",
-    "ticket_url": "https://eplus.jp/sf/detail/4478500001-P0030001",
-    "notes": "作曲家・東野美紀の企画・出演公演。主催：MUSICエンジン、協力：コナミデジタルエンタテインメント。",
     "updated_at": "2026-12-05"
   },
   {
@@ -23525,31 +23472,19 @@
       "聖剣伝説 ～ファイナルファンタジー外伝～"
     ],
     "performers": [
-      "伊藤賢治",
-      "森空青",
-      "池尻晴乃介",
-      "岡島俊治",
-      "土屋玲子",
-      "池田公洋",
-      "村田彩歌",
-      "村田春歌",
-      "村田優歌（MC）",
-      "菊田裕樹（SPトークゲスト）",
-      "村田琢（SPトークゲスト）"
+      "伊藤賢治"
     ],
     "performances": [
       {
         "date": "2026-07-12",
-        "open": "16:00",
-        "start": "17:00",
         "venue": "大手町三井ホール",
         "prefecture": "東京都"
       }
     ],
-    "url": "https://www.2083.jp/concert/20260712itoken.html",
+    "url": "https://x.com/itoken0705/status/2053763493149724805",
     "ticket_url": "https://teket.jp/13576/69130",
-    "notes": "伊藤賢治主催（gentle echo）、聖剣伝説35周年記念。終演19:30予定。",
-    "updated_at": "2026-12-05"
+    "notes": "伊藤賢治の主催による、聖剣伝説35周年記念のライブ。",
+    "updated_at": "2026-12-07"
   },
   {
     "id": "2026-another-eden-verses-from-the-astral-archive",
@@ -24796,12 +24731,6 @@
     "series": [
       "白猫プロジェクト NEW WORLD'S"
     ],
-    "performers": [
-      "志村健一（指揮）",
-      "東京日本橋交響楽団",
-      "山崎寛子（ヴォーカル）",
-      "井上紗和子（パイプオルガン）"
-    ],
     "performances": [
       {
         "date": "2026-09-26",
@@ -24811,10 +24740,10 @@
         "prefecture": "神奈川県"
       }
     ],
-    "url": "https://www.2083.jp/concert/20260926shironeko.html",
+    "url": "https://x.com/AimVil_MusicDiv/status/2031631790444880291",
     "ticket_url": "https://tiget.net/events/485958",
-    "notes": "主催・企画：株式会社アイムビレッジ（Game Symphony Japan）。",
-    "updated_at": "2026-12-05"
+    "notes": "主催：アイムビレッジ（Game Symphony Japan）。",
+    "updated_at": "2026-12-07"
   },
   {
     "id": "2026-yamakyo-dq1-3-niigata",
@@ -25419,23 +25348,16 @@
       "セガ作品"
     ],
     "performers": [
-      "光吉猛修",
-      "アオキサトシ",
-      "タカバタケ俊",
-      "鯉沼彰"
+      "光吉猛修"
     ],
     "performances": [
       {
         "date": "2026-11-15",
-        "open": "17:00",
-        "start": "18:00",
         "venue": "HeartLand",
         "prefecture": "愛知県"
       },
       {
         "date": "2026-11-23",
-        "open": "17:00",
-        "start": "18:00",
         "venue": "ROKA",
         "prefecture": "京都府"
       },
@@ -25447,10 +25369,10 @@
         "prefecture": "東京都"
       }
     ],
-    "url": "https://www.2083.jp/concert/20261115mitsuyoshi.html",
+    "url": "https://x.com/SEGASoundTeam/status/2078442156113752422",
     "ticket_url": "https://eplus.jp/sf/word/0000129209",
-    "notes": "セガ所属の作曲家・歌手、光吉猛修のライブツアー。東京公演は食事付き。",
-    "updated_at": "2026-12-05"
+    "notes": "セガ所属の作曲家・歌手、光吉猛修のライブツアー。",
+    "updated_at": "2026-12-07"
   },
   {
     "id": "2026-retroge-10",
