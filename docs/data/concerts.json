@@ -2530,6 +2530,40 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2009-nekketsu-koukou-ensemble-1",
+    "title": "熱血高校吹奏楽部 アンサンブルコンサートI",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "series": [
+      "グラディウス",
+      "悪魔城ドラキュラ",
+      "ソルスティス",
+      "ダウンタウン熱血行進曲 それゆけ大運動会",
+      "クロノ・トリガー",
+      "ドラゴンクエストIII"
+    ],
+    "performers": [
+      "熱血高校吹奏楽部",
+      "きらめき高校管弦楽団（ゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2009-03-21",
+        "open": "12:45",
+        "start": "13:15",
+        "venue": "彩の国さいたま芸術劇場 小ホール",
+        "prefecture": "埼玉県",
+        "works": [
+          "ドラゴンクエストIII"
+        ]
+      }
+    ],
+    "notes": "クラリネットアンサンブルによるゲーム音楽のコンサート。第二部はきらめき高校管弦楽団（金管・打楽器）のゲストステージ。",
+    "url": "http://neket.web.fc2.com/archive/concert_01.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2009-tokyo-fantastic-brass-3rd",
     "title": "東京ファンタジックブラスバンド 第3回演奏会",
     "franchise": "複数作品",
@@ -2980,6 +3014,63 @@
       }
     ],
     "url": "http://sugimania.com/concert/2010.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2010-nekketsu-koukou-ensemble-2",
+    "title": "熱血高校吹奏楽部 アンサンブルコンサートII",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "series": [
+      "沙羅曼蛇",
+      "熱血高校ドッジボール部",
+      "シムシティ",
+      "Sa・Ga2 秘宝伝説",
+      "ファイナルファンタジーV",
+      "ドラゴンクエストIV"
+    ],
+    "performers": [
+      "熱血高校吹奏楽部"
+    ],
+    "performances": [
+      {
+        "date": "2010-03-07",
+        "open": "12:30",
+        "start": "13:00",
+        "venue": "角筈区民ホール",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジーV",
+          "ドラゴンクエストIV"
+        ]
+      }
+    ],
+    "notes": "クラリネットアンサンブルによるゲーム音楽のコンサート。入場無料。",
+    "url": "http://neket.web.fc2.com/archive/concert_02.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2010-touhou-wind-1",
+    "title": "東方吹奏楽団 第1回 定期演奏会",
+    "franchise": "東方Project",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "東方Project"
+    ],
+    "performers": [
+      "東方吹奏楽団"
+    ],
+    "performances": [
+      {
+        "date": "2010-04-24",
+        "venue": "中目黒中小企業センター",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "東方Projectの楽曲を吹奏楽アレンジで演奏。",
+    "url": "https://touhousuisougaku.web.fc2.com/",
     "updated_at": "2026-12-07"
   },
   {
@@ -4210,6 +4301,33 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2011-nekketsu-koukou-ensemble-3",
+    "title": "熱血高校吹奏楽部 アンサンブルコンサートIII",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "series": [
+      "ドラゴンクエストV",
+      "双截龍"
+    ],
+    "performers": [
+      "熱血高校吹奏楽部"
+    ],
+    "performances": [
+      {
+        "date": "2011-10-09",
+        "venue": "牛込箪笥区民ホール",
+        "prefecture": "東京都",
+        "works": [
+          "ドラゴンクエストV"
+        ]
+      }
+    ],
+    "notes": "クラリネットアンサンブルによるゲーム音楽のコンサート。入場無料。",
+    "url": "http://neket.web.fc2.com/archive/concert_03.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2011-ritter-der-musik-1st",
     "title": "Ritter der Musik 第一回演奏会",
     "franchise": "ファイアーエムブレム",
@@ -4475,6 +4593,29 @@
     ],
     "notes": "入場無料。",
     "url": "https://ii-con.net/event.html?p=5",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2012-touhou-wind-2",
+    "title": "東方吹奏楽団 第2回 定期演奏会",
+    "franchise": "東方Project",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "東方Project"
+    ],
+    "performers": [
+      "東方吹奏楽団"
+    ],
+    "performances": [
+      {
+        "date": "2012-03-17",
+        "venue": "赤羽会館",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "東方Projectの楽曲を吹奏楽アレンジで演奏。",
+    "url": "https://touhousuisougaku.web.fc2.com/",
     "updated_at": "2026-12-07"
   },
   {
@@ -5636,6 +5777,29 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2013-touhou-wind-osaka-1",
+    "title": "東方吹奏楽団大阪支部 第1回定期演奏会",
+    "franchise": "東方Project",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "東方Project"
+    ],
+    "performers": [
+      "東方吹奏楽団大阪支部"
+    ],
+    "performances": [
+      {
+        "date": "2013-05-04",
+        "venue": "クレオ大阪東",
+        "prefecture": "大阪府"
+      }
+    ],
+    "notes": "東方Projectの楽曲を吹奏楽アレンジで演奏。",
+    "url": "https://tohowindorchestrainosaka.com/%E6%A5%BD%E5%9B%A3%E7%B4%B9%E4%BB%8B/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2013-century-so-dqiv",
     "title": "ドラゴンクエスト スペシャルコンサート 交響組曲「ドラゴンクエストⅣ」導かれし者たち",
     "franchise": "ドラゴンクエスト",
@@ -6243,6 +6407,29 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2013-touhou-wind-3",
+    "title": "東方吹奏楽団 第3回 定期演奏会",
+    "franchise": "東方Project",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "東方Project"
+    ],
+    "performers": [
+      "東方吹奏楽団"
+    ],
+    "performances": [
+      {
+        "date": "2013-10-12",
+        "venue": "江戸川区総合文化センター",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "東方Projectの楽曲を吹奏楽アレンジで演奏。",
+    "url": "https://touhousuisougaku.web.fc2.com/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2013-lewo-gaiden2",
     "title": "ラストエリクサーウィンドオーケストラ 外伝Ⅱ",
     "franchise": "複数作品",
@@ -6598,6 +6785,42 @@
     ],
     "notes": "入場無料。",
     "url": "https://ii-con.net/event.html?p=8",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2014-nekketsu-koukou-ensemble-4",
+    "title": "熱血高校吹奏楽部 アンサンブルコンサートIV",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "series": [
+      "悪魔城伝説",
+      "カエルの為に鐘は鳴る",
+      "風来のシレン",
+      "テトリス",
+      "がんばれゴエモン！からくり道中",
+      "熱血硬派くにおくん",
+      "スーパーマリオブラザーズ3",
+      "ウィザードリィ",
+      "ファイナルファンタジーIV"
+    ],
+    "performers": [
+      "熱血高校吹奏楽部"
+    ],
+    "performances": [
+      {
+        "date": "2014-03-02",
+        "open": "12:30",
+        "start": "13:00",
+        "venue": "角筈区民ホール",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジーIV"
+        ]
+      }
+    ],
+    "notes": "クラリネットアンサンブルによるゲーム音楽のコンサート。入場無料。",
+    "url": "http://neket.web.fc2.com/archive/concert_04.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -8602,6 +8825,29 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2015-touhou-wind-4",
+    "title": "東方吹奏楽団 第4回 定期演奏会",
+    "franchise": "東方Project",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "東方Project"
+    ],
+    "performers": [
+      "東方吹奏楽団"
+    ],
+    "performances": [
+      {
+        "date": "2015-05-30",
+        "venue": "タワーホール船堀",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "東方Projectの楽曲を吹奏楽アレンジで演奏。",
+    "url": "https://touhousuisougaku.web.fc2.com/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2015-game-musica-jake-vol5",
     "title": "Game Musica Jake 第五回ゲーム音楽演奏会",
     "franchise": "複数作品",
@@ -8645,6 +8891,49 @@
     ],
     "notes": "新日本BGMフィルの小編成によるサロンコンサート。編成はトリオダンシュ＆金管トリオ。",
     "url": "https://njbp.org/concert/plus07/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2015-touhou-wind-osaka-2",
+    "title": "東方吹奏楽団大阪支部 第2回定期演奏会",
+    "franchise": "東方Project",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "東方Project"
+    ],
+    "performers": [
+      "東方吹奏楽団大阪支部"
+    ],
+    "performances": [
+      {
+        "date": "2015-06-13",
+        "venue": "旭区民センター 小ホール",
+        "prefecture": "大阪府"
+      }
+    ],
+    "notes": "東方Projectの楽曲を吹奏楽アレンジで演奏。",
+    "url": "https://tohowindorchestrainosaka.com/%E6%A5%BD%E5%9B%A3%E7%B4%B9%E4%BB%8B/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2015-playing-hamauzu-3",
+    "title": "第3回プレイング浜渦演奏会 -Session Fan Night-",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "performers": [
+      "プレイング浜渦"
+    ],
+    "performances": [
+      {
+        "date": "2015-06-20",
+        "venue": "ソノリウム",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "作曲家・浜渦正志の楽曲を演奏するファン団体の演奏会。",
+    "url": "http://blog.livedoor.jp/playinghamauzu/archives/40839933.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -8852,6 +9141,41 @@
       }
     ],
     "url": "https://www.promax.co.jp/archives/event/20213420",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2015-nekketsu-koukou-ensemble-5",
+    "title": "熱血高校吹奏楽部 アンサンブルコンサートV",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "series": [
+      "カエルの為に鐘は鳴る",
+      "スーパーマリオワールド",
+      "ぷよぷよ",
+      "テトリス2+ボンブリス",
+      "ダウンタウンスペシャル くにおくんの時代劇だよ全員集合！",
+      "ファイナルファンタジーX",
+      "アクトレイザー"
+    ],
+    "performers": [
+      "熱血高校吹奏楽部",
+      "NES BAND（ゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2015-08-23",
+        "open": "12:30",
+        "start": "13:00",
+        "venue": "川崎市民プラザ",
+        "prefecture": "神奈川県",
+        "works": [
+          "ファイナルファンタジーX"
+        ]
+      }
+    ],
+    "notes": "クラリネットアンサンブルによるゲーム音楽のコンサート。ゲストはファミコン実機で演奏するNES BAND。入場無料（予約制）。",
+    "url": "http://neket.web.fc2.com/archive/concert.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -9176,6 +9500,35 @@
       }
     ],
     "url": "http://sugimania.com/concert/2015.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2015-playing-hamauzu-electrical-stage",
+    "title": "プレイング浜渦 -Electrical Stage-（エレ浜）",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーXIII",
+      "サガ フロンティア2",
+      "シグマハーモニクス"
+    ],
+    "performers": [
+      "プレイング浜渦"
+    ],
+    "performances": [
+      {
+        "date": "2015-11-21",
+        "start": "14:00",
+        "venue": "中野HeavySick ZERO",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジーXIII"
+        ]
+      }
+    ],
+    "notes": "作曲家・浜渦正志の楽曲を、ファンのバンドや奏者が演奏するライブ。IMERUATの曲も演奏する。",
+    "url": "http://blog.livedoor.jp/playinghamauzu/archives/45733569.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -10284,6 +10637,29 @@
       }
     ],
     "url": "https://www.lapisdream.org/?page_id=1173",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-touhou-wind-osaka-3",
+    "title": "東方吹奏楽団大阪支部 第3回定期演奏会",
+    "franchise": "東方Project",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "東方Project"
+    ],
+    "performers": [
+      "東方吹奏楽団大阪支部"
+    ],
+    "performances": [
+      {
+        "date": "2016-06-05",
+        "venue": "旭区民センター 大ホール",
+        "prefecture": "大阪府"
+      }
+    ],
+    "notes": "東方Projectの楽曲を吹奏楽アレンジで演奏。",
+    "url": "https://tohowindorchestrainosaka.com/%E6%A5%BD%E5%9B%A3%E7%B4%B9%E4%BB%8B/",
     "updated_at": "2026-12-07"
   },
   {
@@ -11659,6 +12035,29 @@
     ],
     "notes": "「世界樹の迷宮」シリーズの楽曲だけによるバンドライブ。",
     "url": "http://www.2083.jp/sqlive2016/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-touhou-wind-5",
+    "title": "東方吹奏楽団 第5回 定期演奏会",
+    "franchise": "東方Project",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "東方Project"
+    ],
+    "performers": [
+      "東方吹奏楽団"
+    ],
+    "performances": [
+      {
+        "date": "2016-11-23",
+        "venue": "いちょうホール（八王子市芸術文化会館）",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "東方Projectの楽曲を吹奏楽アレンジで演奏。",
+    "url": "https://touhousuisougaku.web.fc2.com/",
     "updated_at": "2026-12-07"
   },
   {
@@ -13156,6 +13555,29 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2017-touhou-wind-osaka-4",
+    "title": "東方吹奏楽団大阪支部 第4回定期演奏会",
+    "franchise": "東方Project",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "東方Project"
+    ],
+    "performers": [
+      "東方吹奏楽団大阪支部"
+    ],
+    "performances": [
+      {
+        "date": "2017-06-11",
+        "venue": "旭区民センター 大ホール",
+        "prefecture": "大阪府"
+      }
+    ],
+    "notes": "東方Projectの楽曲を吹奏楽アレンジで演奏。",
+    "url": "https://tohowindorchestrainosaka.com/%E6%A5%BD%E5%9B%A3%E7%B4%B9%E4%BB%8B/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2017-dengeki-game-music-live-shoka",
     "title": "電撃ゲームミュージックライブ ～初夏の陣～",
     "franchise": "複数作品",
@@ -13752,6 +14174,30 @@
     ],
     "notes": "Key の音楽レーベル「Key Sounds Label」のライブイベント。",
     "url": "http://key.visualarts.gr.jp/event/ksl_release_party_2017/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-nekketsu-koukou-live-bonappetit",
+    "title": "熱血高校吹奏楽部 Live in Bonappetit 2017",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "performers": [
+      "熱血高校吹奏楽部",
+      "国本剛章（ゲスト）",
+      "FCB有志（ゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2017-09-03",
+        "open": "19:00",
+        "start": "19:30",
+        "venue": "中延ボナペティ",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "ライブハウスでのゲーム音楽ライブ。",
+    "url": "http://neket.web.fc2.com/concert/bonappetit/",
     "updated_at": "2026-12-07"
   },
   {
@@ -16682,6 +17128,29 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2018-touhou-wind-6",
+    "title": "東方吹奏楽団 第6回 定期演奏会",
+    "franchise": "東方Project",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "東方Project"
+    ],
+    "performers": [
+      "東方吹奏楽団"
+    ],
+    "performances": [
+      {
+        "date": "2018-09-22",
+        "venue": "浦安市民文化会館 大ホール",
+        "prefecture": "千葉県"
+      }
+    ],
+    "notes": "東方Projectの楽曲を吹奏楽アレンジで演奏。",
+    "url": "https://touhousuisougaku.web.fc2.com/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2018-cityphil-dqxi-0923",
     "title": "和光市民文化センター サンアゼリア 開館25周年記念事業 東京シティ・フィルのドラゴンクエスト 交響組曲「ドラゴンクエストXI」過ぎ去りし時を求めて",
     "franchise": "ドラゴンクエスト",
@@ -17232,6 +17701,29 @@
       }
     ],
     "url": "http://sugimania.com/concert/2018.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-touhou-wind-osaka-5",
+    "title": "東方吹奏楽団大阪支部 第5回定期演奏会",
+    "franchise": "東方Project",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "東方Project"
+    ],
+    "performers": [
+      "東方吹奏楽団大阪支部"
+    ],
+    "performances": [
+      {
+        "date": "2018-11-25",
+        "venue": "クレオ大阪南館 ホール",
+        "prefecture": "大阪府"
+      }
+    ],
+    "notes": "東方Projectの楽曲を吹奏楽アレンジで演奏。",
+    "url": "https://tohowindorchestrainosaka.com/%E6%A5%BD%E5%9B%A3%E7%B4%B9%E4%BB%8B/",
     "updated_at": "2026-12-07"
   },
   {
@@ -18646,6 +19138,40 @@
     ],
     "url": "http://sugimania.com/concert/2019.html",
     "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2019-famikoto-mohan-ensoukai",
+    "title": "ファミ箏の模範演奏会",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "series": [
+      "ポケットモンスター 赤・緑",
+      "モンスターハンタークロス",
+      "大神"
+    ],
+    "performers": [
+      "ファミ箏"
+    ],
+    "performances": [
+      {
+        "date": "2019-05-01",
+        "open": "13:00",
+        "start": "13:30",
+        "venue": "亀戸文化センター カメリアホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2019-05-01",
+        "open": "17:30",
+        "start": "18:00",
+        "venue": "亀戸文化センター カメリアホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "邦楽器の奏者によるゲーム音楽ユニット「ファミ箏」の演奏会。ゲーム音楽のほか、箏曲やアニメ・ポップスの曲も演奏する。",
+    "url": "https://okimasa.sakura.ne.jp/famikoto/2019/03/02/post-21/",
+    "updated_at": "2026-12-07"
   },
   {
     "id": "2019-jagmo-touhou-7",
@@ -20468,6 +20994,29 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2019-touhou-wind-osaka-6",
+    "title": "東方吹奏楽団大阪支部 第6回定期演奏会",
+    "franchise": "東方Project",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "東方Project"
+    ],
+    "performers": [
+      "東方吹奏楽団大阪支部"
+    ],
+    "performances": [
+      {
+        "date": "2019-11-24",
+        "venue": "住吉区民センター 小ホール",
+        "prefecture": "大阪府"
+      }
+    ],
+    "notes": "東方Projectの楽曲を吹奏楽アレンジで演奏。",
+    "url": "https://tohowindorchestrainosaka.com/%E6%A5%BD%E5%9B%A3%E7%B4%B9%E4%BB%8B/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2019-newgame-plus-1st",
     "title": "吹奏楽団NewGame+ 第1回演奏会",
     "franchise": "複数作品",
@@ -22199,6 +22748,29 @@
     "url": "https://www.resonage.co.jp/jagmo-works/chamber-orchestra-of-suikoden",
     "notes": "弦楽合奏とピアノの室内楽編成による「幻想水滸伝」シリーズのコンサート。指揮者なしで演奏。",
     "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2020-touhou-wind-7",
+    "title": "東方吹奏楽団 第7回 定期演奏会",
+    "franchise": "東方Project",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "東方Project"
+    ],
+    "performers": [
+      "東方吹奏楽団"
+    ],
+    "performances": [
+      {
+        "date": "2020-12-05",
+        "venue": "ウェスタ川越 大ホール",
+        "prefecture": "埼玉県"
+      }
+    ],
+    "notes": "東方Projectの楽曲を吹奏楽アレンジで演奏。",
+    "url": "https://touhousuisougaku.web.fc2.com/",
+    "updated_at": "2026-12-07"
   },
   {
     "id": "2020-yamakyo-dq1-3-koriyama",
@@ -24277,6 +24849,29 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2022-touhou-wind-osaka-7",
+    "title": "東方吹奏楽団大阪支部 第7回定期演奏会",
+    "franchise": "東方Project",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "東方Project"
+    ],
+    "performers": [
+      "東方吹奏楽団大阪支部"
+    ],
+    "performances": [
+      {
+        "date": "2022-01-30",
+        "venue": "東成区民センター 大ホール",
+        "prefecture": "大阪府"
+      }
+    ],
+    "notes": "東方Projectの楽曲を吹奏楽アレンジで演奏。",
+    "url": "https://tohowindorchestrainosaka.com/%E6%A5%BD%E5%9B%A3%E7%B4%B9%E4%BB%8B/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2022-cityphil-dq1-2-shinjuku",
     "title": "東京シティ・フィルのドラゴンクエスト 交響組曲「ドラゴンクエストⅠ」、交響組曲「ドラゴンクエストⅡ」悪霊の神々",
     "franchise": "ドラゴンクエスト",
@@ -24620,7 +25215,6 @@
     "title": "ファミ箏10周年記念演奏会",
     "franchise": "複数作品",
     "format": "アンサンブル",
-    "amateur": true,
     "performers": [
       "ファミ箏"
     ],
@@ -26154,6 +26748,29 @@
     "url": "https://genshin-symphony.com/",
     "notes": "「原神」の楽曲を、モンド・璃月・稲妻など地域ごとの構成で演奏するオーケストラコンサート。",
     "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2022-touhou-wind-8",
+    "title": "東方吹奏楽団 第8回 演奏会",
+    "franchise": "東方Project",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "東方Project"
+    ],
+    "performers": [
+      "東方吹奏楽団"
+    ],
+    "performances": [
+      {
+        "date": "2022-12-10",
+        "venue": "ウェスタ川越 大ホール",
+        "prefecture": "埼玉県"
+      }
+    ],
+    "notes": "東方Projectの楽曲を吹奏楽アレンジで演奏。",
+    "url": "https://touhousuisougaku.web.fc2.com/",
+    "updated_at": "2026-12-07"
   },
   {
     "id": "2022-lapis-dream-11th",
@@ -36841,12 +37458,11 @@
     "performances": [
       {
         "date": "2025-11-02",
-        "start": "13:30",
         "venue": "クレオ大阪中央",
         "prefecture": "大阪府"
       }
     ],
-    "url": "https://www.kansai-sui-kourosya.com/2025/05/15/%E6%9D%B1%E6%96%B9%E5%90%B9%E5%A5%8F%E6%A5%BD%E5%9B%A3%E5%A4%A7%E9%98%AA%E6%94%AF%E9%83%A8%E7%AC%AC10%E5%9B%9E%E5%AE%9A%E6%9C%9F%E6%BC%94%E5%A5%8F%E4%BC%9A/",
+    "url": "https://tohowindorchestrainosaka.com/%E6%A5%BD%E5%9B%A3%E7%B4%B9%E4%BB%8B/",
     "notes": "東方Projectの楽曲を吹奏楽アレンジで演奏。序曲「欲望の号砲」、「幻想六景～Visionary landscapes over the viewfinder～」ほか。入場無料。",
     "updated_at": "2026-12-06"
   },
@@ -41223,7 +41839,6 @@
     "title": "ファミ箏 第5回演奏会",
     "franchise": "複数作品",
     "format": "アンサンブル",
-    "amateur": true,
     "series": [
       "天穂のサクナヒメ",
       "不思議のダンジョン 風来のシレン6 とぐろ島探検録",
@@ -44672,6 +45287,29 @@
     "url": "https://pjsekai.sega.jp/sekaisymphony/index.html",
     "notes": "プロセカ楽曲のオーケストラ＋バンド公演。出演者は変更の場合あり。",
     "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2027-touhou-wind-osaka-11",
+    "title": "東方吹奏楽団大阪支部 第11回定期演奏会",
+    "franchise": "東方Project",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "東方Project"
+    ],
+    "performers": [
+      "東方吹奏楽団大阪支部"
+    ],
+    "performances": [
+      {
+        "date": "2027-05-02",
+        "venue": "大阪市立東成区民センター 大ホール",
+        "prefecture": "大阪府"
+      }
+    ],
+    "notes": "東方Projectの楽曲を吹奏楽アレンジで演奏。入場無料（電子チケット）。",
+    "url": "https://tohowindorchestrainosaka.com/",
+    "updated_at": "2026-12-07"
   },
   {
     "id": "2027-radical-light-gamers-4th",
