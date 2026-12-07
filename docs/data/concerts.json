@@ -7932,6 +7932,39 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2016-jagmo-christmas",
+    "title": "JAGMOクリスマス公演『英雄達の譚詩曲 -聖なる交響楽団-』",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "series": [
+      "大神",
+      "MOTHER",
+      "ICO",
+      "ワンダと巨像",
+      "アトリエ シリーズ",
+      "俺の屍を越えてゆけ2",
+      "サクラ大戦"
+    ],
+    "performers": [
+      "JAGMO"
+    ],
+    "performances": [
+      {
+        "date": "2016-12-24",
+        "venue": "めぐろパーシモンホール 大ホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2016-12-25",
+        "venue": "めぐろパーシモンホール 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "オーケストラと和楽器による演奏会。",
+    "url": "https://x.com/jagjagmo/status/793266769418858497",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2017-lewo-10th-anniversary",
     "title": "ラストエリクサーウィンドオーケストラ 10周年記念演奏会 〜仲間たちと共に〜",
     "franchise": "複数作品",
@@ -8232,6 +8265,29 @@
     ],
     "url": "http://sugimania.com/concert/2017.html",
     "notes": "すぎやまこういち作曲・真島俊夫編曲の吹奏楽版を演奏。公演によって演目が異なる。",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-jagmo-march",
+    "title": "JAGMO 2017年3月公演",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "performers": [
+      "JAGMO"
+    ],
+    "performances": [
+      {
+        "date": "2017-03-24",
+        "venue": "文京シビックホール 大ホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2017-03-25",
+        "venue": "文京シビックホール 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://x.com/jagjagmo/status/813591115307749377",
     "updated_at": "2026-12-07"
   },
   {
@@ -8566,7 +8622,7 @@
       }
     ],
     "notes": "昼夜2回公演。",
-    "url": "https://x.com/jagjagmo/status/813591634105335808",
+    "url": "https://x.com/jagjagmo/status/813591115307749377",
     "updated_at": "2026-12-07"
   },
   {
