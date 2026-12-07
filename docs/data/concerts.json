@@ -1954,6 +1954,26 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2008-ii-con-recital",
+    "title": "II魂 発表会2008",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "performers": [
+      "II魂"
+    ],
+    "performances": [
+      {
+        "date": "2008-03-02",
+        "venue": "中原市民館",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "notes": "入場無料。",
+    "url": "https://ii-con.net/event.html?p=1",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2008-kyushu-so-dqvii",
     "title": "特別協賛（株）レベルファイブ 九響スペシャル ～ドラゴンクエストの世界～ ファミリークラシックコンサート in 福岡",
     "franchise": "ドラゴンクエスト",
@@ -2285,6 +2305,26 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2009-ii-con-recital",
+    "title": "II魂 発表会2009",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "performers": [
+      "II魂"
+    ],
+    "performances": [
+      {
+        "date": "2009-02-22",
+        "venue": "大田区民プラザ 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "入場無料。",
+    "url": "https://ii-con.net/event.html?p=2",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2009-cosmosky-2nd",
     "title": "コスモスカイオーケストラ 第2回定期演奏会",
     "franchise": "複数作品",
@@ -2602,6 +2642,26 @@
       }
     ],
     "url": "http://sugimania.com/concert/2010.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2010-ii-con-recital",
+    "title": "II魂 発表会2010",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "performers": [
+      "II魂"
+    ],
+    "performances": [
+      {
+        "date": "2010-02-28",
+        "venue": "大田区民プラザ 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "入場無料。",
+    "url": "https://ii-con.net/event.html?p=3",
     "updated_at": "2026-12-07"
   },
   {
@@ -3045,6 +3105,26 @@
       }
     ],
     "url": "http://sugimania.com/concert/2011.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2011-ii-con-recital",
+    "title": "II魂 発表会2011",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "performers": [
+      "II魂"
+    ],
+    "performances": [
+      {
+        "date": "2011-02-13",
+        "venue": "大田区民プラザ 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "入場無料。",
+    "url": "https://ii-con.net/event.html?p=4",
     "updated_at": "2026-12-07"
   },
   {
@@ -3796,6 +3876,26 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2012-ii-con-recital",
+    "title": "II魂 発表会2012",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "performers": [
+      "II魂"
+    ],
+    "performances": [
+      {
+        "date": "2012-03-11",
+        "venue": "大田区民プラザ 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "入場無料。",
+    "url": "https://ii-con.net/event.html?p=5",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2012-tokyo-fantastic-brass-5th",
     "title": "東京ファンタジックブラスバンド 第5回演奏会",
     "franchise": "複数作品",
@@ -4507,6 +4607,26 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2013-ii-con-recycle-concert",
+    "title": "II魂 リサイクル演奏会",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "performers": [
+      "II魂"
+    ],
+    "performances": [
+      {
+        "date": "2013-01-20",
+        "venue": "サンピアンかわさき 大ホール",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "notes": "入場無料。",
+    "url": "https://ii-con.net/event.html?p=6",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2013-one-night-rebirth",
     "title": "One Night Re:Birth",
     "franchise": "サガ",
@@ -4588,6 +4708,26 @@
       }
     ],
     "url": "http://sugimania.com/concert/2013.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2013-ii-con-recital",
+    "title": "II魂 発表会2013",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "performers": [
+      "II魂"
+    ],
+    "performances": [
+      {
+        "date": "2013-04-21",
+        "venue": "中原市民館 大ホール",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "notes": "入場無料。",
+    "url": "https://ii-con.net/event.html?p=7",
     "updated_at": "2026-12-07"
   },
   {
@@ -4868,6 +5008,49 @@
       }
     ],
     "url": "http://sugimania.com/concert/2013.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2013-press-start",
+    "title": "PRESS START 2013",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "series": [
+      "スーパーマリオブラザーズ",
+      "星のカービィ",
+      "ゼノギアス",
+      "大神",
+      "聖剣伝説 レジェンド オブ マナ",
+      "バテン・カイトス 終わらない翼と失われた海",
+      "MOTHER",
+      "ワイルドアームズ",
+      "ワイルドアームズ セカンドイグニッション",
+      "リズム天国",
+      "ニーア ゲシュタルト/レプリカント",
+      "クロノ・トリガー",
+      "クロノ・クロス",
+      "ゼノブレイド",
+      "ファイナルファンタジーX",
+      "モンスターハンター"
+    ],
+    "performers": [
+      "竹本泰蔵（指揮）",
+      "東京フィルハーモニー交響楽団"
+    ],
+    "performances": [
+      {
+        "date": "2013-08-30",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "東京芸術劇場 コンサートホール",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジーX"
+        ]
+      }
+    ],
+    "notes": "ゲーム音楽のオーケストラコンサート「PRESS START」の2013年公演。演奏曲は公式サイトの「2013年」のページに掲載。",
+    "url": "http://www.famitsu.com/sp/pressstart/outline.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -5262,6 +5445,26 @@
     ],
     "notes": "アニメのステージとゲームのステージの2部構成。",
     "url": "http://anotherworldfantasia.web.fc2.com/eventpast1.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2014-ii-con-recital",
+    "title": "II魂 発表会2014",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "performers": [
+      "II魂"
+    ],
+    "performances": [
+      {
+        "date": "2014-02-23",
+        "venue": "大田区民プラザ 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "入場無料。",
+    "url": "https://ii-con.net/event.html?p=8",
     "updated_at": "2026-12-07"
   },
   {
@@ -5992,6 +6195,36 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2015-vitamin-premium-orchestra",
+    "title": "Vitaminシリーズプレミアムオーケストラ2015",
+    "franchise": "Vitamin",
+    "format": "オーケストラ",
+    "series": [
+      "VitaminX",
+      "VitaminZ",
+      "VitaminR"
+    ],
+    "performances": [
+      {
+        "date": "2015-01-10",
+        "open": "13:30",
+        "start": "14:30",
+        "venue": "府中の森芸術劇場 どりーむホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2015-01-10",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "府中の森芸術劇場 どりーむホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "「Vitamin」シリーズの主題歌やゲームBGMをオーケストラで演奏するコンサート。朗読劇つき（声の出演は音声のみ）。",
+    "url": "http://www.d3p.co.jp/otome/event/file/v_orche2/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2015-distant-worlds-the-journey-of-100",
     "title": "Distant Worlds: music from FINAL FANTASY THE JOURNEY OF 100",
     "franchise": "ファイナルファンタジー",
@@ -6207,6 +6440,26 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2015-ii-con-recital",
+    "title": "II魂 発表会2015",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "performers": [
+      "II魂"
+    ],
+    "performances": [
+      {
+        "date": "2015-02-22",
+        "venue": "大田区民プラザ 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "入場無料。",
+    "url": "https://ii-con.net/event.html?p=9",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2015-tmbq-dqx",
     "title": "第4回 東京メトロポリタン・ブラス・クインテット 京都公演 ～バッハからドラゴンクエスト&ザ・タイガースまで～ TMBQ×すぎやまこういち",
     "franchise": "ドラゴンクエスト",
@@ -6357,6 +6610,62 @@
     ],
     "notes": "新日本BGMフィルの小編成によるサロンコンサート。編成は弦楽四重奏。",
     "url": "https://njbp.org/concert/plus05/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2015-hiro-30th-anniversary-party",
+    "title": "Hiro 30th Anniversary Album 発売記念パーティ",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "Hiro",
+      "紅い流星",
+      "Hirokazu Tanaka",
+      "Omodaka",
+      "土屋昇平"
+    ],
+    "performances": [
+      {
+        "date": "2015-03-27",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "STAR PINE'S CAFE",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "セガのコンポーザーHiroの入社30周年記念アルバムの発売記念イベント。アレンジャーによる演奏ライブとトーク。",
+    "url": "http://www.wave-master.com/ent/Hiro30th/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2015-lien-music-live-iris",
+    "title": "LieN－リアン－ MUSIC LIVE 2015 Iris",
+    "franchise": "複数作品",
+    "format": "歌唱",
+    "series": [
+      ".hack"
+    ],
+    "performers": [
+      "LieN"
+    ],
+    "performances": [
+      {
+        "date": "2015-04-25",
+        "open": "14:30",
+        "start": "15:30",
+        "venue": "マウントレーニアホール渋谷 プレジャープレジャー",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2015-04-25",
+        "open": "17:30",
+        "start": "18:30",
+        "venue": "マウントレーニアホール渋谷 プレジャープレジャー",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "サイバーコネクトツーの音楽ユニット「LieN」のライブ。昼の部「Iris -ヒカリ-」と夜の部「Iris -シズク-」で演奏曲が一部異なる。",
+    "url": "http://www.cc2.co.jp/lien/iris/",
     "updated_at": "2026-12-07"
   },
   {
@@ -6903,6 +7212,27 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2015-traveling-august",
+    "title": "トラベリング・オーガスト2015 オーケストラ・コンサート",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "performances": [
+      {
+        "date": "2015-08-22",
+        "venue": "東京オペラシティ コンサートホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2015-08-23",
+        "venue": "東京オペラシティ コンサートホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "美少女ゲームブランド「オーガスト」の楽曲のオーケストラ・コンサート。",
+    "url": "http://www.side-connection.com/august-concert2015/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2015-little-jack-12th",
     "title": "リトルジャックオーケストラ 第12回定期演奏会",
     "franchise": "複数作品",
@@ -6991,6 +7321,30 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2015-azuki-button-live-halogen-laser",
+    "title": "アズキボタンライヴ 真夏の夜のハロゲンレーザー",
+    "franchise": "ライブアライブ",
+    "format": "バンド",
+    "series": [
+      "ライブ・ア・ライブ"
+    ],
+    "performers": [
+      "アズキボタン"
+    ],
+    "performances": [
+      {
+        "date": "2015-08-30",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "中目黒トライ",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "ゲーム音楽バンド「アズキボタン」のライブ。「ライブ・ア・ライブ」の楽曲のみを演奏。",
+    "url": "http://ameblo.jp/azukibutton/entry-12065960127.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2015-tmso-dqiv",
     "title": "東京都交響楽団 ドラゴンクエストの世界 交響組曲「ドラゴンクエストⅣ」導かれし者たち",
     "franchise": "ドラゴンクエスト",
@@ -7015,6 +7369,32 @@
       }
     ],
     "url": "http://sugimania.com/concert/2015.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2015-super-mario-30sai",
+    "title": "スーパーマリオ30祭",
+    "franchise": "スーパーマリオ",
+    "format": "バンド",
+    "series": [
+      "スーパーマリオブラザーズ"
+    ],
+    "performers": [
+      "CLACHIP",
+      "サカモト教授",
+      "Bose（スチャダラパー）",
+      "YMCK",
+      "REATMO"
+    ],
+    "performances": [
+      {
+        "date": "2015-09-13",
+        "venue": "duo MUSIC EXCHANGE",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "「スーパーマリオブラザーズ」発売30周年の日に、マリオにちなんだ楽曲の演奏やパフォーマンスを行うイベント。",
+    "url": "http://what.tokyo/mario30sai/",
     "updated_at": "2026-12-07"
   },
   {
@@ -7244,6 +7624,27 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2015-blind-spot-live-shibuya",
+    "title": "Blind Spot Live",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "Blind Spot"
+    ],
+    "performances": [
+      {
+        "date": "2015-11-28",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "渋谷K2RUIDO",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "ゲーム音楽バンド「Blind Spot」のライブ。",
+    "url": "https://x.com/Blindspot_INFO/status/638322829293826048",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2015-njbp-live-3-mitsuda-a-la-carte",
     "title": "NJBP Live! #3 Day1 光田康典 à la carte",
     "franchise": "複数作品",
@@ -7326,6 +7727,33 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2015-game-music-dj-touzai-taikousen",
+    "title": "ゲームミュージックDJ東西対抗戦2015",
+    "franchise": "複数作品",
+    "format": "DJ",
+    "performers": [
+      "DJ フクタケ",
+      "DJ KIMO",
+      "ak.",
+      "TAE",
+      "Xanadujin",
+      "Hayabusa",
+      "G☆E"
+    ],
+    "performances": [
+      {
+        "date": "2015-12-06",
+        "open": "14:00",
+        "start": "14:00",
+        "venue": "MOGRA",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "東西のゲームミュージックDJが対決するDJイベント。",
+    "url": "http://club-mogra.jp/2015/12/06/2510/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2015-tales-of-20th-orchestra-concert",
     "title": "20th Anniversary テイルズ オブ オーケストラ コンサート",
     "franchise": "テイルズ オブ",
@@ -7346,6 +7774,27 @@
       }
     ],
     "url": "https://www.promax.co.jp/archives/event/20214017",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2015-azuki-button-acoustic-live",
+    "title": "アズキボタンのアコースティックライヴ 〜師走にアコースティックなゲームミュージック〜",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "アズキボタン"
+    ],
+    "performances": [
+      {
+        "date": "2015-12-13",
+        "open": "12:00",
+        "start": "12:30",
+        "venue": "国立ケルティックムーン",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "ゲーム音楽バンド「アズキボタン」のアコースティックライブ。15:30と19:00の回も追加で行われた。",
+    "url": "https://tiget.net/events/2559",
     "updated_at": "2026-12-07"
   },
   {
@@ -7792,6 +8241,28 @@
     ],
     "notes": "「三國志」シリーズ初のフルオーケストラコンサート。",
     "url": "http://www.gamecity.ne.jp/sangokushi30th/event_concert.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-ii-con-recital",
+    "title": "II魂 発表会2016",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "performers": [
+      "II魂"
+    ],
+    "performances": [
+      {
+        "date": "2016-04-17",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "中原市民館 大ホール",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "notes": "入場無料。",
+    "url": "https://ii-con.net/event.html?p=10",
     "updated_at": "2026-12-07"
   },
   {
@@ -9789,6 +10260,28 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2016-ii-con-recycle-concert",
+    "title": "II魂 リサイクル演奏会2",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "performers": [
+      "II魂"
+    ],
+    "performances": [
+      {
+        "date": "2016-12-24",
+        "open": "14:00",
+        "start": "14:30",
+        "venue": "サンピアンかわさき 大ホール",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "notes": "入場無料。",
+    "url": "https://ii-con.net/event.html?p=11",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2016-jagmo-christmas",
     "title": "JAGMOクリスマス公演『英雄達の譚詩曲 -聖なる交響楽団-』",
     "franchise": "複数作品",
@@ -10351,6 +10844,28 @@
     ],
     "notes": "新日本BGMフィルの小編成によるサロンコンサート。編成は金管四重奏＋コントラバス。",
     "url": "https://njbp.org/concert/plus20/",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-ii-con-recital",
+    "title": "II魂 発表会2017",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "performers": [
+      "II魂"
+    ],
+    "performances": [
+      {
+        "date": "2017-03-20",
+        "open": "14:00",
+        "start": "14:30",
+        "venue": "多摩市民館 大ホール",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "notes": "入場無料。",
+    "url": "https://ii-con.net/event.html?p=12",
     "updated_at": "2026-12-07"
   },
   {
@@ -13446,6 +13961,28 @@
       }
     ],
     "url": "http://sugimania.com/concert/2018.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-ii-con-recital",
+    "title": "II魂 発表会2018",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "performers": [
+      "II魂"
+    ],
+    "performances": [
+      {
+        "date": "2018-04-30",
+        "open": "14:30",
+        "start": "15:00",
+        "venue": "多摩市民館 大ホール",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "notes": "入場無料。",
+    "url": "https://ii-con.net/event.html?p=13",
     "updated_at": "2026-12-07"
   },
   {
