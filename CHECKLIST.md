@@ -4,7 +4,7 @@
 
 - 終了した公演も集計に使う記録なので、日付・会場・作品・中止かどうかに関わる項目は載せます。開場・開演時刻だけの確認は載せません。
 - 括弧内は `docs/data/concerts.json` の `id` です。
-- 最終更新：2026-12-06
+- 最終更新：2026-12-07
 
 ## teket が再開したら（12月下旬の見込み）
 
@@ -14,7 +14,6 @@
 - [ ] つちのこソイレント合奏団（2027/2/7）：整理券の配布方法。12/15 に延期予定と告知されている（`2027-tsuchinoko-soylent-xenogears`）
 - [ ] 新たまねぎ弦楽合奏団 第1回（2024/2/18）：日付と曲目（MOTHER、俺の屍を越えてゆけ、サガフロンティア）は公式Blueskyで確認済み。会場は teket のページ（teket.jp/8523/29432）で確認して掲載する
 - [ ] 吹奏楽団NewGame+（2027/5/23）：時刻とチケット（`2027-newgame-plus-re-concert`）
-- [ ] KENJI ITO Piano Style ツアー 山口公演（2025/10/12）：日付・会場は teket のページで確認した内容が検索結果の抜粋だけ。ページを開いて確認する（`2025-kenji-ito-piano-style-tour`）
 - [ ] 2022年の公演で、日付・会場が teket のページにしか載っていないもの（提供されたリストより。未掲載）：東方シンフォニックウィンドアンサンブル（5/21、所沢市民文化センター ミューズ）、Game Addict's Music Ensemble RE Concert2（7/23、習志野文化ホール）、彩ノ音コンサート vol.2（8/16）、フィルハーモニア・アンサンブル・アトラース 第4回（11/6、博多市民センター）、東方吹奏樂団 第八回（12/10、ウェスタ川越）、ラピスドリームオーケストラ 第11回（12/11、枚方）。会場名は参考情報で、teket で確認してから追加する
   - ラピスドリームオーケストラ 第11回（2022/12/11）は、公式サイトの楽団紹介ページ（lapisdream.org/?page_id=1173）に日付・会場がある。teket を待たずに追加できる
 - [ ] 2021年の公演で、日付・会場が teket のページと削除済みの告知にしか見当たらないもの（未掲載）：テンプルナイツ交響楽団 3rd stage（7/4、所沢市民文化センター ミューズ、『ベイグラントストーリー』。teket.jp/1204/4546）、Sinfonia Band Untitled Concert（8/14、京都コンサートホール 大ホール。teket.jp/503/1521。告知ポストは削除済み）。会場名はまとめnote（ゲーム音楽の足跡）の記載
@@ -64,11 +63,19 @@
 - [ ] 2019年の公演で、`url` のページをこの環境から直接開けず、検索ツールの要約で確認したもの。ブラウザでページを開いて確かめる
   - 幻想水滸伝 × JAGMO Orchestra Concert Tour（7/15・8/10・9/15）：日付・会場・時刻。gamer.ne.jp が403（`2019-genso-suikoden-jagmo-tour`）
   - BRASS EXCEED TOKYO 吹奏楽で奏でるゲーム音楽 in 越谷（11/3）：日付・会場・時刻・曲目。ローチケのページに接続できない（`2019-brass-exceed-tokyo-koshigaya`）
-  - Symphonic Memories - music from SQUARE ENIX（12/14）：開場・開演時刻（昼夜2回）。`url` の記事には日付・会場しかなく、時刻はローチケの要約による（`2019-symphonic-memories-square-enix`）
-  - KINGDOM HEARTS Orchestra -World of Tres- 東京公演（4/27・28）：会場の「ホールA」。`url` の記事には「東京国際フォーラム」とだけある。4/27 は2回公演とのリストの記載も未確認（`2019-kingdom-hearts-orchestra-world-of-tres`）
 - [ ] NHK音楽祭2022 特別公演（2022/10/19）：ドラゴンクエストの曲目（どのナンバリングか）を確認できず、`works` を省いている（`2022-nhk-music-festival-tmso-dq`）
 
+- [ ] 公式の告知（主催者・権利元・出演者・会場の公式サイトか公式X）が見つからず、`url` や `source` がニュース記事・イベント情報サイトのままのもの。公式の告知で日付・会場を確認できたら差し替える。見つからなければ掲載を続けるか決める
+  - 2019年：SEGA 音ゲーピアノコンサート ver.CHUNITHM vol.1（`2019-sega-otoge-piano-chunithm-1`）、JAGMO 愛の交響詩（`2019-jagmo-ai-no-koukyoushi`）、ゲームセンターCX Symphony（`2019-gamecenter-cx-symphony-jagmo`）、幻想郷の交響楽団 夢幻繚乱花（`2019-jagmo-touhou-7`）、Key オーケストラ・コンサート2019（`2019-key-orchestra-concert`）、幻想水滸伝 × JAGMO ツアー（`2019-genso-suikoden-jagmo-tour`）、ドールズフロントライン オーケストラコンサート（`2019-dolls-frontline-orchestra-concert`）、4starオーケストラ2019（`2019-4star-orchestra`）、UNDERTALE × JAGMO ツアー（`2019-undertale-orchestra-concert-tour-jagmo`）、Score Re;fire #2（`2019-score-refire-2-wild-arms`）
+  - 2020〜2022年：UNDERTALE × JAGMO ツアー 2020（`2020-undertale-orchestra-concert-tour-jagmo`）、メタルギア in コンサート 2020（`2020-metal-gear-in-concert`）、SEGA 60th ANNIVERSARY LIVE（`2020-sega-60th-anniversary-live`）、KENJI ITO 30th Anniversary Concert（`2021-kenji-ito-30th-anniversary-concert`）、シンパシー2021（`2021-pso-sympathy-2021`）、TOKYO GAME MUSIC FES（`2021-tokyo-game-music-fes`）、福岡ゲームミュージック吹奏楽団 デビューコンサート（`2022-fukuoka-vgm-brass-debut`）、ルセッタアミュゼ吹奏楽団 第9回（`2022-recette-amuze-9th`）、刀剣乱舞 宴奏会-2022-（`2022-toukenranbu-ensoukai`）
+  - 2023〜2024年：アトリエ25周年 ガストプレミアムライブ（`2023-atelier-25th-gust-premium-live`）、吹奏楽団NewGame+ 第3回（`2023-newgame-plus-3rd`）、She is Legend Zepp Tour 2024（`2024-she-is-legend-zepp-tour-we-are-shunmin-ryodan`）、トワツガイコンサート 2024（`2024-towatsugai-concert`）、ライトフライヤースタジオ10周年記念フェス（`2024-lightflyer-studio-10th-fes`）、薄桜鬼 紫蘭管弦宴（`2024-hakuoki-shiran-orchestra-concert`）、ウインドボーイズ！コンサートin東京（`2024-windboys-concert-tokyo`）、東京ファンタジックブラスバンド 第11回（`2024-tokyo-fantastic-brass-11th`）、トンヌラウインドオーケストラ Lv.1（`2024-tonnura-wind-lv1`）、AMUSEMENT MUSIC FES 2024（`2024-amusement-music-fes`）、幻想水滸伝 Acoustic Live（`2024-genso-suikoden-acoustic-live`）
+  - 2025年：東吹 meets ドラゴンクエスト（`2025-tousui-meets-dq`）、Dear Friends Orchestra（`2025-dear-friends-orchestra-ff5`）、鍵音祭（`2025-kagionsai-key-instrumental-live`。公式Xで日付は確認できたが会場が載っていない）、大嶋啓之コンサート（`2025-oshima-hiroyuki-gathering-at-the-vanity-fair`）、GAME MUSIC on BRASS 水戸（`2025-brass-exceed-tokyo-game-music-on-brass-mito`）、Symphonic Poem from 幻想水滸伝（`2025-genso-suikoden-remaster`）、ピコカル 1st concert（`2025-pikokaru-1st-concert`）、ベンヤミン・ヌス×森下唯（`2025-benyamin-nuss-morishita-yui-duo-piano`）、ゲームセンターCX Symphony2025（`2025-gamecenter-cx-symphony`）、メタファー：リファンタジオ オーケストラコンサートの7/20追加公演の `source`（`2025-metaphor-orchestra-concert`）、KENJI ITO Piano Style ツアーの `url` と弘前公演（`2025-kenji-ito-piano-style-tour`）
+  - 2026〜2027年：Hollow Knight Symphonic Orchestra Concert（`2026-hollow-knight-symphonic-orchestra-concert`。公式サイトは別公演の内容に差し替わっている）、ハルモニア・キセキ 演奏会（`2026-harmonia-kiseki-sora-concert`）、maimai でらっくす MUSiC LiVE 2026（`2026-maimai-deluxe-music-live`。公式の告知で会場名を確認できていない）、いにしえのひびき（`2026-inishie-no-hibiki`）、つちのこソイレント合奏団（`2027-tsuchinoko-soylent-xenogears`）
+- [ ] 主催するメディアが自社サイトで告知している公演は、その告知を `url` のままにしている：ファミ通コンサート 縦シューNIGHT（`2019-famitsu-concert-tateshoot-night`）。Music 4Gamer の RADIO 4Gamer Tap Special Concert（`2019-radio-4gamer-tap-special-concert`）は、主催者の告知ページを探して差し替える
+
 ## まだ掲載していないもの（確認できたら追加）
+
+- [ ] Hollow Knight の小編成オーケストラ公演（2027/1/30、三鷹市芸術文化センター 風のホール）：公式サイトに日付・会場が載っている。未掲載
 
 公演の存在は知られているが、公式情報で日付や会場を確認できていないもの。
 
