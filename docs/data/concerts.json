@@ -11010,6 +11010,27 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2018-jagmo-undertale-reprise",
+    "title": "UNDERTALE × JAGMO Orchestra Concert：Reprise",
+    "franchise": "UNDERTALE",
+    "format": "オーケストラ",
+    "series": [
+      "UNDERTALE"
+    ],
+    "performers": [
+      "JAGMO"
+    ],
+    "performances": [
+      {
+        "date": "2018-09-21",
+        "venue": "新宿文化センター",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://x.com/jagjagmo/status/1042340250960314368",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2018-cityphil-dqxi-0923",
     "title": "和光市民文化センター サンアゼリア 開館25周年記念事業 東京シティ・フィルのドラゴンクエスト 交響組曲「ドラゴンクエストXI」過ぎ去りし時を求めて",
     "franchise": "ドラゴンクエスト",
