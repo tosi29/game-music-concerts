@@ -2169,6 +2169,39 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2010-distant-worlds-returning-home",
+    "title": "Distant Worlds: music from FINAL FANTASY Returning home",
+    "franchise": "ファイナルファンタジー",
+    "format": "オーケストラ",
+    "series": [
+      "ファイナルファンタジー"
+    ],
+    "performers": [
+      "神奈川フィルハーモニー管弦楽団",
+      "慶應義塾ワグネル・ソサィエティー男声合唱団・女声合唱団",
+      "アーニー・ロス（指揮）",
+      "ベンヤミン・ヌス",
+      "メン・フェン・スー",
+      "フランシス・マヤ",
+      "スーザン・キャロウェイ"
+    ],
+    "performances": [
+      {
+        "date": "2010-11-06",
+        "venue": "東京国際フォーラム ホールA",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2010-11-07",
+        "venue": "東京国際フォーラム ホールA",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "ゲームの映像をスクリーンに映しながら演奏するオーケストラコンサート。",
+    "url": "https://www.jp.square-enix.com/music/event/articles/Distant_Worlds_Returning_home.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2011-tmso-chamber-talk-concert-6",
     "title": "都響メンバーによる室内楽トークコンサート Vol.6",
     "franchise": "ドラゴンクエスト",
@@ -2512,6 +2545,40 @@
       }
     ],
     "url": "http://sugimania.com/concert/2011.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2012-symphonic-fantasies-tokyo",
+    "title": "Symphonic Fantasies music from SQUARE ENIX",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "series": [
+      "キングダム ハーツ",
+      "聖剣伝説2",
+      "クロノ・トリガー",
+      "クロノ・クロス",
+      "ファイナルファンタジー"
+    ],
+    "performers": [
+      "東京フィルハーモニー交響楽団",
+      "東京混声合唱団",
+      "エケハルト・シュティーア（指揮）",
+      "ロニー・パラック（パーカッション）",
+      "ベンヤミン・ヌス（ピアノ）"
+    ],
+    "performances": [
+      {
+        "date": "2012-01-07",
+        "venue": "東京文化会館 大ホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2012-01-08",
+        "venue": "東京文化会館 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.jp.square-enix.com/music/event/articles/Symphonic_Fantasies.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -2885,6 +2952,64 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2012-subarashiki-5th-anniversary-live-crossover",
+    "title": "すばらしきこのせかい 5th Anniversary LIVE ～Crossover～",
+    "franchise": "すばらしきこのせかい",
+    "format": "バンド",
+    "series": [
+      "すばらしきこのせかい"
+    ],
+    "performers": [
+      "石元丈晴",
+      "Stephanie",
+      "SAWA"
+    ],
+    "performances": [
+      {
+        "date": "2012-11-26",
+        "venue": "Shibuya O-WEST",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.jp.square-enix.com/music/event/articles/subarashiki_Crossover.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2012-distant-worlds-the-celebration",
+    "title": "FINAL FANTASY 25th Anniversary Distant Worlds: music from FINAL FANTASY THE CELEBRATION",
+    "franchise": "ファイナルファンタジー",
+    "format": "オーケストラ",
+    "series": [
+      "ファイナルファンタジー"
+    ],
+    "performers": [
+      "神奈川フィルハーモニー管弦楽団（東京公演）",
+      "関西フィルハーモニー管弦楽団（大阪公演）",
+      "アーニー・ロス（指揮）",
+      "スーザン・キャロウェイ",
+      "Crystal Kay"
+    ],
+    "performances": [
+      {
+        "date": "2012-12-26",
+        "venue": "東京国際フォーラム ホールA",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2012-12-29",
+        "venue": "グランキューブ大阪 メインホール",
+        "prefecture": "大阪府"
+      },
+      {
+        "date": "2012-12-31",
+        "venue": "東京国際フォーラム ホールA",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.jp.square-enix.com/music/event/articles/Distant_Worlds_THE_CELEBRATION.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2013-tmbq-dqx",
     "title": "～バッハからドラゴンクエストⅩまで～ 第2回 東京メトロポリタン・ブラス・クインテット 京都公演 TMBQ×すぎやまこういち",
     "franchise": "ドラゴンクエスト",
@@ -2963,6 +3088,27 @@
       }
     ],
     "url": "http://sugimania.com/concert/2013.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2013-subarashiki-live-crossover-2nd",
+    "title": "すばらしきこのせかい LIVE ～Crossover 2nd～",
+    "franchise": "すばらしきこのせかい",
+    "format": "バンド",
+    "series": [
+      "すばらしきこのせかい"
+    ],
+    "performers": [
+      "The Death March"
+    ],
+    "performances": [
+      {
+        "date": "2013-05-10",
+        "venue": "shibuya duo MUSIC EXCHANGE",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.jp.square-enix.com/music/event/articles/subarashiki_Crossover_2nd.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -3211,6 +3357,36 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2014-final-symphony-tokyo",
+    "title": "Final Symphony Tokyo music from FINAL FANTASY VI, VII, and X",
+    "franchise": "ファイナルファンタジー",
+    "format": "オーケストラ",
+    "series": [
+      "ファイナルファンタジーVI",
+      "ファイナルファンタジーVII",
+      "ファイナルファンタジーX"
+    ],
+    "performers": [
+      "東京フィルハーモニー交響楽団",
+      "エケハルト・シュティーア（指揮）",
+      "カタリーナ・トロイトラー（ピアノ）"
+    ],
+    "performances": [
+      {
+        "date": "2014-05-04",
+        "venue": "東京文化会館 大ホール",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジーVI",
+          "ファイナルファンタジーVII",
+          "ファイナルファンタジーX"
+        ]
+      }
+    ],
+    "url": "https://www.jp.square-enix.com/music/event/articles/Final_Symphony_Tokyo.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2014-century-so-dqv",
     "title": "ドラゴンクエスト スペシャルコンサート 交響組曲「ドラゴンクエストV」天空の花嫁",
     "franchise": "ドラゴンクエスト",
@@ -3235,6 +3411,38 @@
       }
     ],
     "url": "http://sugimania.com/concert/2014.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2014-piano-opera-music-from-final-fantasy",
+    "title": "PIANO OPERA music from FINAL FANTASY",
+    "franchise": "ファイナルファンタジー",
+    "format": "ピアノ",
+    "series": [
+      "ファイナルファンタジー"
+    ],
+    "performers": [
+      "中山博之（ピアノ）",
+      "植松伸夫（製作総指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2014-05-09",
+        "venue": "よみうり大手町ホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2014-05-10",
+        "venue": "よみうり大手町ホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2014-06-07",
+        "venue": "若林区文化センター",
+        "prefecture": "宮城県"
+      }
+    ],
+    "url": "https://www.jp.square-enix.com/music/event/articles/PIANO_OPERA_music_from_FINAL_FANTASY.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -3486,6 +3694,41 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2015-distant-worlds-the-journey-of-100",
+    "title": "Distant Worlds: music from FINAL FANTASY THE JOURNEY OF 100",
+    "franchise": "ファイナルファンタジー",
+    "format": "オーケストラ",
+    "series": [
+      "ファイナルファンタジー"
+    ],
+    "performers": [
+      "東京フィルハーモニー交響楽団（東京公演）",
+      "大阪シアターフィルハーモニー管弦楽団（大阪公演）",
+      "アーニー・ロス（指揮）",
+      "白鳥英美子",
+      "スーザン・キャロウェイ"
+    ],
+    "performances": [
+      {
+        "date": "2015-01-22",
+        "venue": "東京国際フォーラム ホールA",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2015-01-23",
+        "venue": "東京国際フォーラム ホールA",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2015-01-24",
+        "venue": "オリックス劇場",
+        "prefecture": "大阪府"
+      }
+    ],
+    "url": "https://www.jp.square-enix.com/music/event/articles/Distant_Worlds_THE_JOURNEY_OF_100.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2015-kyushu-so-dqiv",
     "title": "ドラゴンクエストの世界 in 久留米 すぎやまこういちと九州交響楽団 交響組曲「ドラゴンクエストⅣ」導かれし者たち",
     "franchise": "ドラゴンクエスト",
@@ -3537,6 +3780,111 @@
       }
     ],
     "url": "http://sugimania.com/concert/2015.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2015-brabra-final-fantasy-tour",
+    "title": "BRA★BRA FINAL FANTASY / Brass de Bravo",
+    "franchise": "ファイナルファンタジー",
+    "format": "吹奏楽",
+    "series": [
+      "ファイナルファンタジー"
+    ],
+    "performers": [
+      "シエナ・ウインド・オーケストラ",
+      "栗田博文（指揮）",
+      "植松伸夫（制作総指揮）",
+      "山下まみ（MC）"
+    ],
+    "performances": [
+      {
+        "date": "2015-03-07",
+        "venue": "東京オペラシティ",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2015-03-15",
+        "venue": "フェスティバルホール",
+        "prefecture": "大阪府"
+      },
+      {
+        "date": "2015-04-03",
+        "venue": "いわき芸術文化交流館アリオス",
+        "prefecture": "福島県"
+      },
+      {
+        "date": "2015-04-04",
+        "venue": "山形市民会館",
+        "prefecture": "山形県"
+      },
+      {
+        "date": "2015-04-17",
+        "venue": "鹿児島市民文化ホール",
+        "prefecture": "鹿児島県"
+      },
+      {
+        "date": "2015-04-18",
+        "venue": "熊本県立劇場",
+        "prefecture": "熊本県"
+      },
+      {
+        "date": "2015-04-19",
+        "venue": "佐賀市文化会館",
+        "prefecture": "佐賀県"
+      },
+      {
+        "date": "2015-04-25",
+        "venue": "島根県民会館",
+        "prefecture": "島根県"
+      },
+      {
+        "date": "2015-04-26",
+        "venue": "とりぎん文化会館",
+        "prefecture": "鳥取県"
+      },
+      {
+        "date": "2015-04-29",
+        "venue": "松戸・森のホール21 大ホール",
+        "prefecture": "千葉県"
+      },
+      {
+        "date": "2015-05-08",
+        "venue": "四日市市文化会館 第１ホール",
+        "prefecture": "三重県"
+      },
+      {
+        "date": "2015-05-09",
+        "venue": "日本特殊陶業市民会館 フォレストホール",
+        "prefecture": "愛知県"
+      },
+      {
+        "date": "2015-05-10",
+        "venue": "静岡市民文化会館",
+        "prefecture": "静岡県"
+      },
+      {
+        "date": "2015-05-24",
+        "venue": "まつもと市民芸術館",
+        "prefecture": "長野県"
+      },
+      {
+        "date": "2015-05-30",
+        "venue": "盛岡市民文化ホール",
+        "prefecture": "岩手県"
+      },
+      {
+        "date": "2015-05-31",
+        "venue": "イズミティ21 大ホール",
+        "prefecture": "宮城県"
+      },
+      {
+        "date": "2015-06-07",
+        "venue": "Bunkamuraオーチャードホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "ファイナルファンタジーシリーズの楽曲を吹奏楽で演奏するツアー。来場者が楽器を持って一緒に演奏する企画がある。",
+    "url": "https://www.jp.square-enix.com/music/event/articles/brabra2015.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -3766,6 +4114,50 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2015-final-symphony-ii",
+    "title": "Final Symphony II - music from FINAL FANTASY V, VIII, IX and XIII",
+    "franchise": "ファイナルファンタジー",
+    "format": "オーケストラ",
+    "series": [
+      "ファイナルファンタジーV",
+      "ファイナルファンタジーVIII",
+      "ファイナルファンタジーIX",
+      "ファイナルファンタジーXIII"
+    ],
+    "performers": [
+      "ロンドン交響楽団",
+      "エッケハルト・シュティーア（指揮）",
+      "ミッシャ・チュン（ピアノ）"
+    ],
+    "performances": [
+      {
+        "date": "2015-09-27",
+        "venue": "大阪フェスティバルホール",
+        "prefecture": "大阪府",
+        "works": [
+          "ファイナルファンタジーV",
+          "ファイナルファンタジーVIII",
+          "ファイナルファンタジーIX",
+          "ファイナルファンタジーXIII"
+        ]
+      },
+      {
+        "date": "2015-10-04",
+        "venue": "横浜みなとみらいホール",
+        "prefecture": "神奈川県",
+        "works": [
+          "ファイナルファンタジーV",
+          "ファイナルファンタジーVIII",
+          "ファイナルファンタジーIX",
+          "ファイナルファンタジーXIII"
+        ]
+      }
+    ],
+    "notes": "横浜公演は1日2回公演。",
+    "url": "https://www.jp.square-enix.com/music/event/articles/Final_Symphony_II.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2015-century-so-dqv",
     "title": "ドラゴンクエスト　スペシャルコンサート 交響組曲「ドラゴンクエストⅤ」天空の花嫁",
     "franchise": "ドラゴンクエスト",
@@ -3958,6 +4350,126 @@
       }
     ],
     "url": "http://sugimania.com/concert/2016.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-brabra-final-fantasy-tour",
+    "title": "BRA★BRA FINAL FANTASY BRASS de BRAVO 2016 with Siena Wind Orchestra",
+    "franchise": "ファイナルファンタジー",
+    "format": "吹奏楽",
+    "series": [
+      "ファイナルファンタジー"
+    ],
+    "performers": [
+      "シエナ・ウインド・オーケストラ",
+      "栗田博文（指揮）",
+      "植松伸夫（制作総指揮）",
+      "山下まみ（MC）"
+    ],
+    "performances": [
+      {
+        "date": "2016-04-29",
+        "venue": "和歌山市民会館 大ホール",
+        "prefecture": "和歌山県"
+      },
+      {
+        "date": "2016-04-30",
+        "venue": "ザ・シンフォニーホール",
+        "prefecture": "大阪府"
+      },
+      {
+        "date": "2016-05-07",
+        "venue": "東京文化会館",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2016-05-08",
+        "venue": "静岡市民文化会館 大ホール",
+        "prefecture": "静岡県"
+      },
+      {
+        "date": "2016-05-14",
+        "venue": "広島上野学園ホール",
+        "prefecture": "広島県"
+      },
+      {
+        "date": "2016-05-15",
+        "venue": "岡山シンフォニーホール",
+        "prefecture": "岡山県"
+      },
+      {
+        "date": "2016-05-21",
+        "venue": "アルカス SASEBO 大ホール",
+        "prefecture": "長崎県"
+      },
+      {
+        "date": "2016-05-22",
+        "venue": "福岡シンフォニーホール",
+        "prefecture": "福岡県"
+      },
+      {
+        "date": "2016-06-04",
+        "venue": "東京文化会館 大ホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2016-06-05",
+        "venue": "日本特殊陶業市民会館 フォレストホール",
+        "prefecture": "愛知県"
+      },
+      {
+        "date": "2016-06-11",
+        "venue": "秋田県民会館",
+        "prefecture": "秋田県"
+      },
+      {
+        "date": "2016-06-12",
+        "venue": "リンクステーションホール青森 大ホール",
+        "prefecture": "青森県"
+      },
+      {
+        "date": "2016-06-18",
+        "venue": "レクザムホール",
+        "prefecture": "香川県"
+      },
+      {
+        "date": "2016-06-19",
+        "venue": "高知県立県民文化ホール オレンジホール",
+        "prefecture": "高知県"
+      },
+      {
+        "date": "2016-06-24",
+        "venue": "札幌コンサートホールKitara 大ホール",
+        "prefecture": "北海道"
+      },
+      {
+        "date": "2016-06-26",
+        "venue": "函館市民会館 大ホール",
+        "prefecture": "北海道"
+      },
+      {
+        "date": "2016-07-03",
+        "venue": "本多の森ホール",
+        "prefecture": "石川県"
+      },
+      {
+        "date": "2016-07-18",
+        "venue": "郡山市民文化センター 大ホール",
+        "prefecture": "福島県"
+      },
+      {
+        "date": "2016-07-23",
+        "venue": "神戸国際会館 こくさいホール",
+        "prefecture": "兵庫県"
+      },
+      {
+        "date": "2016-07-30",
+        "venue": "東京エレクトロンホール宮城 大ホール",
+        "prefecture": "宮城県"
+      }
+    ],
+    "notes": "ファイナルファンタジーシリーズの楽曲を吹奏楽で演奏するツアー。来場者が楽器を持って一緒に演奏する企画がある。",
+    "url": "https://www.jp.square-enix.com/music/event/articles/brabra2016.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -4185,6 +4697,38 @@
       }
     ],
     "url": "http://sugimania.com/concert/2016.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-kingdom-hearts-concert-first-breath",
+    "title": "KINGDOM HEARTS Concert -First Breath-",
+    "franchise": "キングダム ハーツ",
+    "format": "吹奏楽",
+    "series": [
+      "キングダム ハーツ"
+    ],
+    "performers": [
+      "シエナ・ウインド・オーケストラ（東京公演）",
+      "Osaka Shion Wind Orchestra（愛知・大阪公演）"
+    ],
+    "performances": [
+      {
+        "date": "2016-08-11",
+        "venue": "東京芸術劇場 コンサートホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2016-08-27",
+        "venue": "日本特殊陶業市民会館 フォレストホール",
+        "prefecture": "愛知県"
+      },
+      {
+        "date": "2016-08-28",
+        "venue": "大阪シンフォニーホール",
+        "prefecture": "大阪府"
+      }
+    ],
+    "url": "https://www.jp.square-enix.com/music/event/articles/KH_FB.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -4533,6 +5077,34 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2016-saga-orchestra-concert",
+    "title": "サガ オーケストラコンサート 2016",
+    "franchise": "サガ",
+    "format": "オーケストラ",
+    "series": [
+      "サガ シリーズ"
+    ],
+    "performers": [
+      "東京フィルハーモニー交響楽団",
+      "山下康介（指揮）",
+      "河津秋敏（ゲスト）",
+      "植松伸夫（ゲスト）",
+      "伊藤賢治（ゲスト）",
+      "藤岡千尋（ゲスト）",
+      "笹井隆司（ゲスト）",
+      "野々村彩乃（ゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2016-11-23",
+        "venue": "Bunkamuraオーチャードホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.jp.square-enix.com/music/event/articles/SaGa_Orchestra_Concert_2016.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2016-njp-dqiv",
     "title": "ドラゴンクエストコンサート 交響組曲「ドラゴンクエストⅣ」導かれし者たち",
     "franchise": "ドラゴンクエスト",
@@ -4664,6 +5236,39 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2017-kingdom-hearts-orchestra-world-tour",
+    "title": "KINGDOM HEARTS Orchestra -World Tour-",
+    "franchise": "キングダム ハーツ",
+    "format": "オーケストラ",
+    "series": [
+      "キングダム ハーツ"
+    ],
+    "performers": [
+      "東京フィルハーモニー交響楽団（東京公演）",
+      "大阪交響楽団（大阪公演）"
+    ],
+    "performances": [
+      {
+        "date": "2017-03-10",
+        "venue": "東京国際フォーラム ホールA",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2017-03-11",
+        "venue": "東京国際フォーラム ホールA",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2017-07-08",
+        "venue": "オリックス劇場",
+        "prefecture": "大阪府"
+      }
+    ],
+    "notes": "ゲームの映像をスクリーンに映しながら演奏するオーケストラコンサート。",
+    "url": "https://www.jp.square-enix.com/music/event/articles/KH_WT.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2017-dq-wind-orchestra-concert-tkwo",
     "title": "「ドラゴンクエスト」ウインドオーケストラコンサート",
     "franchise": "ドラゴンクエスト",
@@ -4778,6 +5383,126 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2017-brabra-final-fantasy-tour",
+    "title": "BRA★BRA FINAL FANTASY BRASS de BRAVO 2017 with Siena Wind Orchestra",
+    "franchise": "ファイナルファンタジー",
+    "format": "吹奏楽",
+    "series": [
+      "ファイナルファンタジー"
+    ],
+    "performers": [
+      "シエナ・ウインド・オーケストラ",
+      "栗田博文（指揮）",
+      "植松伸夫（制作総指揮）",
+      "山下まみ（MC）"
+    ],
+    "performances": [
+      {
+        "date": "2017-04-02",
+        "venue": "東京オペラシティ コンサートホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2017-04-08",
+        "venue": "秋田県民会館",
+        "prefecture": "秋田県"
+      },
+      {
+        "date": "2017-04-09",
+        "venue": "盛岡市民文化ホール",
+        "prefecture": "岩手県"
+      },
+      {
+        "date": "2017-04-14",
+        "venue": "アクロス福岡シンフォニーホール",
+        "prefecture": "福岡県"
+      },
+      {
+        "date": "2017-04-15",
+        "venue": "iichikoグランシアタ",
+        "prefecture": "大分県"
+      },
+      {
+        "date": "2017-04-16",
+        "venue": "メディキット県民文化センター アイザックスターンホール",
+        "prefecture": "宮崎県"
+      },
+      {
+        "date": "2017-04-22",
+        "venue": "大宮ソニックシティ 大ホール",
+        "prefecture": "埼玉県"
+      },
+      {
+        "date": "2017-05-03",
+        "venue": "新潟県民会館 大ホール",
+        "prefecture": "新潟県"
+      },
+      {
+        "date": "2017-05-05",
+        "venue": "福井フェニックスプラザ 大ホール",
+        "prefecture": "福井県"
+      },
+      {
+        "date": "2017-05-07",
+        "venue": "富山オーバード・ホール",
+        "prefecture": "富山県"
+      },
+      {
+        "date": "2017-05-12",
+        "venue": "札幌コンサートホールKitara 大ホール",
+        "prefecture": "北海道"
+      },
+      {
+        "date": "2017-05-14",
+        "venue": "東京文化会館 大ホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2017-05-20",
+        "venue": "オリックス劇場",
+        "prefecture": "大阪府"
+      },
+      {
+        "date": "2017-05-21",
+        "venue": "周南市文化会館",
+        "prefecture": "山口県"
+      },
+      {
+        "date": "2017-06-02",
+        "venue": "まつもと市民芸術館",
+        "prefecture": "長野県"
+      },
+      {
+        "date": "2017-06-10",
+        "venue": "リンクステーションホール青森 大ホール",
+        "prefecture": "青森県"
+      },
+      {
+        "date": "2017-06-11",
+        "venue": "郡山市民文化センター 大ホール",
+        "prefecture": "福島県"
+      },
+      {
+        "date": "2017-06-25",
+        "venue": "奈良県文化会館",
+        "prefecture": "奈良県"
+      },
+      {
+        "date": "2017-07-15",
+        "venue": "ひめぎんホール メインホール",
+        "prefecture": "愛媛県"
+      },
+      {
+        "date": "2017-07-23",
+        "venue": "愛知県芸術劇場コンサートホール",
+        "prefecture": "愛知県"
+      }
+    ],
+    "notes": "ファイナルファンタジーシリーズの楽曲を吹奏楽で演奏するツアー。来場者が楽器を持って一緒に演奏する企画がある。",
+    "url": "https://www.jp.square-enix.com/music/event/articles/brabra2017.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2017-osaka-phil-dqiv",
     "title": "大阪フィルのドラゴンクエスト 交響組曲｢ドラゴンクエストIV｣導かれし者たち すぎやまこういち",
     "franchise": "ドラゴンクエスト",
@@ -4803,6 +5528,48 @@
       }
     ],
     "url": "http://sugimania.com/concert/2017.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-nier-music-concert-ningyotachi-no-kioku",
+    "title": "人形達ノ記憶　NieR Music Concert",
+    "franchise": "NieR",
+    "format": "歌唱",
+    "series": [
+      "NieR"
+    ],
+    "performers": [
+      "エミ・エヴァンス",
+      "ジュニーク・ニコール",
+      "河野万里奈",
+      "帆足圭吾（ピアノ）",
+      "後藤貴徳（ギター）",
+      "土屋玲子カルテット",
+      "石川由衣",
+      "花江夏樹",
+      "安元洋貴",
+      "あきやまかおる",
+      "諏訪彩花"
+    ],
+    "performances": [
+      {
+        "date": "2017-04-23",
+        "venue": "大阪・堂島リバーフォーラム",
+        "prefecture": "大阪府"
+      },
+      {
+        "date": "2017-05-04",
+        "venue": "よみうりホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2017-05-05",
+        "venue": "よみうりホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "生演奏と声優による朗読劇のコンサート。東京公演は各日昼夜の2回公演。声優は公演によって異なる。",
+    "url": "https://www.jp.square-enix.com/music/event/articles/Nier_Music_Concert.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -4859,6 +5626,40 @@
       }
     ],
     "url": "http://sugimania.com/concert/2017.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-piano-collections-ffxv-concert",
+    "title": "Piano Collections FINAL FANTASY XV -夜に満ちる律べ- CONCERT",
+    "franchise": "ファイナルファンタジー",
+    "format": "ピアノ",
+    "series": [
+      "ファイナルファンタジーXV"
+    ],
+    "performers": [
+      "ピアニート公爵（東京公演）",
+      "中山博之（大阪公演）",
+      "下村陽子（ゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2017-05-03",
+        "venue": "キリスト品川教会 グローリア・チャペル",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジーXV"
+        ]
+      },
+      {
+        "date": "2017-06-02",
+        "venue": "いずみホール",
+        "prefecture": "大阪府",
+        "works": [
+          "ファイナルファンタジーXV"
+        ]
+      }
+    ],
+    "url": "https://www.jp.square-enix.com/music/event/articles/Piano_Collections_FFXV.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -5169,6 +5970,42 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2017-ffxiv-orchestra-concert-eorzean-symphony",
+    "title": "交響組曲エオルゼア FINAL FANTASY XIV ORCHESTRA CONCERT 2017",
+    "franchise": "ファイナルファンタジー",
+    "format": "オーケストラ",
+    "series": [
+      "ファイナルファンタジーXIV"
+    ],
+    "performers": [
+      "東京フィルハーモニー交響楽団",
+      "栗田博文（指揮）",
+      "祖堅正慶",
+      "植松伸夫（スペシャルゲスト）",
+      "スーザン・キャロウェイ（スペシャルゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2017-09-23",
+        "venue": "東京国際フォーラム ホールA",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジーXIV"
+        ]
+      },
+      {
+        "date": "2017-09-24",
+        "venue": "東京国際フォーラム ホールA",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジーXIV"
+        ]
+      }
+    ],
+    "url": "https://www.jp.square-enix.com/music/event/articles/FFXIV_Orchestra_Concert_2017.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2017-tmbq-dqxi",
     "title": "第14回東京メトロポリタン・ブラス・クインテット札幌公演 ｢すぎやまこういちとブラスの響き」",
     "franchise": "ドラゴンクエスト",
@@ -5276,6 +6113,39 @@
       }
     ],
     "url": "http://sugimania.com/concert/2017.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-distant-worlds-jiritsu",
+    "title": "FINAL FANTASY 30th Anniversary Distant Worlds: music from FINAL FANTASY JIRITSU / 而立",
+    "franchise": "ファイナルファンタジー",
+    "format": "オーケストラ",
+    "series": [
+      "ファイナルファンタジー"
+    ],
+    "performers": [
+      "関西フィルハーモニー管弦楽団（大阪公演）",
+      "新日本フィルハーモニー交響楽団（東京公演）",
+      "アーニー・ロス（指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2017-12-08",
+        "venue": "グランキューブ大阪 メインホール",
+        "prefecture": "大阪府"
+      },
+      {
+        "date": "2017-12-09",
+        "venue": "東京国際フォーラム ホールA",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2017-12-10",
+        "venue": "東京国際フォーラム ホールA",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.jp.square-enix.com/music/event/articles/Distant_Worlds_JIRITSU.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -5873,6 +6743,135 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2018-xenogears-20th-anniversary-concert",
+    "title": "Xenogears 20th Anniversary Concert -The Beginning and the End-",
+    "franchise": "ゼノギアス",
+    "format": "オーケストラ",
+    "series": [
+      "ゼノギアス"
+    ],
+    "performers": [
+      "アーネンエルベ・オーケストラ -ゼノギアスコンサートスペシャルバンド＆オーケストラ-",
+      "光田康典（製作総指揮）",
+      "Joanne Hogg（スペシャルゲスト）",
+      "ANÚNA（スペシャルゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2018-04-07",
+        "venue": "舞浜アンフィシアター",
+        "prefecture": "千葉県"
+      },
+      {
+        "date": "2018-04-08",
+        "venue": "舞浜アンフィシアター",
+        "prefecture": "千葉県"
+      }
+    ],
+    "url": "https://www.jp.square-enix.com/music/event/articles/Xenogears_20th_Anniversary_Concert.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-brabra-final-fantasy-vii-tour",
+    "title": "BRA★BRA FINAL FANTASY BRASS de BRAVO VII with Siena Wind Orchestra",
+    "franchise": "ファイナルファンタジー",
+    "format": "吹奏楽",
+    "series": [
+      "ファイナルファンタジーVII"
+    ],
+    "performers": [
+      "シエナ・ウインド・オーケストラ",
+      "栗田博文（指揮）",
+      "植松伸夫（制作総指揮）",
+      "山下まみ（MC）"
+    ],
+    "performances": [
+      {
+        "date": "2018-04-14",
+        "venue": "Bunkamuraオーチャードホール",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジーVII"
+        ]
+      },
+      {
+        "date": "2018-04-29",
+        "venue": "オリックス劇場",
+        "prefecture": "大阪府",
+        "works": [
+          "ファイナルファンタジーVII"
+        ]
+      },
+      {
+        "date": "2018-04-30",
+        "venue": "仙台銀行ホール イズミティ21 大ホール",
+        "prefecture": "宮城県",
+        "works": [
+          "ファイナルファンタジーVII"
+        ]
+      },
+      {
+        "date": "2018-05-01",
+        "venue": "日本特殊陶業市民会館 フォレストホール",
+        "prefecture": "愛知県",
+        "works": [
+          "ファイナルファンタジーVII"
+        ]
+      },
+      {
+        "date": "2018-05-06",
+        "venue": "札幌コンサートホールKitara 大ホール",
+        "prefecture": "北海道",
+        "works": [
+          "ファイナルファンタジーVII"
+        ]
+      },
+      {
+        "date": "2018-05-12",
+        "venue": "東京文化会館 大ホール",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジーVII"
+        ]
+      },
+      {
+        "date": "2018-06-23",
+        "venue": "神奈川県民ホール 大ホール",
+        "prefecture": "神奈川県",
+        "works": [
+          "ファイナルファンタジーVII"
+        ]
+      },
+      {
+        "date": "2018-07-15",
+        "venue": "神戸国際会館 こくさいホール",
+        "prefecture": "兵庫県",
+        "works": [
+          "ファイナルファンタジーVII"
+        ]
+      },
+      {
+        "date": "2018-07-20",
+        "venue": "福岡シンフォニーホール（アクロス福岡）",
+        "prefecture": "福岡県",
+        "works": [
+          "ファイナルファンタジーVII"
+        ]
+      },
+      {
+        "date": "2018-07-21",
+        "venue": "上野学園ホール",
+        "prefecture": "広島県",
+        "works": [
+          "ファイナルファンタジーVII"
+        ]
+      }
+    ],
+    "notes": "ファイナルファンタジーVIIの楽曲だけで構成した吹奏楽ツアー。",
+    "url": "https://www.jp.square-enix.com/music/event/articles/brabra2018.html",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2018-cityphil-dqxi-0415",
     "title": "東京シティ・フィルのドラゴンクエスト 交響組曲「ドラゴンクエストXI」過ぎ去りし時を求めて",
     "franchise": "ドラゴンクエスト",
@@ -5990,6 +6989,55 @@
       }
     ],
     "url": "http://sugimania.com/concert/2018.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-the-primals-zepp-tour-trial-by-shadow",
+    "title": "THE PRIMALS Zepp Tour 2018 - Trial By Shadow -",
+    "franchise": "ファイナルファンタジー",
+    "format": "バンド",
+    "series": [
+      "ファイナルファンタジーXIV"
+    ],
+    "performers": [
+      "THE PRIMALS",
+      "ユウ（ゲストボーカル）"
+    ],
+    "performances": [
+      {
+        "date": "2018-05-25",
+        "venue": "Zepp DiverCity Tokyo",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジーXIV"
+        ]
+      },
+      {
+        "date": "2018-06-02",
+        "venue": "Zepp Nagoya",
+        "prefecture": "愛知県",
+        "works": [
+          "ファイナルファンタジーXIV"
+        ]
+      },
+      {
+        "date": "2018-06-03",
+        "venue": "Zepp Osaka Bayside",
+        "prefecture": "大阪府",
+        "works": [
+          "ファイナルファンタジーXIV"
+        ]
+      },
+      {
+        "date": "2018-06-24",
+        "venue": "Zepp Sapporo",
+        "prefecture": "北海道",
+        "works": [
+          "ファイナルファンタジーXIV"
+        ]
+      }
+    ],
+    "url": "https://www.jp.square-enix.com/music/event/articles/THE_PRIMALS_Zepp_Tour_2018.html",
     "updated_at": "2026-12-07"
   },
   {
@@ -6328,6 +7376,28 @@
       }
     ],
     "url": "http://sugimania.com/concert/2018.html",
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-nier-orchestra-concert-12018",
+    "title": "NieR Orchestra Concert 12018",
+    "franchise": "NieR",
+    "format": "オーケストラ",
+    "series": [
+      "NieR"
+    ],
+    "performers": [
+      "神奈川フィルハーモニー管弦楽団",
+      "大井剛史（指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2018-09-17",
+        "venue": "パシフィコ横浜",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "url": "https://www.jp.square-enix.com/music/event/articles/NieR_Orchestra_Concert_12018.html",
     "updated_at": "2026-12-07"
   },
   {
