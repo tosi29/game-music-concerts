@@ -9749,6 +9749,27 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2015-otome-concert",
+    "title": "オトメ♡コンサート2015",
+    "franchise": "複数作品",
+    "format": "歌唱",
+    "performers": [
+      "吉岡亜衣加",
+      "織田かおり",
+      "mao"
+    ],
+    "performances": [
+      {
+        "date": "2015-10-18",
+        "venue": "Zepp Tokyo",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "「薄桜鬼」「AMNESIA」「Code：Realize〜創世の姫君〜」「忍び、恋うつつ」など、オトメイトの女性向けゲームの主題歌を3人の歌手がバンドとともに歌うライブ。",
+    "url": "http://www.team-e.co.jp/sp/otocon2015/",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "2015-century-so-dqv",
     "title": "ドラゴンクエスト　スペシャルコンサート 交響組曲「ドラゴンクエストⅤ」天空の花嫁",
     "franchise": "ドラゴンクエスト",
@@ -13386,6 +13407,31 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2017-music-4gamer-1-seiken-densetsu-25th",
+    "title": "Music 4Gamer #1「聖剣伝説」25th Anniversary Concert supported by SQUARE ENIX",
+    "franchise": "聖剣伝説",
+    "format": "オーケストラ",
+    "series": [
+      "聖剣伝説 シリーズ"
+    ],
+    "performers": [
+      "東京交響楽団",
+      "柴田真郁（指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2017-03-24",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "Bunkamura オーチャードホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "「聖剣伝説」シリーズ25周年記念のオーケストラコンサート。シリーズ初のオーケストラ公演。主催：Aetas株式会社。",
+    "url": "https://www.4gamer.net/music/4Gamer_1/",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "2017-majo-to-hyakkihei-concert",
     "title": "魔女と百騎兵コンサート 魔女たちの幻奏夜会",
     "franchise": "複数作品",
@@ -13427,6 +13473,32 @@
     "notes": "ジャズバンドによるゲーム音楽の演奏会。昼の部（11:30開場・12:00開演）と夜の部（18:00開場・18:30開演）。",
     "url": "http://gmj-hiroshima.weebly.com/vol09.html",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-geidai-game-sound-orchestra-final",
+    "title": "藝大ゲームサウンドオーケストラ -FINAL-",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "大神",
+      "風のクロノア"
+    ],
+    "performers": [
+      "東京藝術大学音楽学部器楽科・邦楽科学生・卒業生有志"
+    ],
+    "performances": [
+      {
+        "date": "2017-03-29",
+        "open": "18:30",
+        "start": "19:00",
+        "venue": "東京藝術大学奏楽堂",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "東京藝術大学の学生・卒業生有志によるゲーム音楽の演奏会。オーケストラと映像に、邦楽科の和楽器が加わる。主催：東京藝術大学演奏藝術センター、東京藝術大学音楽学部。入場無料（往復はがきで申し込み）。",
+    "url": "http://www.geidai.ac.jp/container/sogakudo/53418.html",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2017-brabra-final-fantasy-tour",
@@ -16415,6 +16487,33 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2018-music-4gamer-2-shadow-of-the-colossus",
+    "title": "Music 4Gamer #2「ワンダと巨像」ピアノ＆オーケストラコンサート",
+    "franchise": "ワンダと巨像",
+    "format": "オーケストラ",
+    "series": [
+      "ワンダと巨像"
+    ],
+    "performers": [
+      "東京交響楽団",
+      "東響コーラス",
+      "末永匡（ピアノ）",
+      "柴田真郁（指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2018-03-09",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "Bunkamura オーチャードホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "「ワンダと巨像」の音楽を、オーケストラと合唱、ピアノで演奏するコンサート。開演前にトークコーナーあり。主催：Aetas株式会社。",
+    "url": "https://www.4gamer.net/music/4Gamer_2/",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "2018-tmbq-dq",
     "title": "第7回 東京メトロポリタン・ブラス・クインテット 京都公演 TMBQ × すぎやまこういち",
     "franchise": "ドラゴンクエスト",
@@ -17572,6 +17671,42 @@
     ],
     "url": "http://sugimania.com/concert/2018.html",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-music-4gamer-3-bungo-alchemist",
+    "title": "Music 4Gamer #3「文豪とアルケミスト」オーケストラコンサート",
+    "franchise": "文豪とアルケミスト",
+    "format": "オーケストラ",
+    "series": [
+      "文豪とアルケミスト"
+    ],
+    "performers": [
+      "東京交響楽団",
+      "東響コーラス",
+      "柴田真郁（指揮）",
+      "小野坂昌也",
+      "小西克幸",
+      "野島健児"
+    ],
+    "performances": [
+      {
+        "date": "2018-08-19",
+        "open": "13:00",
+        "start": "14:00",
+        "venue": "サントリーホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2018-08-19",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "サントリーホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "「文豪とアルケミスト」の楽曲を、作曲者の坂本英城による編曲で演奏するオーケストラコンサート。夜は追加公演。主催：Aetas株式会社。",
+    "url": "https://www.4gamer.net/music/4Gamer_3/",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2018-osaka-phil-dqv",
@@ -33754,6 +33889,26 @@
     "url": "https://www.t-f-b.org/concert/",
     "notes": "入場無料（事前申込制）。",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2024-luida-11th",
+    "title": "Mandolin Ensemble LUIDA 11th Concert",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "performers": [
+      "Mandolin Ensemble LUIDA"
+    ],
+    "performances": [
+      {
+        "date": "2024-10-12",
+        "venue": "静岡音楽館AOI",
+        "prefecture": "静岡県"
+      }
+    ],
+    "notes": "ゲーム音楽専門のマンドリンアンサンブル。",
+    "url": "http://luidamandolin.web.fc2.com/concert.html",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2024-autumn-leaf-19th",
