@@ -7268,6 +7268,31 @@
     "updated_at": "2026-12-08"
   },
   {
+    "id": "2014-moyomoto-so-premium-3",
+    "title": "もょもと交響楽団 Premium Concert III 〜すぎやまこういち 交響組曲「ドラゴンクエスト」より〜",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ドラゴンクエスト"
+    ],
+    "performers": [
+      "田中亮（指揮）",
+      "もょもと交響楽団"
+    ],
+    "performances": [
+      {
+        "date": "2014-04-29",
+        "start": "14:30",
+        "venue": "所沢市民文化センター ミューズ アークホール",
+        "prefecture": "埼玉県"
+      }
+    ],
+    "url": "https://www.muse-tokorozawa.or.jp/calendar/ark/?year=2014&month=4",
+    "notes": "入場無料（要申込）。",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "2014-final-symphony-tokyo",
     "title": "Final Symphony Tokyo music from FINAL FANTASY VI, VII, and X",
     "franchise": "ファイナルファンタジー",
@@ -9939,6 +9964,29 @@
     "notes": "「スーパーマリオブラザーズ」発売30周年の日に、マリオにちなんだ楽曲の演奏やパフォーマンスを行うイベント。",
     "url": "http://what.tokyo/mario30sai/",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2015-tmbq-sapporo-12th",
+    "title": "第12回 東京メトロポリタン・ブラス・クインテット 札幌公演「すぎやまこういちとブラスの響き」",
+    "franchise": "ドラゴンクエスト",
+    "format": "アンサンブル",
+    "series": [
+      "ドラゴンクエスト"
+    ],
+    "performers": [
+      "東京メトロポリタン・ブラス・クインテット",
+      "すぎやまこういち（お話）"
+    ],
+    "performances": [
+      {
+        "date": "2015-09-14",
+        "start": "19:00",
+        "venue": "札幌コンサートホールKitara 小ホール",
+        "prefecture": "北海道"
+      }
+    ],
+    "url": "http://sugimania.com/concert/2015.html",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2015-tmbq-dq",
@@ -24634,6 +24682,28 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2020-tmbq-sapporo-17th",
+    "title": "第17回 東京メトロポリタン・ブラス・クインテット 札幌公演「すぎやまこういちとブラスの響き」",
+    "franchise": "ドラゴンクエスト",
+    "format": "アンサンブル",
+    "series": [
+      "ドラゴンクエスト"
+    ],
+    "performers": [
+      "東京メトロポリタン・ブラス・クインテット"
+    ],
+    "performances": [
+      {
+        "date": "2020-09-27",
+        "start": "19:00",
+        "venue": "札幌コンサートホールKitara 小ホール",
+        "prefecture": "北海道"
+      }
+    ],
+    "url": "https://www.kitara-sapporo.or.jp/event/index.html?month=2020-09",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "2020-mh-orchestra-concert",
     "title": "モンスターハンターオーケストラコンサート ～狩猟音楽祭2020～",
     "franchise": "モンスターハンター",
@@ -26207,6 +26277,30 @@
     "url": "http://ngmstrings.org/concert/concert-info.html",
     "notes": "弦楽合奏。",
     "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2021-serendipity-wo-2nd",
+    "title": "セレンディピティ・ウィンドオーケストラ 第2回演奏会",
+    "franchise": "オクトパストラベラー",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "オクトパストラベラー"
+    ],
+    "performers": [
+      "セレンディピティ・ウィンドオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2021-10-09",
+        "start": "13:30",
+        "venue": "所沢市民文化センター ミューズ アークホール",
+        "prefecture": "埼玉県"
+      }
+    ],
+    "url": "https://www.muse-tokorozawa.or.jp/calendar/ark/?year=2021&month=10",
+    "notes": "「オクトパストラベラー」の曲だけを演奏する演奏会。入場無料。",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2021-onion-str-9th",
@@ -29698,6 +29792,30 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2023-serendipity-wo-4th",
+    "title": "セレンディピティ・ウィンドオーケストラ 第4回演奏会 〜オールドラゴンクエストプログラム〜",
+    "franchise": "ドラゴンクエスト",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "ドラゴンクエスト"
+    ],
+    "performers": [
+      "セレンディピティ・ウィンドオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2023-02-18",
+        "start": "13:30",
+        "venue": "所沢市民文化センター ミューズ アークホール",
+        "prefecture": "埼玉県"
+      }
+    ],
+    "url": "https://www.muse-tokorozawa.or.jp/calendar/ark/?year=2023&month=2",
+    "notes": "「ドラゴンクエスト」の曲だけを演奏する演奏会。入場無料。",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "2023-kingdom-hearts-second-breath",
     "title": "ブラスコンサート KINGDOM HEARTS Concert - Second Breath -",
     "franchise": "キングダム ハーツ",
@@ -32732,6 +32850,32 @@
     "url": "https://www.4gamer.net/music/13sarconcert2024/",
     "notes": "2023年公演の再演。『ユニコーンオーバーロード』の楽曲も初演。",
     "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-neonion-strings-1st",
+    "title": "新たまねぎ弦楽合奏団 第1回演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "MOTHER",
+      "俺の屍を越えてゆけ",
+      "サガ フロンティア"
+    ],
+    "performers": [
+      "新たまねぎ弦楽合奏団"
+    ],
+    "performances": [
+      {
+        "date": "2024-02-18",
+        "start": "14:00",
+        "venue": "所沢市民文化センター ミューズ アークホール",
+        "prefecture": "埼玉県"
+      }
+    ],
+    "url": "https://www.muse-tokorozawa.or.jp/calendar/ark/?year=2024&month=2",
+    "notes": "弦楽合奏。MOTHERシリーズ、俺の屍を越えてゆけ、サガ フロンティア（アセルス編）を演奏。入場無料（事前予約制）。",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2024-cityphil-dq1-3-nishiarai",
