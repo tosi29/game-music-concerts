@@ -5030,6 +5030,33 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2012-shin-nagoya-so-dqvi",
+    "title": "新名古屋交響楽団 第4回特別演奏会 ドラゴンクエストⅥ 幻の大地",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ドラゴンクエスト"
+    ],
+    "performers": [
+      "新名古屋交響楽団",
+      "寺本義明（指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2012-07-28",
+        "venue": "愛知県芸術劇場 コンサートホール",
+        "prefecture": "愛知県",
+        "works": [
+          "ドラゴンクエストVI"
+        ]
+      }
+    ],
+    "notes": "アマチュアオーケストラによる交響組曲「ドラゴンクエストVI」幻の大地の全曲演奏会。",
+    "url": "http://www.sinmeikyou.com/2015/06/07/summer_4th/",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "2012-kyoto-so-dqvii",
     "title": "トーセプレゼンツ ドラゴンクエスト スペシャルコンサート 交響組曲「ドラゴンクエストⅦ」エデンの戦士たち",
     "franchise": "ドラゴンクエスト",
@@ -6022,6 +6049,37 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2013-shin-nagoya-so-dq-loto",
+    "title": "新名古屋交響楽団 第5回特別演奏会 ドラゴンクエストⅠ・Ⅱ・Ⅲ ロト三部作",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ドラゴンクエスト"
+    ],
+    "performers": [
+      "新名古屋交響楽団",
+      "寺本義明（指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2013-05-25",
+        "open": "16:30",
+        "start": "17:00",
+        "venue": "愛知県芸術劇場 コンサートホール",
+        "prefecture": "愛知県",
+        "works": [
+          "ドラゴンクエストI",
+          "ドラゴンクエストII",
+          "ドラゴンクエストIII"
+        ]
+      }
+    ],
+    "notes": "アマチュアオーケストラによる交響組曲「ドラゴンクエストⅠ・Ⅱ・Ⅲ」ロト三部作の演奏会。",
+    "url": "http://www.sinmeikyou.com/2015/06/07/summer_5th/",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "2013-tokyo-so-dqx",
     "title": "ドラゴンクエストの世界 交響組曲「ドラゴンクエストⅩ」目覚めし五つの種族",
     "franchise": "ドラゴンクエスト",
@@ -6655,6 +6713,29 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2013-okitama-dqiv",
+    "title": "交響組曲「ドラゴンクエストⅣ」導かれし者たち（置賜文化ホール）",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
+    "series": [
+      "ドラゴンクエスト"
+    ],
+    "performances": [
+      {
+        "date": "2013-11-16",
+        "start": "14:00",
+        "venue": "置賜文化ホール",
+        "prefecture": "山形県",
+        "works": [
+          "ドラゴンクエストIV"
+        ]
+      }
+    ],
+    "notes": "文化庁「平成25年度劇場・音楽堂等活性化事業」として、置賜文化ホールが主催した公演。",
+    "url": "http://www.denkoku-no-mori.yonezawa.yamagata.jp/hall_kako13.htm",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "2013-autumn-leaf-9th",
     "title": "オータムリーフ管弦楽団 第9回定期演奏会",
     "franchise": "複数作品",
@@ -7044,6 +7125,30 @@
     ],
     "url": "http://sugimania.com/concert/2014.html",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2014-cityphil-dqiv-okaya",
+    "title": "東京シティ・フィルハーモニック管弦楽団 交響組曲「ドラゴンクエストⅣ」導かれし者たち",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
+    "series": [
+      "ドラゴンクエスト"
+    ],
+    "performers": [
+      "東京シティ・フィルハーモニック管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2014-03-29",
+        "venue": "カノラホール 大ホール",
+        "prefecture": "長野県",
+        "works": [
+          "ドラゴンクエストIV"
+        ]
+      }
+    ],
+    "url": "https://canora.or.jp/event/past/history21to25.html",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2014-nobunaga-30th-concert",
@@ -7895,6 +8000,30 @@
     "notes": "beatmania（5鍵）の楽曲で構成するDJイベント。",
     "url": "http://club-mogra.jp/2014/11/20/2127/",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2014-cityphil-dqiii-okaya",
+    "title": "東京シティ・フィルのドラゴンクエストⅢ",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
+    "series": [
+      "ドラゴンクエスト"
+    ],
+    "performers": [
+      "東京シティ・フィルハーモニック管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2014-11-24",
+        "venue": "カノラホール 大ホール",
+        "prefecture": "長野県",
+        "works": [
+          "ドラゴンクエストIII"
+        ]
+      }
+    ],
+    "url": "https://canora.or.jp/event/past/history26to30.html",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2014-falcom-jdk-live-talk-6",
@@ -9257,6 +9386,35 @@
     ],
     "url": "https://njbp.org/concert/live02/",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2015-shin-nagoya-so-dqvii",
+    "title": "新名古屋交響楽団 サマーコンサート2015 ドラゴンクエストVII エデンの戦士たち",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ドラゴンクエスト"
+    ],
+    "performers": [
+      "新名古屋交響楽団",
+      "寺本義明（指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2015-07-12",
+        "open": "16:00",
+        "start": "16:30",
+        "venue": "愛知県芸術劇場 コンサートホール",
+        "prefecture": "愛知県",
+        "works": [
+          "ドラゴンクエストVII"
+        ]
+      }
+    ],
+    "notes": "アマチュアオーケストラによる交響組曲「ドラゴンクエストVII」エデンの戦士たちの演奏会。",
+    "url": "http://www.sinmeikyou.com/2015/06/08/summer_7th/",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2015-kyoto-so-dqiii",
