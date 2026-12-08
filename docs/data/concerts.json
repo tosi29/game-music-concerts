@@ -25639,6 +25639,30 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2021-dq4-niigata-ryutopia",
+    "title": "壮大なオーケストラで聴く ドラゴンクエストの世界 すぎやまこういち 交響組曲「ドラゴンクエストIV」導かれし者たち",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
+    "series": [
+      "ドラゴンクエストIV"
+    ],
+    "works": [
+      "ドラゴンクエストIV"
+    ],
+    "performances": [
+      {
+        "date": "2021-05-15",
+        "open": "13:00",
+        "start": "14:00",
+        "venue": "新潟市民芸術文化会館 りゅーとぴあ コンサートホール",
+        "prefecture": "新潟県"
+      }
+    ],
+    "url": "https://www.ryutopia.or.jp/performance/event/19436/",
+    "notes": "主催：BSN新潟放送。",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "2021-viviente-orchestra",
     "title": "Orquesta de Prueba Viviente 演奏会",
     "franchise": "ファイナルファンタジー",
@@ -30336,6 +30360,37 @@
     "url": "https://x.com/Ensemble_GAP/status/1621780599789813760",
     "notes": "指揮者なしの小編成オーケストラによる演奏会。入場無料・全席指定。",
     "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2023-idolish7-orchestra-third-symphony-2",
+    "title": "アイドリッシュセブン オーケストラ -Third SYMPHONY- 第2クール公演",
+    "franchise": "アイドリッシュセブン",
+    "format": "オーケストラ",
+    "series": [
+      "アイドリッシュセブン"
+    ],
+    "performers": [
+      "西谷亮（指揮）",
+      "新日本フィルハーモニー交響楽団"
+    ],
+    "performances": [
+      {
+        "date": "2023-04-22",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "すみだトリフォニーホール 大ホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2023-04-23",
+        "open": "16:00",
+        "start": "17:00",
+        "venue": "すみだトリフォニーホール 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.idolish7-orchestra.com/",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2023-uematsu-nobuo-contiki-show-yokohama",
