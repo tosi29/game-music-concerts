@@ -17837,6 +17837,46 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2018-toukenranbu-ensoukai-encore",
+    "title": "『刀剣乱舞』宴奏会 アンコール公演",
+    "franchise": "刀剣乱舞",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "刀剣乱舞-ONLINE-"
+    ],
+    "performances": [
+      {
+        "date": "2018-11-04",
+        "venue": "横須賀芸術劇場 大劇場",
+        "prefecture": "神奈川県"
+      },
+      {
+        "date": "2018-11-04",
+        "venue": "横須賀芸術劇場 大劇場",
+        "prefecture": "神奈川県"
+      },
+      {
+        "date": "2018-11-23",
+        "venue": "ロームシアター京都 メインホール",
+        "prefecture": "京都府"
+      },
+      {
+        "date": "2018-11-26",
+        "venue": "昭和女子大学 人見記念講堂",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2018-11-27",
+        "venue": "昭和女子大学 人見記念講堂",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "『刀剣乱舞-ONLINE-』の楽曲を和楽器とオーケストラで演奏する「宴奏会」の、2018年春の公演に続くアンコール公演。",
+    "url": "https://www.toukenranbu-ensoukai.jp/3rd-encore/",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "2018-tmbq-dqiii-xi",
     "title": "第15回 東京メトロポリタン・ブラス・クインテット 札幌公演",
     "franchise": "ドラゴンクエスト",
@@ -26584,63 +26624,55 @@
     "performances": [
       {
         "date": "2022-09-11",
-        "venue": "グランキューブ大阪（大阪国際会議場）",
-        "prefecture": "大阪府",
-        "source": "https://anime.eiga.com/event/151479/"
+        "venue": "グランキューブ大阪（大阪国際会議場） メインホール",
+        "prefecture": "大阪府"
       },
       {
         "date": "2022-09-24",
         "start": "18:00",
         "venue": "仙台サンプラザホール",
-        "prefecture": "宮城県",
-        "source": "https://anime.eiga.com/event/154704/"
+        "prefecture": "宮城県"
       },
       {
         "date": "2022-09-25",
         "start": "15:00",
         "venue": "仙台サンプラザホール",
-        "prefecture": "宮城県",
-        "source": "https://anime.eiga.com/event/154705/"
+        "prefecture": "宮城県"
       },
       {
         "date": "2022-10-06",
         "start": "19:00",
-        "venue": "東京国際フォーラム",
-        "prefecture": "東京都",
-        "source": "https://anime.eiga.com/event/154706/"
+        "venue": "東京国際フォーラム ホールA",
+        "prefecture": "東京都"
       },
       {
         "date": "2022-10-07",
         "start": "19:00",
-        "venue": "東京国際フォーラム",
-        "prefecture": "東京都",
-        "source": "https://anime.eiga.com/event/154707/"
+        "venue": "東京国際フォーラム ホールA",
+        "prefecture": "東京都"
       },
       {
         "date": "2022-10-22",
         "start": "18:00",
-        "venue": "愛知県芸術劇場",
-        "prefecture": "愛知県",
-        "source": "https://anime.eiga.com/event/154708/"
+        "venue": "愛知県芸術劇場 大ホール",
+        "prefecture": "愛知県"
       },
       {
         "date": "2022-10-23",
         "start": "15:00",
-        "venue": "愛知県芸術劇場",
-        "prefecture": "愛知県",
-        "source": "https://anime.eiga.com/event/154709/"
+        "venue": "愛知県芸術劇場 大ホール",
+        "prefecture": "愛知県"
       },
       {
         "date": "2022-11-20",
         "start": "17:00",
-        "venue": "熊本城ホール",
-        "prefecture": "熊本県",
-        "source": "https://anime.eiga.com/event/154710/"
+        "venue": "熊本城ホール メインホール",
+        "prefecture": "熊本県"
       }
     ],
-    "url": "https://anime.eiga.com/event/151479/",
+    "url": "https://www.toukenranbu-ensoukai.jp/ensoukai-2022/",
     "notes": "『刀剣乱舞-ONLINE-』7周年企画のオーケストラコンサート。全国5都市で開催し、地域ごとに演奏するオーケストラが異なる。",
-    "updated_at": "2026-12-06"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "2022-cityphil-dq1-11-suntory",
@@ -31700,29 +31732,26 @@
         "open": "17:00",
         "start": "18:00",
         "venue": "LINE CUBE SHIBUYA",
-        "prefecture": "東京都",
-        "source": "https://anime.eiga.com/event/165188/"
+        "prefecture": "東京都"
       },
       {
         "date": "2024-05-12",
         "open": "12:00",
         "start": "13:00",
         "venue": "LINE CUBE SHIBUYA",
-        "prefecture": "東京都",
-        "source": "https://anime.eiga.com/event/165189/"
+        "prefecture": "東京都"
       },
       {
         "date": "2024-05-12",
         "open": "16:00",
         "start": "17:00",
         "venue": "LINE CUBE SHIBUYA",
-        "prefecture": "東京都",
-        "source": "https://anime.eiga.com/event/165190/"
+        "prefecture": "東京都"
       }
     ],
-    "url": "https://anime.eiga.com/event/165188/",
+    "url": "https://cache.sqex-bridge.jp/jp/ja/guest/information/94689",
     "notes": "オーケストラの演奏とキャストの歌唱による公演。全3部。",
-    "updated_at": "2026-12-06"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "2024-kyoto-so-dq3",
@@ -32015,19 +32044,22 @@
     "performances": [
       {
         "date": "2024-06-08",
+        "open": "12:30",
+        "start": "14:00",
         "venue": "東京オペラシティ コンサートホール",
         "prefecture": "東京都"
       },
       {
         "date": "2024-06-08",
+        "open": "17:00",
+        "start": "18:00",
         "venue": "東京オペラシティ コンサートホール",
-        "prefecture": "東京都",
-        "source": "https://anime.eiga.com/event/165832/"
+        "prefecture": "東京都"
       }
     ],
-    "url": "https://anime.eiga.com/event/165831/",
+    "url": "https://prtimes.jp/main/html/rd/p/000000140.000053064.html",
     "notes": "オーケストラ演奏に、主題歌を歌う吉岡亜衣加とキャストが出演。昼の部（14:00開演）と夜の部の2回公演。",
-    "updated_at": "2026-12-06"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "2024-cityphil-dq5-sagamihara",
@@ -33011,9 +33043,9 @@
         "prefecture": "東京都"
       }
     ],
-    "url": "https://www.famitsu.com/article/202408/14630",
+    "url": "https://www.t-f-b.org/concert/",
     "notes": "入場無料（事前申込制）。",
-    "updated_at": "2026-12-06"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "2024-autumn-leaf-19th",
@@ -34931,9 +34963,9 @@
         "prefecture": "東京都"
       }
     ],
-    "url": "https://game.watch.impress.co.jp/docs/news/1657174.html",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000147227.html",
     "notes": "ゲームブランド「Key」の25周年記念ライブ。過去作品の主題歌や劇伴曲をバンドの生演奏で披露。",
-    "updated_at": "2026-12-06"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "2025-oshima-hiroyuki-gathering-at-the-vanity-fair",
@@ -36467,9 +36499,9 @@
         "prefecture": "東京都"
       }
     ],
-    "url": "https://news.denfaminicogamer.jp/news/2502282m",
+    "url": "https://x.com/gccx_official/status/1895137063080485097",
     "notes": "CS番組「ゲームセンターCX」のコンサート。番組にまつわるゲーム音楽のオーケストラ演奏と、オーケストラをバックにした有野課長の生挑戦（マイティボンジャック）。昼夜で一部の演奏曲目が異なる。",
-    "updated_at": "2026-12-06"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "2025-sonic-music-experience",
@@ -42072,18 +42104,22 @@
     "performances": [
       {
         "date": "2026-07-11",
+        "open": "12:00",
+        "start": "12:30",
         "venue": "harevutai",
         "prefecture": "東京都"
       },
       {
         "date": "2026-07-11",
+        "open": "17:30",
+        "start": "18:00",
         "venue": "harevutai",
         "prefecture": "東京都"
       }
     ],
-    "url": "https://www.famitsu.com/article/202608/84434",
-    "notes": "『maimai』シリーズ14周年の稼動記念日に開催された音楽イベント。昼夜2公演でコンセプトが異なる。オールスタンディング。",
-    "updated_at": "2026-12-06"
+    "url": "https://dengekionline.com/special/content/maimai-musiclive/",
+    "notes": "『maimai』シリーズ14周年の稼動記念日に開催された音楽イベント。昼夜2公演でコンセプトが異なる。オールスタンディング。主催：KADOKAWA Game Linkage。",
+    "updated_at": "2026-12-07"
   },
   {
     "id": "2026-kenji-ito-gentle-echo-meets-seiken-densetsu",
@@ -45165,9 +45201,9 @@
         "prefecture": "大阪府"
       }
     ],
-    "url": "https://news.denfaminicogamer.jp/news/261031j",
+    "url": "https://x.com/yakitsuchinoko/status/2096162714746048755",
     "notes": "『ゼノギアス』サウンドトラック全曲をオーケストラと合唱で演奏。入場無料・全席指定（整理券制）。整理券配布は販売サービス変更のため12/15（火）に延期予定。未就学児入場不可",
-    "updated_at": "2026-12-06"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "2027-chrono-trigger-orchestra-concert-osaka",
