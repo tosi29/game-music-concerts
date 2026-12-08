@@ -13207,6 +13207,23 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2016-capcom-live-fukuoka",
+    "title": "CAPCOM LIVE！福岡公演",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performances": [
+      {
+        "date": "2016-12-25",
+        "start": "18:00",
+        "venue": "アクロス福岡シンフォニーホール",
+        "prefecture": "福岡県"
+      }
+    ],
+    "url": "https://www.acros.or.jp/events/8207.html",
+    "notes": "ロックバンドとオーケストラ、映像によるカプコン公式のゲームコンサート。",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "2016-game-symphony-japan-21st-persona",
     "title": "GAME SYMPHONY JAPAN 21st CONCERT ATLUS Special ～ペルソナ20周年記念～",
     "franchise": "ペルソナ",
@@ -17518,6 +17535,32 @@
     "notes": "入場無料。",
     "url": "https://ii-con.net/event.html?p=13",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-toukenranbu-ensoukai-fukuoka",
+    "title": "刀剣乱舞 宴奏会 福岡公演",
+    "franchise": "刀剣乱舞",
+    "format": "オーケストラ",
+    "series": [
+      "刀剣乱舞-ONLINE-"
+    ],
+    "performances": [
+      {
+        "date": "2018-05-02",
+        "start": "19:00",
+        "venue": "アクロス福岡シンフォニーホール",
+        "prefecture": "福岡県"
+      },
+      {
+        "date": "2018-05-03",
+        "start": "18:00",
+        "venue": "アクロス福岡シンフォニーホール",
+        "prefecture": "福岡県"
+      }
+    ],
+    "url": "https://www.acros.or.jp/events/9687.html",
+    "notes": "「刀剣乱舞-ONLINE-」3周年企画。和楽器とオーケストラによる公演。",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2018-jagmo-touhou-mugen-kyorakuen",
@@ -27854,9 +27897,9 @@
         "prefecture": "福岡県"
       }
     ],
-    "url": "https://www.concertsquare.jp/blog/2022/202208075.html",
+    "url": "https://www.acros.or.jp/events/12900.html",
     "notes": "2019年に設立された、福岡で初めてのゲーム・アニメ音楽を演奏する吹奏楽団のデビュー公演。「吹奏楽によるドラゴンクエスト Part.1」などを演奏。",
-    "updated_at": "2026-12-06"
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2022-kyushu-so-dq10-kurume",
@@ -44738,6 +44781,39 @@
     "url": "https://www.cityphil.jp/concert/detail.php?id=737",
     "notes": "曲目：すぎやまこういち／交響組曲「ドラゴンクエストⅪ」過ぎ去りし時を求めて。主催：一般社団法人東京シティ・フィルハーモニック管弦楽団。",
     "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-fukuoka-vgm-brass-3rd",
+    "title": "福岡ゲームミュージック吹奏楽団 第3回定期演奏会「明日の風が吹く」",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "ロマンシング サ・ガ",
+      "ロマンシング サ・ガ2",
+      "ロマンシング サ・ガ3",
+      "ファイナルファンタジーIV",
+      "ポケットモンスター 赤・緑",
+      "星のカービィ"
+    ],
+    "works": [
+      "ファイナルファンタジーIV"
+    ],
+    "performers": [
+      "福岡ゲームミュージック吹奏楽団"
+    ],
+    "performances": [
+      {
+        "date": "2026-09-20",
+        "start": "14:00",
+        "venue": "アクロス福岡 円形ホール",
+        "prefecture": "福岡県"
+      }
+    ],
+    "url": "https://fukuoka-vgm-concertband.jimdofree.com/%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%BC%E3%83%88-%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E5%87%BA%E6%BC%94%E6%83%85%E5%A0%B1/%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%BC%E3%83%88%E3%81%AE%E8%A9%B3%E7%B4%B0/",
+    "ticket_url": "https://teket.jp/18675/71740",
+    "notes": "第1部はアニメ音楽、第2部はゲーム音楽。ゲーム音楽は『ロマンシング サ・ガ』シリーズ、『FINAL FANTASY IV』など。",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2026-destiny8-the-first-live",
