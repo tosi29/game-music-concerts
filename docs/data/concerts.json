@@ -11093,6 +11093,35 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2016-jagmo-touhou-1",
+    "title": "東方Projectフルオーケストラ公演「JAGMO-幻想郷の交響楽団-」",
+    "franchise": "東方Project",
+    "format": "オーケストラ",
+    "series": [
+      "東方Project"
+    ],
+    "performers": [
+      "JAGMO"
+    ],
+    "performances": [
+      {
+        "date": "2016-05-03",
+        "start": "14:00",
+        "venue": "東京オペラシティ コンサートホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2016-05-03",
+        "start": "18:00",
+        "venue": "東京オペラシティ コンサートホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "昼夜2回公演。",
+    "url": "https://www.operacity.jp/concert/calendar/past/?year=2016&month=5&calendar=0",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "2016-century-so-dqvii-viii-ix",
     "title": "ドラゴンクエスト スペシャルコンサート 交響組曲「ドラゴンクエスト」VII・VIII・IX ベストセレクション",
     "franchise": "ドラゴンクエスト",
@@ -11121,6 +11150,35 @@
     ],
     "url": "http://sugimania.com/concert/2016.html",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-kancolle-3rd-anniversary-tokyo-phil",
+    "title": "「艦これ」3周年記念「艦これ」クラシックスタイルオーケストラ with 東京フィルハーモニー交響楽団",
+    "franchise": "艦隊これくしょん -艦これ-",
+    "format": "オーケストラ",
+    "series": [
+      "艦隊これくしょん -艦これ-"
+    ],
+    "performers": [
+      "東京フィルハーモニー交響楽団"
+    ],
+    "performances": [
+      {
+        "date": "2016-05-07",
+        "start": "14:00",
+        "venue": "東京オペラシティ コンサートホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2016-05-07",
+        "start": "19:00",
+        "venue": "東京オペラシティ コンサートホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "昼夜2回公演。",
+    "url": "https://www.operacity.jp/concert/calendar/past/?year=2016&month=5&calendar=0",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2016-njp-dqi-ii-iii",
@@ -12252,6 +12310,35 @@
     ],
     "url": "http://sugimania.com/concert/2016.html",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-jagmo-touhou-2",
+    "title": "東方Projectフルオーケストラ公演「幻想郷の交響楽団 ─ 弾幕輪舞曲 ─」",
+    "franchise": "東方Project",
+    "format": "オーケストラ",
+    "series": [
+      "東方Project"
+    ],
+    "performers": [
+      "JAGMO"
+    ],
+    "performances": [
+      {
+        "date": "2016-10-01",
+        "start": "14:00",
+        "venue": "東京オペラシティ コンサートホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2016-10-01",
+        "start": "18:00",
+        "venue": "東京オペラシティ コンサートホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "昼夜2回公演。",
+    "url": "https://www.operacity.jp/concert/calendar/past/?year=2016&month=10&calendar=0",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2016-zelda-30th-anniversary-concert",
@@ -14217,6 +14304,32 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2017-kancolle-grand-fleet-tour-tokyo",
+    "title": "「艦これ」公式クラシックスタイルオーケストラ Grand Fleet Tour 2017 東京公演",
+    "franchise": "艦隊これくしょん -艦これ-",
+    "format": "オーケストラ",
+    "series": [
+      "艦隊これくしょん -艦これ-"
+    ],
+    "performances": [
+      {
+        "date": "2017-04-30",
+        "start": "14:00",
+        "venue": "東京オペラシティ コンサートホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2017-04-30",
+        "start": "18:30",
+        "venue": "東京オペラシティ コンサートホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "昼夜2回公演。",
+    "url": "https://www.operacity.jp/concert/calendar/past/?year=2017&month=4&calendar=0",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "2017-cityphil-dqi-ii-iii",
     "title": "東京シティ・フィルのドラゴンクエスト 交響組曲「ドラゴンクエストⅠ～Ⅲ」ベストセレクション",
     "franchise": "ドラゴンクエスト",
@@ -14270,7 +14383,7 @@
   },
   {
     "id": "2017-jagmo-touhou-3",
-    "title": "東方Project × JAGMO『幻想郷の交響楽団』シリーズ第3弾",
+    "title": "東方Projectフルオーケストラ公演「幻想郷の交響楽団─夢幻狂奏曲─」",
     "franchise": "東方Project",
     "format": "オーケストラ",
     "series": [
@@ -14283,17 +14396,19 @@
       {
         "date": "2017-05-03",
         "venue": "東京オペラシティ コンサートホール",
-        "prefecture": "東京都"
+        "prefecture": "東京都",
+        "start": "14:00"
       },
       {
         "date": "2017-05-03",
         "venue": "東京オペラシティ コンサートホール",
-        "prefecture": "東京都"
+        "prefecture": "東京都",
+        "start": "18:00"
       }
     ],
     "notes": "昼夜2回公演。",
-    "url": "https://x.com/jagjagmo/status/813591115307749377",
-    "updated_at": "2026-12-07"
+    "url": "https://www.operacity.jp/concert/calendar/past/?year=2017&month=5&calendar=0",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2017-piano-collections-ffxv-concert",
@@ -19371,6 +19486,32 @@
     ],
     "url": "https://www.lapisdream.org/?page_id=1173",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-kancolle-year-end-jazz",
+    "title": "「艦これ」公式 大人のための年末JAZZ【JAZZとお酒と艦娘】スペシャルコンサート2018",
+    "franchise": "艦隊これくしょん -艦これ-",
+    "format": "バンド",
+    "series": [
+      "艦隊これくしょん -艦これ-"
+    ],
+    "performances": [
+      {
+        "date": "2018-12-28",
+        "start": "14:00",
+        "venue": "東京オペラシティ コンサートホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2018-12-28",
+        "start": "19:00",
+        "venue": "東京オペラシティ コンサートホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "昼夜2回公演。",
+    "url": "https://www.operacity.jp/concert/calendar/past/?year=2018&month=12&calendar=0",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2019-uematsu-works-tokyo-symphony",
