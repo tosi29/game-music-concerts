@@ -7241,6 +7241,33 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2014-brass-up-z",
+    "title": "BRASS UP！ Z～！！《ブラスサウンドで知る田中公平と伊藤賢治の正体》",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "performers": [
+      "渡邊一正（指揮）",
+      "東京佼成ウインドオーケストラ",
+      "田中公平",
+      "伊藤賢治",
+      "川村竜バンド",
+      "中川翔子",
+      "きただにひろし",
+      "富永TOMMY弘明"
+    ],
+    "performances": [
+      {
+        "date": "2014-04-20",
+        "open": "15:00",
+        "venue": "東京芸術劇場 コンサートホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.geigeki.jp/performance/20140420c/",
+    "notes": "作曲家の田中公平と伊藤賢治の作品を吹奏楽で演奏する公演。第1部・第2部は東京佼成ウインドオーケストラ、第3部は作曲者2人と川村竜バンドのライブ。",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "2014-final-symphony-tokyo",
     "title": "Final Symphony Tokyo music from FINAL FANTASY VI, VII, and X",
     "franchise": "ファイナルファンタジー",
@@ -7690,6 +7717,49 @@
     ],
     "url": "http://sugimania.com/concert/2014.html",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2014-press-start",
+    "title": "ファミ通 Presents PRESS START 2014 -Symphony of Games-",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "series": [
+      "大乱闘スマッシュブラザーズ",
+      "ペルソナ4",
+      "悪魔城ドラキュラX 月下の夜想曲",
+      "世界樹の迷宮",
+      "幻想水滸伝",
+      "討鬼伝",
+      "討鬼伝 極",
+      "ポケットモンスター X・Y",
+      "ファイナルファンタジーXIII"
+    ],
+    "works": [
+      "ファイナルファンタジーXIII"
+    ],
+    "performers": [
+      "竹本泰蔵（指揮）",
+      "神奈川フィルハーモニー管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2014-09-13",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "東京芸術劇場 コンサートホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2014-09-13",
+        "open": "18:00",
+        "start": "18:30",
+        "venue": "東京芸術劇場 コンサートホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.geigeki.jp/performance/20140913c/",
+    "notes": "ゲーム音楽のオーケストラコンサート「PRESS START」の2014年公演。昼夜2回公演。演奏曲は公式サイトの公演の記録に掲載。",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2014-tmbq-dqx-0923",
@@ -9577,6 +9647,51 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2015-press-start",
+    "title": "ファミ通 Presents PRESS START 2015 -Symphony of Games-",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "series": [
+      "スーパーマリオブラザーズ",
+      "俺の屍を越えてゆけ",
+      "ゼノブレイド",
+      "MOTHER",
+      "ゼルダの伝説",
+      "リズム天国",
+      "ファイナルファンタジーVIII",
+      "聖剣伝説 レジェンド オブ マナ",
+      "クロノ・トリガー",
+      "クロノ・クロス",
+      "ワンダと巨像"
+    ],
+    "works": [
+      "ファイナルファンタジーVIII"
+    ],
+    "performers": [
+      "竹本泰蔵（指揮）",
+      "神奈川フィルハーモニー管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2015-08-08",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "東京芸術劇場 コンサートホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2015-08-08",
+        "open": "18:00",
+        "start": "18:30",
+        "venue": "東京芸術劇場 コンサートホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.geigeki.jp/performance/20150808c/",
+    "notes": "2006年から続いた「PRESS START」の最後の公演。昼夜2回公演。",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "2015-kyushu-so-dqvi",
     "title": "ドラゴンクエストの世界 ～すぎやまこういちと九州交響楽団～ 交響組曲「ドラゴンクエストⅥ」幻の大地",
     "franchise": "ドラゴンクエスト",
@@ -10000,6 +10115,28 @@
     "notes": "元データイーストのサウンドチームで結成されたゲーマデリックのトーク&ライブ。",
     "url": "http://www.loft-prj.co.jp/schedule/naked/37007",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2015-game-symphony-japan-14th-sega",
+    "title": "GAME SYMPHONY JAPAN 14th CONCERT SEGA Special vol.1",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "performers": [
+      "志村健一（指揮）",
+      "東京室内管弦楽団",
+      "東京混声合唱団"
+    ],
+    "performances": [
+      {
+        "date": "2015-10-10",
+        "open": "15:45",
+        "venue": "東京芸術劇場 コンサートホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.geigeki.jp/performance/20151010c/",
+    "notes": "セガ作品の音楽を演奏するコンサート。",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2015-cosmosky-revival",
@@ -10824,6 +10961,37 @@
     ],
     "url": "http://sugimania.com/concert/2016.html",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-game-symphony-japan-16th",
+    "title": "GAME SYMPHONY JAPAN 16th CONCERT",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "series": [
+      "ファイナルファンタジーVII",
+      "ワイルドアームズ"
+    ],
+    "works": [
+      "ファイナルファンタジーVII"
+    ],
+    "performers": [
+      "志村健一（指揮）",
+      "東京室内管弦楽団",
+      "東京混声合唱団",
+      "待山一生",
+      "Ryuta",
+      "MEINEMEINUNG"
+    ],
+    "performances": [
+      {
+        "date": "2016-04-09",
+        "open": "17:00",
+        "venue": "東京芸術劇場 コンサートホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.geigeki.jp/performance/20160409c/",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2016-nier-music-concert-talk-live",
@@ -11951,6 +12119,30 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2016-game-symphony-japan-18th-persona",
+    "title": "GAME SYMPHONY JAPAN 18th CONCERT",
+    "franchise": "ペルソナ",
+    "format": "オーケストラ",
+    "series": [
+      "ペルソナ シリーズ"
+    ],
+    "performers": [
+      "志村健一（指揮）",
+      "東京室内管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2016-08-13",
+        "open": "17:00",
+        "venue": "東京芸術劇場 コンサートホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.geigeki.jp/performance/20160813c/",
+    "notes": "「ペルソナ」シリーズ全作品のゲーム内の楽曲を演奏するコンサート。",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "2016-kyushu-so-dqvii",
     "title": "ドラゴンクエストコンサート 交響組曲「ドラゴンクエストⅦ」エデンの戦士たち",
     "franchise": "ドラゴンクエスト",
@@ -12310,6 +12502,31 @@
     ],
     "url": "http://sugimania.com/concert/2016.html",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-otomate-symphonic-concert",
+    "title": "オトメイト シンフォニックコンサート",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "series": [
+      "薄桜鬼",
+      "AMNESIA",
+      "Code:Realize ～創世の姫君～"
+    ],
+    "performers": [
+      "藤原いくろう（指揮）",
+      "東京ニューシティ管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2016-09-19",
+        "venue": "東京芸術劇場 コンサートホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.geigeki.jp/performance/20160919c/",
+    "notes": "女性向けゲームブランド「オトメイト」の作品のテーマ曲などをオーケストラで演奏するコンサート。",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2016-jagmo-touhou-2",
@@ -15405,6 +15622,42 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2017-jagmo-tabibito-tsuisou-kumikyoku",
+    "title": "JAGMO「旅人達の追想組曲」",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "performers": [
+      "永峰大輔（指揮）",
+      "JAGMO"
+    ],
+    "performances": [
+      {
+        "date": "2017-08-26",
+        "open": "12:30",
+        "start": "13:00",
+        "venue": "東京芸術劇場 コンサートホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2017-08-26",
+        "open": "16:30",
+        "start": "17:00",
+        "venue": "東京芸術劇場 コンサートホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2017-08-27",
+        "open": "12:30",
+        "start": "13:00",
+        "venue": "東京芸術劇場 コンサートホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.geigeki.jp/performance/20170826c/",
+    "notes": "3回公演。",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "2017-key-sounds-label-release-party",
     "title": "Key Sounds Label Release Party 2017",
     "franchise": "複数作品",
@@ -18292,6 +18545,55 @@
     ],
     "url": "http://sugimania.com/concert/2018.html",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-famitsu-concert-dot-rpg",
+    "title": "ファミ通コンサート 音楽で巡るドット絵RPGの遺伝子",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "series": [
+      "幻想水滸伝",
+      "ファンタシースターII 還らざる時の終わりに",
+      "シャイニング＆ザ・ダクネス",
+      "真・女神転生",
+      "UNDERTALE",
+      "天外魔境 ZIRIA",
+      "天外魔境 風雲カブキ伝",
+      "魔界塔士 Sa・Ga",
+      "Sa・Ga2 秘宝伝説",
+      "時空の覇者 Sa・Ga3［完結編］",
+      "ファイナルファンタジーI",
+      "ファイナルファンタジーII",
+      "ファイナルファンタジーIII"
+    ],
+    "works": [
+      "ファイナルファンタジーI",
+      "ファイナルファンタジーII",
+      "ファイナルファンタジーIII"
+    ],
+    "performers": [
+      "竹本泰蔵（指揮）",
+      "ファミ通コンサート楽団"
+    ],
+    "performances": [
+      {
+        "date": "2018-08-12",
+        "open": "13:00",
+        "start": "14:00",
+        "venue": "東京オペラシティ コンサートホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2018-08-12",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "東京オペラシティ コンサートホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.famitsu.com/news/201807/21161194.html",
+    "notes": "ドット絵のRPGの音楽をオーケストラ用に編曲して演奏するコンサート。昼夜2回公演。音楽監督は深澤恵梨香。",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2018-music-4gamer-3-bungo-alchemist",
@@ -21812,32 +22114,35 @@
   },
   {
     "id": "2019-dolls-frontline-orchestra-concert",
-    "title": "「ドールズフロントライン」オーケストラコンサート「人形×彼岸花」",
+    "title": "「ドールズ・フロント・ライン」オーケストラコンサート「人形×彼岸花」",
     "franchise": "ドールズフロントライン",
     "format": "オーケストラ",
     "series": [
       "ドールズフロントライン"
     ],
     "performers": [
-      "東京交響楽団",
-      "東響コーラス",
-      "永峰大輔（指揮）"
+      "永峰大輔（指揮）",
+      "東京交響楽団"
     ],
     "performances": [
       {
         "date": "2019-08-08",
+        "open": "13:00",
+        "start": "14:00",
         "venue": "東京芸術劇場 コンサートホール",
         "prefecture": "東京都"
       },
       {
         "date": "2019-08-08",
+        "open": "18:00",
+        "start": "19:00",
         "venue": "東京芸術劇場 コンサートホール",
         "prefecture": "東京都"
       }
     ],
-    "url": "https://www.4gamer.net/games/405/G040593/20190516163/",
+    "url": "https://www.geigeki.jp/performance/20190808c/",
     "notes": "2018年の上海公演に続く日本公演。昼夜2回公演。",
-    "updated_at": "2026-12-06"
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2019-mh-shuryo-ongakusai",
