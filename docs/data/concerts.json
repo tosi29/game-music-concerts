@@ -2700,6 +2700,10 @@
     "series": [
       "サクラ大戦3",
       "ドラゴンクエストV",
+      "ファイナルファンタジーIV",
+      "ファイナルファンタジーV",
+      "ファイナルファンタジーVI",
+      "ファイナルファンタジーIX",
       "ゼルダの伝説 時のオカリナ",
       "MOTHER",
       "ポケットモンスター",
@@ -2714,13 +2718,17 @@
         "venue": "江戸川区総合文化センター 小ホール",
         "prefecture": "東京都",
         "works": [
-          "ドラゴンクエストV"
+          "ドラゴンクエストV",
+          "ファイナルファンタジーIV",
+          "ファイナルファンタジーV",
+          "ファイナルファンタジーVI",
+          "ファイナルファンタジーIX"
         ]
       }
     ],
     "notes": "アニメ・ゲーム音楽を演奏。ゲーム音楽は『サクラ大戦3』『ドラゴンクエストV』『ゼルダの伝説 時のオカリナ』『MOTHER』『ファイナルファンタジー』シリーズ、『東方妖々夢』など。",
     "url": "https://recette-amuze.jp/concert/3rd_concert.html",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2009-family-classic-23",
@@ -6071,6 +6079,31 @@
     "notes": "任天堂作品の音楽を演奏するアマチュアオーケストラの演奏会。入場無料。",
     "url": "http://orchestraannin.web.fc2.com/concert.html",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2013-gensokyo-so",
+    "title": "幻想郷交響楽団 演奏会2013",
+    "franchise": "東方Project",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "東方Project"
+    ],
+    "performers": [
+      "幻想郷交響楽団"
+    ],
+    "performances": [
+      {
+        "date": "2013-06-23",
+        "open": "13:00",
+        "start": "13:30",
+        "venue": "かつしかシンフォニーヒルズ モーツァルトホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "東方Projectの楽曲をオーケストラで演奏。交響曲『幻想郷世界』、木管八重奏曲『神霊廟の尸解仙』ほか。",
+    "url": "https://gensokyoorch.ohuda.com/past_concert.html",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2013-tokyo-fantastic-brass-10th-anniversary",
@@ -15933,6 +15966,31 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2018-gensokyo-so",
+    "title": "幻想郷交響楽団 演奏会2018",
+    "franchise": "東方Project",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "東方Project"
+    ],
+    "performers": [
+      "幻想郷交響楽団"
+    ],
+    "performances": [
+      {
+        "date": "2018-01-21",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "武蔵野市民文化会館 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "東方Projectの楽曲をオーケストラで演奏。「KONTRAST01::double heroine - Side R」、序曲「古明地フーガ」ほか。",
+    "url": "https://gensokyoorch.ohuda.com/past_concert.html",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "2018-njbp-live-9-konami",
     "title": "NJBP Live! #9 KONAMI MUSIC!",
     "franchise": "複数作品",
@@ -18803,6 +18861,34 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2019-figaro-orchestra-ff6",
+    "title": "フィガロ王立管弦楽団 演奏会",
+    "franchise": "ファイナルファンタジー",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーVI"
+    ],
+    "performers": [
+      "フィガロ王立管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2019-01-26",
+        "open": "14:00",
+        "start": "15:00",
+        "venue": "新宿文化センター 大ホール",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジーVI"
+        ]
+      }
+    ],
+    "notes": "『ファイナルファンタジーVI』の演奏会。入場無料（チケット制）。",
+    "url": "https://figarosymphony.web.fc2.com/concert.html",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "2019-cityphil-dq9-shinjuku",
     "title": "東京シティ・フィルのドラゴンクエスト 交響組曲「ドラゴンクエストⅨ」星空の守り人",
     "franchise": "ドラゴンクエスト",
@@ -19437,6 +19523,59 @@
     "url": "http://sugimania.com/concert/2019.html",
     "notes": "第2部で金管五重奏による「ドラゴンクエストIII & XI」を演奏。",
     "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2019-star-dust-strings-1st",
+    "title": "Star Dust Strings Orchestra 第1回演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーI",
+      "ファイナルファンタジーII",
+      "ファイナルファンタジーIII",
+      "ファイナルファンタジーIV",
+      "ファイナルファンタジーV",
+      "ファイナルファンタジーVI",
+      "ファイナルファンタジーVII",
+      "ファイナルファンタジーVIII",
+      "ファイナルファンタジーIX",
+      "ファイナルファンタジーX",
+      "ファイナルファンタジーXI",
+      "ファイナルファンタジーXII",
+      "ファイナルファンタジーXIII",
+      "UNDERTALE",
+      "ゼルダの伝説 ブレス オブ ザ ワイルド",
+      "ブレイブリーデフォルト"
+    ],
+    "performers": [
+      "Star Dust Strings Orchestra"
+    ],
+    "performances": [
+      {
+        "date": "2019-03-10",
+        "venue": "江戸川区総合文化センター 小ホール",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジーI",
+          "ファイナルファンタジーII",
+          "ファイナルファンタジーIII",
+          "ファイナルファンタジーIV",
+          "ファイナルファンタジーV",
+          "ファイナルファンタジーVI",
+          "ファイナルファンタジーVII",
+          "ファイナルファンタジーVIII",
+          "ファイナルファンタジーIX",
+          "ファイナルファンタジーX",
+          "ファイナルファンタジーXI",
+          "ファイナルファンタジーXII",
+          "ファイナルファンタジーXIII"
+        ]
+      }
+    ],
+    "notes": "弦楽オーケストラ。第1部は「ファイナルファンタジー」シリーズ（I〜XIII）の組曲。",
+    "url": "https://starduststringsinf.wixsite.com/home/blank-2",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2019-century-so-dq1-3-katsuragi",
@@ -20462,6 +20601,36 @@
     "url": "https://game.watch.impress.co.jp/docs/news/1190550.html",
     "notes": "ビジュアルアーツの Key ブランド20周年を記念したオーケストラ・コンサート。",
     "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2019-memories-key",
+    "title": "吹奏楽団「思い出の鍵」 鍵の思い出音楽会 〜さしずめ僕たちは〜",
+    "franchise": "Key作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "Kanon",
+      "AIR",
+      "CLANNAD",
+      "planetarian ～ちいさなほしのゆめ～",
+      "リトルバスターズ！",
+      "Rewrite",
+      "Summer Pockets",
+      "Angel Beats!",
+      "Charlotte"
+    ],
+    "performers": [
+      "吹奏楽団「思い出の鍵」"
+    ],
+    "performances": [
+      {
+        "date": "2019-06-29",
+        "prefecture": "兵庫県"
+      }
+    ],
+    "notes": "Key作品の楽曲だけを演奏する吹奏楽団の初演。兵庫県伊丹市で開催。2023年1月に東京で再演された。",
+    "url": "https://memories-key.com/concert.html",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2019-kyoto-so-dq6",
@@ -34294,6 +34463,33 @@
     "url": "http://sugimania.com/concert/2024.html",
     "notes": "主催：石川テレビ放送、北陸中日新聞。",
     "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-star-dust-strings-4th",
+    "title": "Star Dust Strings Orchestra 第4回演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "聖剣伝説 LEGEND OF MANA",
+      "ファイナルファンタジーX"
+    ],
+    "performers": [
+      "Star Dust Strings Orchestra"
+    ],
+    "performances": [
+      {
+        "date": "2024-12-21",
+        "venue": "横浜みなとみらいホール 小ホール",
+        "prefecture": "神奈川県",
+        "works": [
+          "ファイナルファンタジーX"
+        ]
+      }
+    ],
+    "notes": "弦楽オーケストラ。",
+    "url": "https://starduststringsinf.wixsite.com/home/s-projects-basic",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2024-yamakyo-dq-koriyama",
