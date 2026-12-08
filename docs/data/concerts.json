@@ -12540,6 +12540,30 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2016-musicengine-1st-estpolis2",
+    "title": "MUSICエンジン 第1回演奏会",
+    "franchise": "エストポリス伝記",
+    "format": "オーケストラ",
+    "series": [
+      "エストポリス伝記II"
+    ],
+    "performers": [
+      "MUSICエンジン"
+    ],
+    "performances": [
+      {
+        "date": "2016-11-12",
+        "open": "13:00",
+        "start": "14:00",
+        "venue": "三鷹市芸術文化センター 風のホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "『エストポリス伝記II』の楽曲を演奏。開演前に作曲者・塩生康範のプレトークあり。",
+    "url": "https://musicengine-info.net/live",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "2016-cityphil-dqi-ii-iii",
     "title": "東京シティ・フィルのドラゴンクエスト 交響組曲「ドラゴンクエストⅠ～Ⅵ」ベストセレクション",
     "franchise": "ドラゴンクエスト",
@@ -13702,6 +13726,31 @@
     ],
     "notes": "東京藝術大学の学生・卒業生有志によるゲーム音楽の演奏会。オーケストラと映像に、邦楽科の和楽器が加わる。主催：東京藝術大学演奏藝術センター、東京藝術大学音楽学部。入場無料（往復はがきで申し込み）。",
     "url": "http://www.geidai.ac.jp/container/sogakudo/53418.html",
+    "updated_at": "2026-12-08"
+  },
+  {
+    "id": "2017-musicengine-2nd",
+    "title": "MUSICエンジン 第二回演奏会",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "series": [
+      "ルドラの秘宝",
+      "ブレス オブ ファイア 竜の戦士"
+    ],
+    "performers": [
+      "MUSICエンジン"
+    ],
+    "performances": [
+      {
+        "date": "2017-04-01",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "清瀬けやきホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "『ルドラの秘宝』と『ブレス オブ ファイア 竜の戦士』の楽曲を演奏。",
+    "url": "https://musicengine-info.net/2ndlive",
     "updated_at": "2026-12-08"
   },
   {
@@ -15242,6 +15291,37 @@
     ],
     "url": "http://concert.harimusic.net/",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-musicengine-3rd-undertale",
+    "title": "MUSICエンジン 第三回演奏会",
+    "franchise": "UNDERTALE",
+    "format": "オーケストラ",
+    "series": [
+      "UNDERTALE"
+    ],
+    "performers": [
+      "MUSICエンジン"
+    ],
+    "performances": [
+      {
+        "date": "2017-09-23",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "三鷹市芸術文化センター 風のホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2017-09-23",
+        "open": "17:30",
+        "start": "18:00",
+        "venue": "三鷹市芸術文化センター 風のホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "『UNDERTALE』の楽曲を演奏。昼公演と夜公演は同じ内容。",
+    "url": "https://musicengine-info.net/3rdlive",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2017-njbp-concert-0-hisho",
@@ -17269,6 +17349,37 @@
     "notes": "美少女ゲームの主題歌を歌うアーティストが出演するライブ。",
     "url": "http://bgmlive.info/2018/",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-musicengine-5th-undertale",
+    "title": "MUSICエンジン 第五回演奏会",
+    "franchise": "UNDERTALE",
+    "format": "オーケストラ",
+    "series": [
+      "UNDERTALE"
+    ],
+    "performers": [
+      "MUSICエンジン"
+    ],
+    "performances": [
+      {
+        "date": "2018-05-19",
+        "open": "13:15",
+        "start": "14:00",
+        "venue": "東京オペラシティ コンサートホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2018-05-19",
+        "open": "17:15",
+        "start": "18:00",
+        "venue": "東京オペラシティ コンサートホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "『UNDERTALE』の楽曲を演奏。昼公演と夜公演は同じ内容で、開演前にプレコンサートあり。",
+    "url": "https://musicengine-info.net/live2018",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2018-the-primals-zepp-tour-trial-by-shadow",
@@ -33783,6 +33894,44 @@
     "url": "https://genshin-symphony.com/gc2024/",
     "notes": "「原神」のワールドコンサートツアーの日本公演。",
     "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2024-musicengine-12th-heracles",
+    "title": "MUSICエンジン 第十二回演奏会",
+    "franchise": "ヘラクレスの栄光",
+    "format": "オーケストラ",
+    "series": [
+      "ヘラクレスの栄光 III 神々の沈黙",
+      "ヘラクレスの栄光 IV 神々からの贈り物"
+    ],
+    "performers": [
+      "MUSICエンジン"
+    ],
+    "performances": [
+      {
+        "date": "2024-09-07",
+        "open": "13:00",
+        "start": "14:00",
+        "venue": "三鷹市芸術文化センター 風のホール",
+        "prefecture": "東京都",
+        "works": [
+          "ヘラクレスの栄光 III 神々の沈黙"
+        ]
+      },
+      {
+        "date": "2024-09-07",
+        "open": "16:00",
+        "start": "16:30",
+        "venue": "三鷹市芸術文化センター 風のホール",
+        "prefecture": "東京都",
+        "works": [
+          "ヘラクレスの栄光 IV 神々からの贈り物"
+        ]
+      }
+    ],
+    "notes": "昼公演は『ヘラクレスの栄光 III 神々の沈黙』、夜公演は『ヘラクレスの栄光 IV 神々からの贈り物』の楽曲を演奏。作曲者の桃井聖司・酒井省吾が登壇。",
+    "url": "https://musicengine-info.net/12thlive",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2024-njbp-live-13-okhotsk",
