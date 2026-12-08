@@ -14488,6 +14488,35 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2017-tso-dq-1-3-best",
+    "title": "東京交響楽団 Presents ドラゴンクエスト・コンサート",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
+    "series": [
+      "ドラゴンクエスト"
+    ],
+    "performers": [
+      "東京交響楽団",
+      "柴田真郁（指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2017-06-16",
+        "start": "19:00",
+        "venue": "すみだトリフォニーホール 大ホール",
+        "prefecture": "東京都",
+        "works": [
+          "ドラゴンクエストI",
+          "ドラゴンクエストII",
+          "ドラゴンクエストIII"
+        ]
+      }
+    ],
+    "notes": "交響組曲「ドラゴンクエスト」Ⅰ･Ⅱ･Ⅲベスト・セレクションを演奏。",
+    "url": "https://tokyosymphony.jp/concert/13299/",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "2017-dengeki-game-music-live-shoka",
     "title": "電撃ゲームミュージックライブ ～初夏の陣～",
     "franchise": "複数作品",
