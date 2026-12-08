@@ -24100,6 +24100,37 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2020-idolish7-orchestra",
+    "title": "アイドリッシュセブン オーケストラ",
+    "franchise": "アイドリッシュセブン",
+    "format": "オーケストラ",
+    "series": [
+      "アイドリッシュセブン"
+    ],
+    "performers": [
+      "粟辻聡（指揮）",
+      "東京フィルハーモニー交響楽団"
+    ],
+    "performances": [
+      {
+        "date": "2020-02-06",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "パシフィコ横浜 国立大ホール",
+        "prefecture": "神奈川県"
+      },
+      {
+        "date": "2020-02-07",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "パシフィコ横浜 国立大ホール",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "url": "https://www.idolish7-orchestra.com/assets/data/news_1st.html",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "2020-shudengen-ensemble-9th",
     "title": "シュデンゲンアンサンブル 第九回演奏会",
     "franchise": "複数作品",
@@ -24959,6 +24990,37 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2020-idolish7-orchestra-encore",
+    "title": "アイドリッシュセブン オーケストラ アンコール公演",
+    "franchise": "アイドリッシュセブン",
+    "format": "オーケストラ",
+    "series": [
+      "アイドリッシュセブン"
+    ],
+    "performers": [
+      "粟辻聡（指揮）",
+      "日本センチュリー交響楽団"
+    ],
+    "performances": [
+      {
+        "date": "2020-11-14",
+        "open": "17:15",
+        "start": "19:00",
+        "venue": "グランキューブ大阪 メインホール",
+        "prefecture": "大阪府"
+      },
+      {
+        "date": "2020-11-15",
+        "open": "13:15",
+        "start": "15:00",
+        "venue": "グランキューブ大阪 メインホール",
+        "prefecture": "大阪府"
+      }
+    ],
+    "url": "https://www.idolish7-orchestra.com/assets/data/news_1st.html",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "2020-onion-str-8th",
     "title": "オニオン弦楽合奏団 第八回演奏会",
     "franchise": "サガ",
@@ -25363,6 +25425,66 @@
     ],
     "url": "https://cityphil.jp/news/detail.php?id=305",
     "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2021-idolish7-orchestra-second-symphony",
+    "title": "アイドリッシュセブン オーケストラ -Second SYMPHONY-",
+    "franchise": "アイドリッシュセブン",
+    "format": "オーケストラ",
+    "series": [
+      "アイドリッシュセブン"
+    ],
+    "performers": [
+      "粟辻聡（指揮）",
+      "東京フィルハーモニー交響楽団（横浜公演）",
+      "セントラル愛知交響楽団（名古屋公演）"
+    ],
+    "performances": [
+      {
+        "date": "2021-03-06",
+        "open": "16:00",
+        "start": "17:00",
+        "venue": "フェニーチェ堺（堺市民芸術文化ホール）",
+        "prefecture": "大阪府"
+      },
+      {
+        "date": "2021-03-07",
+        "open": "14:00",
+        "start": "15:00",
+        "venue": "フェニーチェ堺（堺市民芸術文化ホール）",
+        "prefecture": "大阪府"
+      },
+      {
+        "date": "2021-04-08",
+        "open": "17:30",
+        "start": "19:00",
+        "venue": "パシフィコ横浜 国立大ホール",
+        "prefecture": "神奈川県"
+      },
+      {
+        "date": "2021-04-09",
+        "open": "17:30",
+        "start": "19:00",
+        "venue": "パシフィコ横浜 国立大ホール",
+        "prefecture": "神奈川県"
+      },
+      {
+        "date": "2021-04-17",
+        "open": "16:30",
+        "start": "18:00",
+        "venue": "仙台サンプラザホール",
+        "prefecture": "宮城県"
+      },
+      {
+        "date": "2021-07-11",
+        "open": "16:00",
+        "start": "17:00",
+        "venue": "愛知県芸術劇場 大ホール",
+        "prefecture": "愛知県"
+      }
+    ],
+    "url": "https://www.idolish7-orchestra.com/assets/data/news_2nd-3rd.html",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2021-tmbq-kyoto-9th",
@@ -27652,6 +27774,51 @@
     "url": "https://www.tkwo.jp/concert/2022/",
     "notes": "すぎやまこういち作曲・真島俊夫編曲の吹奏楽版を演奏。",
     "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2022-idolish7-orchestra-third-symphony",
+    "title": "アイドリッシュセブン オーケストラ -Third SYMPHONY-",
+    "franchise": "アイドリッシュセブン",
+    "format": "オーケストラ",
+    "series": [
+      "アイドリッシュセブン"
+    ],
+    "performers": [
+      "西谷亮（指揮）",
+      "新日本フィルハーモニー交響楽団"
+    ],
+    "performances": [
+      {
+        "date": "2022-04-23",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "グランキューブ大阪 メインホール",
+        "prefecture": "大阪府"
+      },
+      {
+        "date": "2022-04-29",
+        "open": "17:45",
+        "start": "19:00",
+        "venue": "Bunkamura オーチャードホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2022-04-30",
+        "open": "12:15",
+        "start": "13:30",
+        "venue": "Bunkamura オーチャードホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2022-04-30",
+        "open": "16:45",
+        "start": "18:00",
+        "venue": "Bunkamura オーチャードホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.idolish7-orchestra.com/assets/data/news_2nd-3rd.html",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2022-touhou-orchestra-concert-online",
