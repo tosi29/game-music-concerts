@@ -2832,7 +2832,7 @@
   },
   {
     "id": "2009-tokyo-so-dqix",
-    "title": "東京交響楽団 札幌公演 すぎやまこういちがやってきた！ ～ヒット曲からドラゴンクエストまで～",
+    "title": "東京都交響楽団 札幌公演 すぎやまこういちがやってきた！ ～ヒット曲からドラゴンクエストまで～",
     "franchise": "ドラゴンクエスト",
     "format": "オーケストラ",
     "series": [
@@ -2854,7 +2854,7 @@
       }
     ],
     "url": "http://sugimania.com/concert/2009.html",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2009-video-games-live-japan",
@@ -6902,6 +6902,44 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2014-cityphil-dqiv-shinjuku-yokosuka",
+    "title": "東京シティ・フィルのドラゴンクエスト 交響組曲「ドラゴンクエストIV」導かれし者たち",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
+    "series": [
+      "ドラゴンクエスト"
+    ],
+    "performers": [
+      "東京シティ・フィルハーモニック管弦楽団",
+      "井田勝大（指揮・トーク）"
+    ],
+    "performances": [
+      {
+        "date": "2014-01-12",
+        "open": "13:00",
+        "start": "14:00",
+        "venue": "新宿文化センター 大ホール",
+        "prefecture": "東京都",
+        "works": [
+          "ドラゴンクエストIV"
+        ]
+      },
+      {
+        "date": "2014-01-13",
+        "open": "13:00",
+        "start": "14:00",
+        "venue": "横須賀芸術劇場 大劇場",
+        "prefecture": "神奈川県",
+        "works": [
+          "ドラゴンクエストIV"
+        ]
+      }
+    ],
+    "notes": "文化庁「平成25年度劇場・音楽堂等活性化事業」として東京と横須賀で開催。",
+    "url": "https://www.dragonquest.jp/news/detail/950/",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "2014-one-night-rebirth-again",
     "title": "One Night Re:Birth Again",
     "franchise": "サガ",
@@ -8341,6 +8379,33 @@
     "notes": "「Vitamin」シリーズの主題歌やゲームBGMをオーケストラで演奏するコンサート。朗読劇つき（声の出演は音声のみ）。",
     "url": "http://www.d3p.co.jp/otome/event/file/v_orche2/",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2015-cityphil-dqv-shinjuku",
+    "title": "東京シティ・フィルのドラゴンクエスト 交響組曲「ドラゴンクエストⅤ」天空の花嫁",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
+    "series": [
+      "ドラゴンクエスト"
+    ],
+    "performers": [
+      "東京シティ・フィルハーモニック管弦楽団",
+      "井田勝大（指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2015-01-11",
+        "open": "13:00",
+        "start": "14:00",
+        "venue": "新宿文化センター 大ホール",
+        "prefecture": "東京都",
+        "works": [
+          "ドラゴンクエストV"
+        ]
+      }
+    ],
+    "url": "https://www.dragonquest.jp/news/detail/1215/",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2015-distant-worlds-the-journey-of-100",
@@ -9792,6 +9857,33 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2015-cityphil-dqv-ichikawa",
+    "title": "東京シティ・フィルのドラゴンクエスト 交響組曲「ドラゴンクエストⅤ」天空の花嫁",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
+    "series": [
+      "ドラゴンクエスト"
+    ],
+    "performers": [
+      "東京シティ・フィルハーモニック管弦楽団",
+      "井田勝大（指揮・トーク）"
+    ],
+    "performances": [
+      {
+        "date": "2015-09-20",
+        "open": "13:00",
+        "start": "14:00",
+        "venue": "市川市文化会館 大ホール",
+        "prefecture": "千葉県",
+        "works": [
+          "ドラゴンクエストV"
+        ]
+      }
+    ],
+    "url": "https://www.dragonquest.jp/news/detail/1440/",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "2015-super-mario-30th-live",
     "title": "スーパーマリオ30周年記念ライブ",
     "franchise": "スーパーマリオ",
@@ -10296,6 +10388,33 @@
     "notes": "新日本BGMフィルの小編成によるサロンコンサート。編成は金管四重奏。",
     "url": "https://njbp.org/concert/plus11/",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-cityphil-dqvi-shinjuku",
+    "title": "東京シティ・フィルのドラゴンクエスト 交響組曲「ドラゴンクエストVI」幻の大地",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
+    "series": [
+      "ドラゴンクエスト"
+    ],
+    "performers": [
+      "東京シティ・フィルハーモニック管弦楽団",
+      "井田勝大（指揮・トーク）"
+    ],
+    "performances": [
+      {
+        "date": "2016-01-10",
+        "open": "13:00",
+        "start": "14:00",
+        "venue": "新宿文化センター 大ホール",
+        "prefecture": "東京都",
+        "works": [
+          "ドラゴンクエストVI"
+        ]
+      }
+    ],
+    "url": "https://www.dragonquest.jp/news/detail/1533/",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2016-game-game-game-3",
@@ -22524,6 +22643,36 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2019-dq-wind-orchestra-concert-tkwo-bunkyo",
+    "title": "「ドラゴンクエスト」ウインドオーケストラコンサート 吹奏楽による「ドラゴンクエストVII, VIII, IX」",
+    "franchise": "ドラゴンクエスト",
+    "format": "吹奏楽",
+    "series": [
+      "ドラゴンクエスト"
+    ],
+    "performers": [
+      "東京佼成ウインドオーケストラ",
+      "永峰大輔（指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2019-11-10",
+        "open": "14:30",
+        "start": "15:00",
+        "venue": "文京シビックホール 大ホール",
+        "prefecture": "東京都",
+        "works": [
+          "ドラゴンクエストVII",
+          "ドラゴンクエストVIII",
+          "ドラゴンクエストIX"
+        ]
+      }
+    ],
+    "notes": "2019年5月に初演したプログラムの再演。",
+    "url": "https://www.dragonquest.jp/news/detail/3074/",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "2019-dainashi-band-aki-no-dai-kanshasai",
     "title": "秋のダイ感謝祭",
     "franchise": "複数作品",
@@ -29718,6 +29867,31 @@
     "url": "https://prtimes.jp/main/html/rd/p/000002226.000012949.html",
     "notes": "作曲家・田中公平のピアノと歌によるピアノクインテットのコンサート。『サクラ大戦』シリーズのほか、アニメの楽曲も演奏。",
     "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2023-osaka-phil-dq-special-biwako",
+    "title": "大阪フィルハーモニー交響楽団 ドラゴンクエスト・スペシャルコンサート",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
+    "series": [
+      "ドラゴンクエスト"
+    ],
+    "performers": [
+      "大阪フィルハーモニー交響楽団",
+      "角田鋼亮（指揮）"
+    ],
+    "performances": [
+      {
+        "date": "2023-05-07",
+        "open": "14:15",
+        "start": "15:00",
+        "venue": "滋賀県立芸術劇場びわ湖ホール 大ホール",
+        "prefecture": "滋賀県"
+      }
+    ],
+    "notes": "交響組曲「ドラゴンクエスト」スペシャルセレクションを演奏。",
+    "url": "https://www.dragonquest.jp/news/detail/3785/",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2023-shikashi-mp-12th",
