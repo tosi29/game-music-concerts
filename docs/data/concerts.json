@@ -19941,9 +19941,9 @@
         "prefecture": "東京都"
       }
     ],
-    "url": "https://anime.eiga.com/event/135483/",
+    "url": "https://www.4gamer.net/music/R4GT/",
     "notes": "Web ラジオ番組「RADIO 4Gamer Tap（仮）」の特別コンサート。ゲーム音楽を中心に、トークを交えて演奏。",
-    "updated_at": "2026-12-06"
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2019-tokyo-game-tact",
@@ -23024,9 +23024,9 @@
         "prefecture": "東京都"
       }
     ],
-    "url": "https://www.famitsu.com/news/202009/15205787.html",
+    "url": "https://kyodonewsprwire.jp/release/202009144297",
     "notes": "ゲームの映像に合わせてオーケストラが演奏するコンサート。東京公演は4年連続。初のライブ配信あり。主催：キョードー東京。",
-    "updated_at": "2026-12-06"
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2020-oek-uematsu-nobuo",
@@ -23442,9 +23442,9 @@
         "start": "17:00"
       }
     ],
-    "url": "https://www.famitsu.com/news/202101/30213627.html",
+    "url": "https://x.com/itoken0705/status/1352867673630105606",
     "notes": "観客を入れず、オンライン配信のみで開催。作曲家・伊藤賢治の活動30周年記念ライブ。「サガ」シリーズの楽曲を演奏。",
-    "updated_at": "2026-12-06"
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2021-osaka-phil-dq11-biwako",
@@ -24414,8 +24414,6 @@
       {
         "date": "2021-10-02",
         "start": "17:00",
-        "venue": "サントリーホール",
-        "prefecture": "東京都",
         "works": [
           "ファイナルファンタジーX",
           "METAL GEAR SOLID 4 GUNS OF THE PATRIOTS",
@@ -24429,14 +24427,12 @@
       },
       {
         "date": "2021-10-03",
-        "start": "17:00",
-        "venue": "サントリーホール",
-        "prefecture": "東京都"
+        "start": "17:00"
       }
     ],
-    "url": "https://game.watch.impress.co.jp/docs/kikaku/1355446.html",
+    "url": "https://eventregist.com/e/tgmf2021?lang=ja_JP",
     "notes": "観客を入れず、オンライン配信のみで開催。東京ゲームショウ25周年記念。2日は「TGS2021 Special STAGE」、3日は「TGS25th Anniversary STAGE」。主催：CESA。",
-    "updated_at": "2026-12-06"
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2021-ngms-7th",
@@ -28800,13 +28796,15 @@
     "performances": [
       {
         "date": "2023-06-04",
+        "open": "14:00",
+        "start": "14:30",
         "venue": "大阪市立阿倍野区民センター 大ホール",
         "prefecture": "大阪府"
       }
     ],
-    "url": "https://www.concertsquare.jp/blog/2023/202304171.html",
+    "url": "https://newgamep1001.wixsite.com/ngp1001/event",
     "notes": "アニメ・ゲーム音楽を中心に演奏。入場無料。",
-    "updated_at": "2026-12-06"
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2023-osaka-phil-dq10-kawachinagano",
@@ -32934,7 +32932,8 @@
     ],
     "url": "https://dengekionline.com/article/202408/16278",
     "notes": "石川県の高校吹奏楽部を舞台にしたゲーム『ウインドボーイズ！』の楽曲による、能登復興支援のチャリティーコンサート。武蔵野市で開催。",
-    "updated_at": "2026-12-06"
+    "updated_at": "2026-12-08",
+    "ticket_url": "https://teket.jp/7820/34703"
   },
   {
     "id": "2024-cityphil-dq10-mito",
@@ -33465,13 +33464,14 @@
     "performances": [
       {
         "date": "2024-11-16",
+        "start": "11:00",
         "venue": "東京ビッグサイト 東5・6ホール",
         "prefecture": "東京都"
       }
     ],
-    "url": "https://game.watch.impress.co.jp/docs/news/1627899.html",
+    "url": "https://www.konami.com/amusement/corporate/ja/news/release/20241001/",
     "notes": "アミューズメント エキスポ 2024 内の音楽ゲームライブ。コナミアミューズメント、セガ フェイブ、タイトー、バンダイナムコの楽曲が競演。",
-    "updated_at": "2026-12-06"
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2024-cityphil-dq1-11-selection",
