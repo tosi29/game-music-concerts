@@ -881,6 +881,51 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2004-little-jack-kanazawabunko",
+    "title": "リトルジャックオーケストラ 金沢文庫芸術祭",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジータクティクス",
+      "ゼルダの伝説",
+      "ファイナルファンタジーVI",
+      "クロノ・トリガー",
+      "ソロモンの鍵",
+      "サガ",
+      "ファイナルファンタジーXI",
+      "聖剣伝説3",
+      "ファイナルファンタジーX",
+      "チョコボの不思議なダンジョン",
+      "ファイナルファンタジーV",
+      "ファイナルファンタジーVIII",
+      "ファイアーエムブレム",
+      "ドラゴンクエスト"
+    ],
+    "performers": [
+      "リトルジャックオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2004-09-26",
+        "venue": "西柴ショッピングセンター ギャラリーMM",
+        "prefecture": "神奈川県",
+        "works": [
+          "ファイナルファンタジータクティクス",
+          "ファイナルファンタジーVI",
+          "ファイナルファンタジーXI",
+          "ファイナルファンタジーX",
+          "ファイナルファンタジーV",
+          "ファイナルファンタジーVIII",
+          "ドラゴンクエスト"
+        ]
+      }
+    ],
+    "notes": "地域の芸術祭での、弦楽合奏・木管八重奏・金管アンサンブルなどの小編成による演奏。入場無料。",
+    "url": "https://www.littlejack.jp/history/",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "2004-dq-string-quartet-tsuda-hall",
     "title": "弦楽四重奏によるドラゴンクエスト・コンサート",
     "franchise": "ドラゴンクエスト",
@@ -1163,6 +1208,34 @@
     ],
     "url": "http://sugimania.com/concert/2005.html",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2006-little-jack-brass-ensemble",
+    "title": "リトルジャックオーケストラ 金管奏者有志によるBrass Ensemble Concert",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジーX",
+      "ファイナルファンタジーVI"
+    ],
+    "performers": [
+      "リトルジャックオーケストラ"
+    ],
+    "performances": [
+      {
+        "date": "2006-01-08",
+        "venue": "あーすぷらざ プラザホール",
+        "prefecture": "神奈川県",
+        "works": [
+          "ファイナルファンタジーX",
+          "ファイナルファンタジーVI"
+        ]
+      }
+    ],
+    "notes": "団の金管奏者有志による演奏会。金管のオリジナル曲・映画音楽とあわせて、ゲーム音楽を演奏。入場無料（要整理券）。",
+    "url": "https://www.littlejack.jp/history/",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2006-tmso-dqviii",
@@ -11528,6 +11601,28 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2016-shikashi-mp-saturday-morning",
+    "title": "ゲーム音楽吹奏楽団 しかしMPがたりない 平成28年度サタデーモーニングコンサート VOL.5",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "performers": [
+      "ゲーム音楽吹奏楽団 しかしMPがたりない"
+    ],
+    "performances": [
+      {
+        "date": "2016-08-27",
+        "open": "10:30",
+        "start": "11:00",
+        "venue": "中新田バッハホール（加美町中新田文化会館）",
+        "prefecture": "宮城県"
+      }
+    ],
+    "notes": "中新田バッハホールの「サタデーモーニングコンサート」シリーズへの出演。",
+    "url": "https://lackofmp.com/about.html",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "2016-family-classic-30",
     "title": "第30回ファミリークラシックコンサート ～ドラゴンクエストの世界～",
     "franchise": "ドラゴンクエスト",
@@ -14732,6 +14827,32 @@
     ],
     "url": "http://sugimania.com/concert/2017.html",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-shikashi-mp-saturday-morning",
+    "title": "ゲーム音楽吹奏楽団 しかしMPがたりない 平成29年度サタデーモーニングコンサート VOL.5",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "スプラトゥーン",
+      "星のカービィ スーパーデラックス"
+    ],
+    "performers": [
+      "ゲーム音楽吹奏楽団 しかしMPがたりない"
+    ],
+    "performances": [
+      {
+        "date": "2017-09-30",
+        "open": "10:30",
+        "start": "11:00",
+        "venue": "中新田バッハホール（加美町中新田文化会館）",
+        "prefecture": "宮城県"
+      }
+    ],
+    "notes": "中新田バッハホールの「サタデーモーニングコンサート」シリーズへの出演。「シオカラ節」「銀河にねがいを」「工場メドレー」など。",
+    "url": "https://lackofmp.com/about.html",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2017-autumn-leaf-12th",
@@ -24051,6 +24172,31 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2021-shikashi-mp-ichibancho-music-time",
+    "title": "ゲーム音楽吹奏楽団 しかしMPがたりない 一番町ミュージックタイム",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "ARMS",
+      "スプラトゥーン",
+      "ペーパーマリオ オリガミキング"
+    ],
+    "performers": [
+      "ゲーム音楽吹奏楽団 しかしMPがたりない"
+    ],
+    "performances": [
+      {
+        "date": "2021-07-24",
+        "start": "14:00",
+        "venue": "青葉区中央市民センター 3階ホール",
+        "prefecture": "宮城県"
+      }
+    ],
+    "url": "https://lackofmp.com/about.html",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "2021-holy-stone-orchestra",
     "title": "Holy Stone Orchestra 演奏会",
     "franchise": "ファイナルファンタジー",
@@ -26201,6 +26347,33 @@
     "url": "https://prtimes.jp/main/html/rd/p/000001407.000002734.html",
     "notes": "テレビ東京のゲームバラエティ番組「勇者ああああ」のイベント。芸人の企画にあわせてオーケストラがゲーム音楽を生演奏する。",
     "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2022-shikashi-mp-yagiu",
+    "title": "ゲーム音楽吹奏楽団 しかしMPがたりない 柳生季節のコンサート",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "ポケモンユナイト",
+      "MOTHER2",
+      "ウマ娘 プリティーダービー"
+    ],
+    "performers": [
+      "ゲーム音楽吹奏楽団 しかしMPがたりない"
+    ],
+    "performances": [
+      {
+        "date": "2022-06-28",
+        "open": "13:45",
+        "start": "14:00",
+        "venue": "柳生市民センター",
+        "prefecture": "宮城県"
+      }
+    ],
+    "notes": "仙台市太白区の柳生市民センターでの演奏会。",
+    "url": "https://lackofmp.com/about.html",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2022-musicengine-10th-hollow-knight",
@@ -28968,6 +29141,31 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2023-shikashi-mp-sanbonmatsu",
+    "title": "ゲーム音楽吹奏楽団 しかしMPがたりない「ようこそ！ゲーム音楽の世界へ」",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "リズム天国",
+      "カービィボウル"
+    ],
+    "performers": [
+      "ゲーム音楽吹奏楽団 しかしMPがたりない"
+    ],
+    "performances": [
+      {
+        "date": "2023-07-08",
+        "open": "10:40",
+        "start": "11:00",
+        "venue": "三本松市民センター",
+        "prefecture": "宮城県"
+      }
+    ],
+    "url": "https://lackofmp.com/about.html",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "2023-players-party-3rd",
     "title": "プレイヤーズパーティー・オーケストラ 第3回定期演奏会",
     "franchise": "複数作品",
@@ -29904,6 +30102,36 @@
     "url": "https://x.com/NewJapanBGMPhil/status/1702921528000888859",
     "notes": "プラネタリウムでのゲーム音楽の弦楽五重奏演奏。『星をみるひと』の楽曲などを演奏。全席予約制。",
     "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2023-shikashi-mp-yagiu",
+    "title": "ゲーム音楽吹奏楽団 しかしMPがたりない 柳生季節のコンサート",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "series": [
+      "ドラゴンクエストIII",
+      "リズム天国",
+      "星のカービィ ディスカバリー"
+    ],
+    "performers": [
+      "ゲーム音楽吹奏楽団 しかしMPがたりない"
+    ],
+    "performances": [
+      {
+        "date": "2023-10-28",
+        "open": "10:45",
+        "start": "11:00",
+        "venue": "柳生市民センター",
+        "prefecture": "宮城県",
+        "works": [
+          "ドラゴンクエストIII"
+        ]
+      }
+    ],
+    "notes": "仙台市太白区の柳生市民センターでの演奏会。",
+    "url": "https://lackofmp.com/about.html",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2023-ngms-9th",
