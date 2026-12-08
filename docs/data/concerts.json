@@ -11162,6 +11162,36 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2016-game-symphony-japan-17th-sega",
+    "title": "GAME SYMPHONY JAPAN 17th CONCERT SEGA Special 2016",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "series": [
+      "ソニック",
+      "ぷよぷよ",
+      "スペースチャンネル5",
+      "サクラ大戦",
+      "シェンムー",
+      "デイトナUSA",
+      "NiGHTS into dreams..."
+    ],
+    "performers": [
+      "GAME SYMPHONY JAPAN"
+    ],
+    "performances": [
+      {
+        "date": "2016-07-17",
+        "open": "17:30",
+        "start": "18:30",
+        "venue": "東京芸術劇場 コンサートホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "セガ作品だけのコンサート。「ソニック」25周年・「ぷよぷよ」25周年・「NiGHTS」20周年を記念した構成。主催：アイムビレッジ。",
+    "url": "https://gamesymphony.jp/",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "2016-njbp-plus-15",
     "title": "NJBP+ 15th 金管四重奏",
     "franchise": "複数作品",
@@ -12437,6 +12467,37 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2016-game-symphony-japan-19th-persona",
+    "title": "GAME SYMPHONY JAPAN 19th CONCERT ATLUS Special ～ペルソナ20周年記念～",
+    "franchise": "ペルソナ",
+    "format": "オーケストラ",
+    "series": [
+      "ペルソナ",
+      "ペルソナ2",
+      "ペルソナ3",
+      "ペルソナ4",
+      "ペルソナ5"
+    ],
+    "performers": [
+      "志村健一（指揮）",
+      "東京室内管弦楽団",
+      "東京混声合唱団",
+      "マイネマイヌク（バンド）"
+    ],
+    "performances": [
+      {
+        "date": "2016-11-27",
+        "open": "16:30",
+        "start": "17:30",
+        "venue": "東京オペラシティ コンサートホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "『女神異聞録ペルソナ』から『ペルソナ5』までの楽曲。主催：アイムビレッジ。",
+    "url": "https://gamesymphony.jp/",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "2016-tales-of-orchestra-concert",
     "title": "テイルズ オブ オーケストラコンサート2016",
     "franchise": "テイルズ オブ",
@@ -12656,6 +12717,37 @@
     "notes": "オーケストラと和楽器による演奏会。",
     "url": "https://x.com/jagjagmo/status/793266769418858497",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-game-symphony-japan-21st-persona",
+    "title": "GAME SYMPHONY JAPAN 21st CONCERT ATLUS Special ～ペルソナ20周年記念～",
+    "franchise": "ペルソナ",
+    "format": "オーケストラ",
+    "series": [
+      "ペルソナ",
+      "ペルソナ2",
+      "ペルソナ3",
+      "ペルソナ4",
+      "ペルソナ5"
+    ],
+    "performers": [
+      "志村健一（指揮）",
+      "東京室内管弦楽団",
+      "東京混声合唱団",
+      "マイネマイヌク（バンド）"
+    ],
+    "performances": [
+      {
+        "date": "2016-12-25",
+        "open": "19:00",
+        "start": "19:30",
+        "venue": "サントリーホール 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "『女神異聞録ペルソナ』から『ペルソナ5』までの楽曲。主催：アイムビレッジ。",
+    "url": "https://gamesymphony.jp/",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2016-shoumetsu-toshi-future-concert",
@@ -13535,6 +13627,29 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2017-game-symphony-japan-ex2-itoken",
+    "title": "KENJI ITO GAME SYMPHONY JAPAN EX2 ～ITOKEN MEETS STRINGS～",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "performers": [
+      "伊藤賢治（ピアノ）",
+      "志村健一（指揮）",
+      "東京室内管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2017-04-23",
+        "open": "19:00",
+        "start": "19:30",
+        "venue": "ミューザ川崎シンフォニーホール",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "notes": "作曲家の伊藤賢治がピアノを弾き、弦楽オーケストラと共演する、伊藤賢治作品のコンサート。主催：アイムビレッジ。",
+    "url": "https://gamesymphony.jp/",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "2017-nier-music-concert-ningyotachi-no-kioku",
     "title": "人形達ノ記憶　NieR Music Concert",
     "franchise": "NieR",
@@ -13652,6 +13767,29 @@
     ],
     "url": "http://sugimania.com/concert/2017.html",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-game-symphony-japan-23rd-japan-studio",
+    "title": "GAME SYMPHONY JAPAN 23rd CONCERT ―PlayStation®を彩る JAPAN Studio音楽祭2017―",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "performers": [
+      "志村健一（指揮）",
+      "東京室内管弦楽団",
+      "東京混声合唱団"
+    ],
+    "performances": [
+      {
+        "date": "2017-05-03",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "ミューザ川崎シンフォニーホール",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "notes": "ソニー・インタラクティブエンタテインメントの JAPAN Studio が手がけた作品の音楽祭。主催：アイムビレッジ。",
+    "url": "https://gamesymphony.jp/",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2017-jagmo-touhou-3",
@@ -14524,6 +14662,35 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2017-anime-game-symphony-japan-music-festival",
+    "title": "ANIME & GAME SYMPHONY JAPAN MUSIC FESTIVAL 2017 田中公平×伊藤賢治",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "series": [
+      "サクラ大戦",
+      "パズル&ドラゴンズ",
+      "GRAVITY DAZE"
+    ],
+    "performers": [
+      "田中公平",
+      "伊藤賢治",
+      "志村健一（指揮）",
+      "東京室内管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2017-08-16",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "東京芸術劇場 コンサートホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "田中公平と伊藤賢治が率いる、ブラスセクション中心の編成のコンサート。アニメ『ONE PIECE』の曲も演奏。主催：アイムビレッジ。",
+    "url": "https://gamesymphony.jp/",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "2017-hiroshima-game-music-festival",
     "title": "Hiroshima Game Music Festival",
     "franchise": "複数作品",
@@ -14980,6 +15147,36 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2017-game-symphony-japan-25th-shin-megami-tensei",
+    "title": "GAME SYMPHONY JAPAN 25th CONCERT 『真・女神転生』生誕25周年祭 -LAW SIDE-",
+    "franchise": "真・女神転生",
+    "format": "オーケストラ",
+    "series": [
+      "真・女神転生",
+      "真・女神転生II",
+      "真・女神転生if...",
+      "真・女神転生III-NOCTURNE",
+      "真・女神転生 STRANGE JOURNEY",
+      "真・女神転生IV",
+      "真・女神転生IV FINAL"
+    ],
+    "performers": [
+      "GAME SYMPHONY JAPAN"
+    ],
+    "performances": [
+      {
+        "date": "2017-10-20",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "東京芸術劇場 コンサートホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "『真・女神転生』シリーズの楽曲だけのコンサート。主催：アイムビレッジ。",
+    "url": "https://gamesymphony.jp/",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "2017-megaten-25th-live-chaos-side",
     "title": "『真・女神転生』生誕25周年LIVE – CHAOS SIDE –",
     "franchise": "真・女神転生",
@@ -14999,6 +15196,54 @@
     "notes": "「真・女神転生」シリーズの楽曲20曲以上を演奏するバンドライブ。",
     "url": "http://www.4gamer.net/music/megaten25th_live/",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-game-symphony-japan-26th-27th-persona",
+    "title": "GAME SYMPHONY JAPAN 26th & 27th CONCERT ATLUS Special ～ペルソナ20周年記念～",
+    "franchise": "ペルソナ",
+    "format": "オーケストラ",
+    "series": [
+      "ペルソナ",
+      "ペルソナ2",
+      "ペルソナ3",
+      "ペルソナ4",
+      "ペルソナ5"
+    ],
+    "performers": [
+      "志村健一（指揮）",
+      "東京室内管弦楽団",
+      "東京混声合唱団",
+      "マイネマイヌク（バンド）"
+    ],
+    "performances": [
+      {
+        "date": "2017-10-28",
+        "open": "12:30",
+        "start": "13:30",
+        "venue": "東京オペラシティ コンサートホール",
+        "prefecture": "東京都",
+        "works": [
+          "ペルソナ",
+          "ペルソナ2",
+          "ペルソナ3",
+          "ペルソナ4",
+          "ペルソナ5"
+        ]
+      },
+      {
+        "date": "2017-10-28",
+        "open": "17:30",
+        "start": "18:30",
+        "venue": "東京オペラシティ コンサートホール",
+        "prefecture": "東京都",
+        "works": [
+          "ペルソナ5"
+        ]
+      }
+    ],
+    "notes": "『ペルソナ』シリーズ20周年記念コンサートの最終公演。昼の26thは『女神異聞録ペルソナ』から『ペルソナ5』まで、夜の27thは『ペルソナ5』の楽曲。主催：アイムビレッジ。",
+    "url": "https://gamesymphony.jp/",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2017-century-so-dqvi",
@@ -17017,6 +17262,43 @@
     "notes": "ゲームミュージックを演奏するバンド HMR と O.T.K. のツーマンライブ。",
     "url": "http://blog02.mi-ka-do.net/?eid=1036278",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-key-orchestra-concert",
+    "title": "Key オーケストラ・コンサート2018 ～祝！20周年。最大の感謝と感動をあなたへ～",
+    "franchise": "Key作品",
+    "format": "オーケストラ",
+    "series": [
+      "Kanon",
+      "AIR",
+      "CLANNAD",
+      "planetarian",
+      "リトルバスターズ！",
+      "Angel Beats!",
+      "Rewrite"
+    ],
+    "performers": [
+      "志村健一（指揮）",
+      "東京室内管弦楽団",
+      "東京混声合唱団"
+    ],
+    "performances": [
+      {
+        "date": "2018-07-07",
+        "start": "19:00",
+        "venue": "ミューザ川崎シンフォニーホール",
+        "prefecture": "神奈川県"
+      },
+      {
+        "date": "2018-09-24",
+        "start": "14:00",
+        "venue": "豊中市立文化芸術センター",
+        "prefecture": "大阪府"
+      }
+    ],
+    "notes": "Key ブランド20周年を記念した、初のオーケストラ・コンサート。主催：アイムビレッジ、ビジュアルアーツ。",
+    "url": "https://gamesymphony.jp/",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2018-kyoto-so-dqxi",
@@ -20683,6 +20965,36 @@
     "url": "https://www.2083.jp/4star2019/",
     "notes": "4年に1度のゲーム音楽フェス。吹奏楽のステージ、小中編成とトークのステージ、オーケストラとバンドのステージの3部構成。",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2019-game-symphony-japan-55th",
+    "title": "GAME SYMPHONY JAPAN 55th CONCERT",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "series": [
+      "TERRA BATTLE",
+      "TERRA WARS",
+      "うたわれるもの",
+      "Summer Pockets",
+      "いけにえと雪のセツナ",
+      "ペルソナ5"
+    ],
+    "performers": [
+      "志村健一（指揮）",
+      "東京室内管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2019-08-11",
+        "open": "12:15",
+        "start": "13:00",
+        "venue": "サントリーホール 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "アイムビレッジ創立5周年・アイムビレッジチャンネル開局記念。チャンネル会員限定の無料招待公演。主催：アイムビレッジ。",
+    "url": "https://gamesymphony.jp/",
+    "updated_at": "2026-12-08"
   },
   {
     "id": "2019-century-so-dq1-3-toyonaka",
