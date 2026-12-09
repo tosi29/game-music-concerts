@@ -3789,6 +3789,40 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2011-bgm-festival-vol0",
+    "title": "B.G.M Festival Vol.0",
+    "franchise": "複数作品",
+    "format": "歌唱",
+    "performers": [
+      "佐藤ひろ美",
+      "桃井はるこ",
+      "石田燿子",
+      "AYUMI",
+      "遠藤正明",
+      "橋本みゆき",
+      "yozuca*",
+      "CooRie",
+      "原田ひとみ",
+      "いとうかなこ",
+      "YURIA",
+      "美郷あき",
+      "片霧烈火",
+      "AiRI"
+    ],
+    "performances": [
+      {
+        "date": "2011-04-16",
+        "open": "16:00",
+        "start": "17:00",
+        "venue": "品川ステラボール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "美少女ゲームの主題歌だけを歌うライブ。アリスソフト、OVERDRIVE、CIRCUS、Navel、minori などのブランドが参加。",
+    "url": "http://bgm-fes.jp/live_info.html",
+    "updated_at": "2026-12-09"
+  },
+  {
     "id": "2011-tokyo-so-dqiii",
     "title": "オリンパスホール八王子開館記念公演 親子で楽しむオーケストラコンサート 交響組曲「ドラゴンクエストⅢ」そして伝説へ…",
     "franchise": "ドラゴンクエスト",
@@ -4495,6 +4529,30 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2011-mikado-gogo-tour-1-heavy-metal-raiden",
+    "title": "MIKADO GO! GO! TOUR VOL.1 雷電サントラ発売記念LIVE HEAVY METAL RAIDEN",
+    "franchise": "雷電",
+    "format": "バンド",
+    "performers": [
+      "HEAVY METAL RAIDEN",
+      "O.T.K.",
+      "16SHOTS ORCHESTRA",
+      "S.S.B"
+    ],
+    "performances": [
+      {
+        "date": "2011-11-23",
+        "open": "17:00",
+        "start": "17:30",
+        "venue": "秋葉原CLUB GOODMAN",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "雷電シリーズのサウンドトラック発売を記念したライブ。作曲者の佐藤豪が率いる HEAVY METAL RAIDEN のデビュー公演で、雷電シリーズのスーパープレイ実演もある。",
+    "url": "http://blog02.mi-ka-do.net/?eid=1033902",
+    "updated_at": "2026-12-09"
+  },
+  {
     "id": "2011-lapis-dream-1st",
     "title": "ラピスドリームオーケストラ 第一回定期演奏会",
     "franchise": "複数作品",
@@ -4677,6 +4735,37 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2012-fantasy-rock-fes",
+    "title": "FANTASY ROCK FES 2012",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "EARTHBOUND PAPAS（植松伸夫）",
+      "IMERUAT（浜渦正志）",
+      "坂本英城",
+      "谷山浩子"
+    ],
+    "performances": [
+      {
+        "date": "2012-03-17",
+        "open": "16:00",
+        "start": "17:00",
+        "venue": "CLUB CITTA'",
+        "prefecture": "神奈川県"
+      },
+      {
+        "date": "2012-03-18",
+        "open": "16:00",
+        "start": "17:00",
+        "venue": "CLUB CITTA'",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "notes": "ゲーム作曲家のバンドなどが出演する2日間のロックフェス。",
+    "url": "http://www.imeruat.com/live.html",
+    "updated_at": "2026-12-09"
+  },
+  {
     "id": "2012-touhou-wind-2",
     "title": "東方吹奏楽団 第2回 定期演奏会",
     "franchise": "東方Project",
@@ -4769,6 +4858,31 @@
     "notes": "「ペルソナ」シリーズの楽曲によるライブ。全国の映画館でも生中継された。",
     "url": "http://www.aniplex.co.jp/persona-live/news/index.html",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2012-mikado-gogo-tour-3-hmr-fukuoka",
+    "title": "MIKADO GO! GO! TOUR VOL.3 HEAVY METAL RAIDEN IN 福岡 〜親富孝通りの戦い〜",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "HEAVY METAL RAIDEN",
+      "16SHOTS ORCHESTRA",
+      "佐野電磁（DJ）",
+      "与猶啓至（DJ）",
+      "並木学（DJ）"
+    ],
+    "performances": [
+      {
+        "date": "2012-04-14",
+        "open": "15:00",
+        "start": "15:30",
+        "venue": "LIVEハウス graf.",
+        "prefecture": "福岡県"
+      }
+    ],
+    "notes": "ゲームミュージックバンドのライブと、作曲家によるDJ、アーケードゲームのスーパープレイ実演の二本立て。",
+    "url": "http://blog02.mi-ka-do.net/?eid=1033979",
+    "updated_at": "2026-12-09"
   },
   {
     "id": "2012-autumn-leaf-patch1",
@@ -6883,6 +6997,30 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2013-phantasm",
+    "title": "ゲームミュージックライブ「PHANTASM」〜俺たちサンタクロース〜",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "Bad Connection",
+      "佐藤豪バンド",
+      "U-Brand",
+      "HEAVY METAL RAIDEN"
+    ],
+    "performances": [
+      {
+        "date": "2013-12-21",
+        "open": "18:30",
+        "start": "19:00",
+        "venue": "飯田橋 SPACE WITH",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "クラリスディスクと HEAVY METAL RAIDEN の合同ライブ。ゲーム作曲家のバンドとレーベルのバンドが出演する。",
+    "url": "http://blog02.mi-ka-do.net/?eid=1034260",
+    "updated_at": "2026-12-09"
+  },
+  {
     "id": "2013-lapis-dream-3rd",
     "title": "ラピスドリームオーケストラ 第三回定期演奏会",
     "franchise": "複数作品",
@@ -8069,6 +8207,28 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2014-game-music-burst-gakugeidai",
+    "title": "ゲームミュージックバースト",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "国本剛章BAND",
+      "佐藤豪BAND"
+    ],
+    "performances": [
+      {
+        "date": "2014-11-15",
+        "open": "17:45",
+        "start": "18:30",
+        "venue": "学芸大 MAPLEHOUSE",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "「雷電vs究極タイガー」ライブツアーの第2弾として、佐藤豪BAND が出演する。",
+    "url": "http://blog02.mi-ka-do.net/?eid=1034686",
+    "updated_at": "2026-12-09"
+  },
+  {
     "id": "2014-njbp-plus-1",
     "title": "NJBP+ ＠月のはなれ",
     "franchise": "複数作品",
@@ -8939,6 +9099,31 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2015-hmr-vs-saisoku-fujinken",
+    "title": "HEAVY METAL RAIDEN vs 最速風神拳",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "HEAVY METAL RAIDEN",
+      "チョコと最風",
+      "U-brand",
+      "Mt.position",
+      "ストリートファイターのど自慢勢"
+    ],
+    "performances": [
+      {
+        "date": "2015-04-24",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "池袋RED ZONE",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "佐藤豪率いる HEAVY METAL RAIDEN と、格闘ゲームのプロゲーマーによるバンドの対バンライブ。",
+    "url": "http://blog02.mi-ka-do.net/?eid=1034921",
+    "updated_at": "2026-12-09"
+  },
+  {
     "id": "2015-lien-music-live-iris",
     "title": "LieN－リアン－ MUSIC LIVE 2015 Iris",
     "franchise": "複数作品",
@@ -9575,6 +9760,44 @@
     "notes": "アマチュアオーケストラによる交響組曲「ドラゴンクエストVII」エデンの戦士たちの演奏会。",
     "url": "http://www.sinmeikyou.com/2015/06/08/summer_7th/",
     "updated_at": "2026-12-08"
+  },
+  {
+    "id": "2015-deepcrystal-10th-go-sato",
+    "title": "DeepCrystal 10thLIVE「佐藤豪バンド ＆ HEAVY METAL RAIDEN」",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "佐藤豪バンド",
+      "HEAVY METAL RAIDEN"
+    ],
+    "series": [
+      "Viper Phase 1",
+      "雷電",
+      "雷電II",
+      "雷電III",
+      "雷電IV",
+      "雷電DX",
+      "サイヴァリア2",
+      "魔法大作戦",
+      "ファンタジーゾーン",
+      "沙羅曼蛇",
+      "ライフフォース",
+      "サンダークロス",
+      "武者アレスタ",
+      "グラディウス2"
+    ],
+    "performances": [
+      {
+        "date": "2015-07-20",
+        "open": "12:30",
+        "start": "13:00",
+        "venue": "目黒THE LIVE STATION",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "雷電シリーズの作曲者・佐藤豪のワンマンライブ。雷電シリーズ以外のシューティングゲームの曲も演奏する。",
+    "url": "http://blog02.mi-ka-do.net/?eid=1035066",
+    "updated_at": "2026-12-09"
   },
   {
     "id": "2015-kyoto-so-dqiii",
@@ -14215,6 +14438,31 @@
     "notes": "東京藝術大学の学生・卒業生有志によるゲーム音楽の演奏会。オーケストラと映像に、邦楽科の和楽器が加わる。主催：東京藝術大学演奏藝術センター、東京藝術大学音楽学部。入場無料（往復はがきで申し込み）。",
     "url": "http://www.geidai.ac.jp/container/sogakudo/53418.html",
     "updated_at": "2026-12-08"
+  },
+  {
+    "id": "2017-hmr-release-live",
+    "title": "HEAVY METAL RAIDEN レコ発ライブ 〜HEAVY METAL RAIDEN とその仲間たち〜",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "HEAVY METAL RAIDEN",
+      "最速風神拳",
+      "BAD CONNECTION",
+      "U-Brand",
+      "伊藤忠之"
+    ],
+    "performances": [
+      {
+        "date": "2017-04-01",
+        "open": "17:30",
+        "start": "18:00",
+        "venue": "池袋RED-Zone",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "HEAVY METAL RAIDEN の1stアルバム発売を記念した対バンライブ。",
+    "url": "http://blog02.mi-ka-do.net/?eid=1035829",
+    "updated_at": "2026-12-09"
   },
   {
     "id": "2017-musicengine-2nd",
