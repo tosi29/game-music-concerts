@@ -6464,6 +6464,44 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2013-traveling-august",
+    "title": "トラベリング・オーガスト",
+    "franchise": "複数作品",
+    "format": "歌唱",
+    "performers": [
+      "Active Planets（演奏）",
+      "石田燿子（Mizuho）",
+      "榊原ゆい",
+      "Ceui",
+      "泉伶",
+      "ちっち",
+      "中恵光城",
+      "西沢はぐみ",
+      "真優",
+      "RIRE",
+      "生天目仁美（司会）"
+    ],
+    "performances": [
+      {
+        "date": "2013-08-17",
+        "open": "16:00",
+        "start": "17:00",
+        "venue": "文京シビックホール 大ホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2013-09-01",
+        "open": "14:00",
+        "start": "17:00",
+        "venue": "サンケイホールブリーゼ",
+        "prefecture": "大阪府"
+      }
+    ],
+    "notes": "ゲームブランド AUGUST の初の音楽コンサート。大阪公演は追加公演。",
+    "url": "http://www.side-connection.com/august-concert/top.html",
+    "updated_at": "2026-12-09"
+  },
+  {
     "id": "2013-little-jack-10th",
     "title": "リトルジャックオーケストラ 第10回定期演奏会",
     "franchise": "複数作品",
