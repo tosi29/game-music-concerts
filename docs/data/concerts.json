@@ -5080,25 +5080,6 @@
     "updated_at": "2026-12-07"
   },
   {
-    "id": "2012-nagoya-gme-1st",
-    "title": "名古屋ゲームミュージックアンサンブル 第1回演奏会",
-    "franchise": "複数作品",
-    "format": "吹奏楽",
-    "amateur": true,
-    "performers": [
-      "名古屋ゲームミュージックアンサンブル"
-    ],
-    "performances": [
-      {
-        "date": "2012-05-12",
-        "venue": "中川文化小劇場",
-        "prefecture": "愛知県"
-      }
-    ],
-    "url": "https://www.nagoyagme.org/concert.html",
-    "updated_at": "2026-12-07"
-  },
-  {
     "id": "2012-cosmosky-4th",
     "title": "コスモスカイオーケストラ 第4回定期演奏会",
     "franchise": "複数作品",
@@ -6156,6 +6137,26 @@
     "notes": "過去の定期演奏会で演奏したPCゲームの楽曲を、再び演奏する演奏会。",
     "url": "https://autumn-leaf.org/2013/05/17/%e5%ae%9a%e6%9c%9f%e6%bc%94%e5%a5%8f%e4%bc%9a%e4%bf%ae%e6%ad%a3%e3%83%91%e3%83%83%e3%83%81ver-2-2/",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2013-nagoya-gme-1st",
+    "title": "名古屋ゲームミュージックアンサンブル 第1回演奏会",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "amateur": true,
+    "performers": [
+      "名古屋ゲームミュージックアンサンブル"
+    ],
+    "performances": [
+      {
+        "date": "2013-05-12",
+        "venue": "中川文化小劇場",
+        "prefecture": "愛知県",
+        "source": "https://www.nagoyagme.org/about.html"
+      }
+    ],
+    "url": "https://www.nagoyagme.org/concert.html",
+    "updated_at": "2026-12-09"
   },
   {
     "id": "2013-garden-orchestra-special",
@@ -11139,6 +11140,28 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2016-venus-and-echoes",
+    "title": "VENUS & ECHOES",
+    "franchise": "ヴィーナス＆ブレイブス",
+    "format": "オーケストラ",
+    "series": [
+      "ヴィーナス＆ブレイブス〜魔女と女神と滅びの予言",
+      "7〜モールモースの騎兵隊"
+    ],
+    "performances": [
+      {
+        "date": "2016-01-09",
+        "open": "13:00",
+        "start": "14:00",
+        "venue": "三鷹市公会堂 光のホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "『ヴィーナス＆ブレイブス』と『7〜モールモースの騎兵隊』の曲を、プロの音楽家による室内管弦楽団が演奏する有志の演奏会。開演前にプレトークあり。",
+    "url": "http://venus-and-echoes.net/concert.htm",
+    "updated_at": "2026-12-09"
+  },
+  {
     "id": "2016-cityphil-dqvi-shinjuku",
     "title": "東京シティ・フィルのドラゴンクエスト 交響組曲「ドラゴンクエストVI」幻の大地",
     "franchise": "ドラゴンクエスト",
@@ -11932,6 +11955,31 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2016-templeknights-so-2nd",
+    "title": "テンプルナイツ交響楽団 2nd stage",
+    "franchise": "タクティクスオウガ",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "タクティクスオウガ 運命の輪"
+    ],
+    "performers": [
+      "テンプルナイツ交響楽団"
+    ],
+    "performances": [
+      {
+        "date": "2016-05-05",
+        "open": "12:30",
+        "start": "13:30",
+        "venue": "パルテノン多摩",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "『タクティクスオウガ 運命の輪』の曲を演奏する演奏会。入場無料。",
+    "url": "http://templar-orche2.tumblr.com/",
+    "updated_at": "2026-12-09"
+  },
+  {
     "id": "2016-kancolle-3rd-anniversary-tokyo-phil",
     "title": "「艦これ」3周年記念「艦これ」クラシックスタイルオーケストラ with 東京フィルハーモニー交響楽団",
     "franchise": "艦隊これくしょん -艦これ-",
@@ -11987,6 +12035,37 @@
     ],
     "url": "http://sugimania.com/concert/2016.html",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-tekken-direct-audio-session",
+    "title": "TEKKEN 7 / REVOLUTION -DIRECT AUDIO SESSION-",
+    "franchise": "鉄拳",
+    "format": "DJ",
+    "series": [
+      "鉄拳7",
+      "鉄拳 レボリューション"
+    ],
+    "performers": [
+      "Taku Inoue",
+      "AJURIKA",
+      "sanodg",
+      "Yuu Miyake",
+      "Hiroshi Okubo",
+      "Shinji Hosoe",
+      "Ayako Saso"
+    ],
+    "performances": [
+      {
+        "date": "2016-05-15",
+        "open": "15:00",
+        "start": "15:30",
+        "venue": "月あかり夢てらす",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "notes": "サウンドトラックの発売を記念した公式DJイベント。入場にはサウンドトラックの購入特典の招待券が必要。",
+    "url": "https://sweeprecord.com/tk7revent/",
+    "updated_at": "2026-12-09"
   },
   {
     "id": "2016-gourmetmania-10th-gmx",
@@ -12095,13 +12174,14 @@
     ],
     "performances": [
       {
-        "date": "2016-05-28",
+        "date": "2016-05-29",
         "venue": "刈谷市総合文化センター アイリス 大ホール",
-        "prefecture": "愛知県"
+        "prefecture": "愛知県",
+        "source": "https://www.nagoyagme.org/about.html"
       }
     ],
     "url": "https://www.nagoyagme.org/concert.html",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-09"
   },
   {
     "id": "2016-the-music-mages-gaiden2",
@@ -12405,6 +12485,38 @@
     "notes": "セガ作品だけのコンサート。「ソニック」25周年・「ぷよぷよ」25周年・「NiGHTS」20周年を記念した構成。主催：アイムビレッジ。",
     "url": "https://gamesymphony.jp/",
     "updated_at": "2026-12-08"
+  },
+  {
+    "id": "2016-falcom-jdk-band-tokyo-live",
+    "title": "ファルコムjdkバンド東京ライブ",
+    "franchise": "イース・軌跡（ファルコム）",
+    "format": "バンド",
+    "series": [
+      "イース",
+      "英雄伝説 軌跡シリーズ"
+    ],
+    "performers": [
+      "Falcom jdk BAND"
+    ],
+    "performances": [
+      {
+        "date": "2016-07-23",
+        "open": "13:00",
+        "start": "14:00",
+        "venue": "Zirco Tokyo",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2016-07-23",
+        "open": "18:30",
+        "start": "19:30",
+        "venue": "Zirco Tokyo",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "昼の部と夜の部の2回公演。",
+    "url": "https://www.falcom.co.jp/jdk/201607tokyo.html",
+    "updated_at": "2026-12-09"
   },
   {
     "id": "2016-njbp-plus-15",
@@ -13535,6 +13647,32 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2016-chiral-night-10th",
+    "title": "THE CHiRAL NIGHT 10th ANNIVERSARY",
+    "franchise": "ニトロプラスキラル作品",
+    "format": "歌唱",
+    "performers": [
+      "いとうかなこ",
+      "カリキュラマシーン",
+      "木村世治",
+      "GOATBED",
+      "VERTUEUX",
+      "ワタナベカズヒロ"
+    ],
+    "performances": [
+      {
+        "date": "2016-11-05",
+        "open": "14:00",
+        "start": "15:00",
+        "venue": "舞浜アンフィシアター",
+        "prefecture": "千葉県"
+      }
+    ],
+    "notes": "ニトロプラス キラルの10周年記念プロジェクトを締めくくるライブ。ドラマパートあり。",
+    "url": "http://www.nitrochiral.com/special/chiralnight_10th/",
+    "updated_at": "2026-12-09"
+  },
+  {
     "id": "2016-njbp-plus-18",
     "title": "NJBP+ 18th コントラバス＋ピアノ連弾",
     "franchise": "複数作品",
@@ -13597,6 +13735,38 @@
     "notes": "『エストポリス伝記II』の楽曲を演奏。開演前に作曲者・塩生康範のプレトークあり。",
     "url": "https://musicengine-info.net/live",
     "updated_at": "2026-12-08"
+  },
+  {
+    "id": "2016-you-know-ryu-umemoto",
+    "title": "You Know? Ryu Umemoto",
+    "franchise": "複数作品",
+    "format": "DJ",
+    "series": [
+      "この世の果てで恋を唄う少女YU-NO"
+    ],
+    "performers": [
+      "hizmi",
+      "hally",
+      "山田一法",
+      "樋口秀樹",
+      "高橋コウタ",
+      "梶原正裕",
+      "せんたろ",
+      "高見龍",
+      "ヨナオケイシ"
+    ],
+    "performances": [
+      {
+        "date": "2016-11-12",
+        "open": "14:00",
+        "start": "14:30",
+        "venue": "MOGRA",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "作曲家・梅本竜の楽曲を『YU-NO』を中心にかけるDJイベント。",
+    "url": "http://club-mogra.jp/2016/11/12/2881/",
+    "updated_at": "2026-12-09"
   },
   {
     "id": "2016-cityphil-dqi-ii-iii",
@@ -13667,6 +13837,30 @@
     ],
     "notes": "福岡で開かれたゲーム作曲家のライブ。",
     "url": "http://projectag.net/fgml/outnow2016/info",
+    "updated_at": "2026-12-09"
+  },
+  {
+    "id": "2016-20-november",
+    "title": "20,November",
+    "franchise": "BEMANI",
+    "format": "DJ",
+    "series": [
+      "beatmania"
+    ],
+    "performers": [
+      "いたずら黒うずめ",
+      "tom2"
+    ],
+    "performances": [
+      {
+        "date": "2016-11-20",
+        "start": "15:00",
+        "venue": "MOGRA",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "beatmania（5鍵）の楽曲で構成するDJイベント。",
+    "url": "http://club-mogra.jp/2016/11/20/2833/",
     "updated_at": "2026-12-09"
   },
   {
@@ -13773,6 +13967,29 @@
     "notes": "東方Projectの楽曲を吹奏楽アレンジで演奏。",
     "url": "https://touhousuisougaku.web.fc2.com/",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-taito-game-music-remixs-release-party",
+    "title": "TAITO GAME MUSIC REMIXS Release Party",
+    "franchise": "複数作品",
+    "format": "DJ",
+    "performers": [
+      "BABI（ZUNTATA）",
+      "SATO（sanodg ▶ ◀ kato）",
+      "D.watt（IOSYS）"
+    ],
+    "performances": [
+      {
+        "date": "2016-11-26",
+        "open": "13:30",
+        "start": "14:30",
+        "venue": "unique LABORATORY",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "ZUNTATA 主催。アルバム参加アーティストによる、タイトーのゲーム音楽を中心にしたDJとトーク。",
+    "url": "http://zuntata.jp/special/club/",
+    "updated_at": "2026-12-09"
   },
   {
     "id": "2016-azuki-button-live-babel",
@@ -14653,7 +14870,6 @@
     "title": "ファルコムjdkバンド東京ライブ2017",
     "franchise": "イース・軌跡（ファルコム）",
     "format": "バンド",
-    "amateur": true,
     "series": [
       "イース",
       "英雄伝説 軌跡シリーズ"
@@ -14669,7 +14885,7 @@
       }
     ],
     "url": "https://www.falcom.co.jp/jdk/2017live.html?live=20170319",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-09"
   },
   {
     "id": "2017-ii-con-recital",
@@ -19971,7 +20187,6 @@
     "title": "Falcom jdk BAND「閃の軌跡IV」発売直前LIVE",
     "franchise": "イース・軌跡（ファルコム）",
     "format": "バンド",
-    "amateur": true,
     "series": [
       "英雄伝説 軌跡シリーズ"
     ],
@@ -19988,7 +20203,7 @@
       }
     ],
     "url": "https://www.falcom.co.jp/jdk/2018live.html?live=20180923c",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-09"
   },
   {
     "id": "2018-lewo-6th",
