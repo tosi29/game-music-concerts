@@ -7628,6 +7628,31 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2014-out-now-fukuoka",
+    "title": "ゲームミュージックコンポーザーライブ in 福岡［OUT NOW］",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "佐藤豪BAND",
+      "与猶啓至",
+      "渡部恭久",
+      "TECHNOuchi",
+      "CC2 SOUND"
+    ],
+    "performances": [
+      {
+        "date": "2014-06-07",
+        "open": "15:00",
+        "start": "16:00",
+        "venue": "ライブハウス UTERO",
+        "prefecture": "福岡県"
+      }
+    ],
+    "notes": "福岡で開かれたゲーム作曲家のライブ。",
+    "url": "http://projectag.net/fgml/older2014",
+    "updated_at": "2026-12-09"
+  },
+  {
     "id": "2014-nagoya-gme-2nd",
     "title": "名古屋ゲームミュージックアンサンブル 第2回演奏会",
     "franchise": "複数作品",
@@ -7679,6 +7704,34 @@
     "notes": "「リッジレーサー」20周年記念CD「RIDGE RACER 20TH ANNIVERSARY REMIX」のリリースパーティ。",
     "url": "http://sweeprecord.com/?page_id=7558",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2014-templeknights-so-1st",
+    "title": "テンプルナイツ交響楽団演奏会 ―今、その物語を語ろう…―",
+    "franchise": "ファイナルファンタジー",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "ファイナルファンタジータクティクス"
+    ],
+    "performers": [
+      "テンプルナイツ交響楽団"
+    ],
+    "performances": [
+      {
+        "date": "2014-07-19",
+        "open": "12:00",
+        "start": "13:00",
+        "venue": "パルテノン多摩",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジータクティクス"
+        ]
+      }
+    ],
+    "notes": "『ファイナルファンタジータクティクス』の曲だけを演奏する演奏会。入場無料。",
+    "url": "https://fft-orche.tumblr.com/",
+    "updated_at": "2026-12-09"
   },
   {
     "id": "2014-falcom-jdk-live-talk-4",
@@ -10512,6 +10565,33 @@
     "updated_at": "2026-12-08"
   },
   {
+    "id": "2015-out-now-fukuoka",
+    "title": "ゲームミュージックコンポーザーライブ in 福岡 OUT NOW 2015",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "佐藤豪BAND",
+      "Jupiter-B",
+      "BAD CONNECTION",
+      "Heavy Metal Raiden",
+      "松本大輔",
+      "与猶啓至",
+      "渡部恭久"
+    ],
+    "performances": [
+      {
+        "date": "2015-10-24",
+        "open": "14:30",
+        "start": "15:00",
+        "venue": "graf",
+        "prefecture": "福岡県"
+      }
+    ],
+    "notes": "福岡で開かれたゲーム作曲家のライブ。",
+    "url": "http://projectag.net/fgml/older2015",
+    "updated_at": "2026-12-09"
+  },
+  {
     "id": "2015-century-so-dqv",
     "title": "ドラゴンクエスト　スペシャルコンサート 交響組曲「ドラゴンクエストⅤ」天空の花嫁",
     "franchise": "ドラゴンクエスト",
@@ -13335,6 +13415,36 @@
     ],
     "url": "http://sugimania.com/concert/2016.html",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2016-out-now-fukuoka",
+    "title": "ゲームミュージックコンポーザーライブ in 福岡 OUT NOW 2016",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "COSIO（小塩広和）",
+      "佐藤豪BAND",
+      "LOST BOYS",
+      "BAD CONNECTION",
+      "渡部恭久",
+      "Yamajet",
+      "Heavy Metal Raiden",
+      "ヨナオケイシ",
+      "TEKARU",
+      "松本大輔"
+    ],
+    "performances": [
+      {
+        "date": "2016-11-19",
+        "open": "14:30",
+        "start": "15:00",
+        "venue": "graf",
+        "prefecture": "福岡県"
+      }
+    ],
+    "notes": "福岡で開かれたゲーム作曲家のライブ。",
+    "url": "http://projectag.net/fgml/outnow2016/info",
+    "updated_at": "2026-12-09"
   },
   {
     "id": "2016-lien-cc2-20th-special-live",
@@ -16831,6 +16941,30 @@
     "notes": "エレクトーンによる「ファイナルファンタジー」の演奏会。",
     "url": "https://music-mages.com/",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-out-now-fukuoka",
+    "title": "ゲームミュージックコンポーザーライブ in 福岡 OUT NOW 2017 -ACE-",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "COSIO（小塩広和）",
+      "与猶啓至",
+      "松本大輔×イケダミノロック",
+      "渡部恭久"
+    ],
+    "performances": [
+      {
+        "date": "2017-11-25",
+        "open": "14:30",
+        "start": "15:00",
+        "venue": "graf",
+        "prefecture": "福岡県"
+      }
+    ],
+    "notes": "福岡で開かれたゲーム作曲家のライブ。前半はゲーム会社のトークライブ。",
+    "url": "http://projectag.net/fgml/outnow2017",
+    "updated_at": "2026-12-09"
   },
   {
     "id": "2017-njbp-plus-24",
