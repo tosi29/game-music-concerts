@@ -14497,6 +14497,31 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2017-game-impact-tokyo",
+    "title": "ゲームインパクトin東京 2017年だよっ全員集合！愛は曲を作る！",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "サカモト教授",
+      "ikeさん",
+      "karu.",
+      "ファミリーコンティニュー",
+      "Game Musica Jake"
+    ],
+    "performances": [
+      {
+        "date": "2017-01-28",
+        "open": "18:30",
+        "start": "19:00",
+        "venue": "Future SEVEN",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "レトロゲームの音楽ライブ。同日の昼にはトークライブ（別料金）があった。",
+    "url": "https://www.gameimpact.info/event/%E9%81%8E%E5%8E%BB%E9%96%8B%E5%82%AC%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%A4%E3%83%B3%E3%83%91%E3%82%AF%E3%83%88%EF%BD%89%EF%BD%8E%E6%9D%B1%E4%BA%AC/",
+    "updated_at": "2026-12-09"
+  },
+  {
     "id": "2017-cityphil-dqvii",
     "title": "東京シティ・フィルのドラゴンクエスト 交響組曲｢ドラゴンクエストⅦ｣エデンの戦士たち",
     "franchise": "ドラゴンクエスト",
@@ -14574,6 +14599,27 @@
     ],
     "url": "http://sugimania.com/concert/2017.html",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-blind-spot-live-shiodome",
+    "title": "Blind Spot Live@汐留BLUE MOOD",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "Blind Spot"
+    ],
+    "performances": [
+      {
+        "date": "2017-02-25",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "汐留BLUE MOOD",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "ゲーム音楽バンド「Blind Spot」のライブ。",
+    "url": "https://blue-mood.jp/events/blind-spot-live",
+    "updated_at": "2026-12-09"
   },
   {
     "id": "2017-njbp-live-7-namco",
@@ -15195,6 +15241,51 @@
     "notes": "ファイナルファンタジーシリーズの楽曲を吹奏楽で演奏するツアー。来場者が楽器を持って一緒に演奏する企画がある。",
     "url": "https://www.jp.square-enix.com/music/event/articles/brabra2017.html",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-sakamoto-kyoju-live-hiroshima-1",
+    "title": "サカモト教授ライブin広島 Vol.1 supported by \"Game Musica Jake\"",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "サカモト教授",
+      "Game Musica Jake"
+    ],
+    "performances": [
+      {
+        "date": "2017-04-08",
+        "open": "17:30",
+        "start": "18:00",
+        "venue": "LIVE Cafe Jive",
+        "prefecture": "広島県"
+      }
+    ],
+    "notes": "ファミコンの音楽を演奏するサカモト教授と、広島のゲーム音楽バンド Game Musica Jake が出演。",
+    "url": "https://gmj-hiroshima.weebly.com/124691245912514124882594525480125211245212502in2419523798-vol1-supported-by-game-musica-jake.html",
+    "updated_at": "2026-12-09"
+  },
+  {
+    "id": "2017-mondtraenen-phil-2017",
+    "title": "モント・トレーネン・フィルハルモニカー演奏会2017 - 古の記憶 魂の調べ -",
+    "franchise": "NieR",
+    "format": "オーケストラ",
+    "amateur": true,
+    "works": [
+      "ニーア ゲシュタルト/レプリカント"
+    ],
+    "performers": [
+      "後藤正樹（指揮）",
+      "モント・トレーネン・フィルハルモニカー"
+    ],
+    "performances": [
+      {
+        "date": "2017-04-15",
+        "venue": "練馬文化センター 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "http://mondtraenenphil.com/concert2017",
+    "updated_at": "2026-12-09"
   },
   {
     "id": "2017-njbp-plus-21",
@@ -16134,6 +16225,30 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2017-game-impact-sapporo",
+    "title": "ゲームインパクトin札幌 ゲームインパクト学園だよ！全員集合！！",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "国本剛章",
+      "さば夫",
+      "なかやまらいでん",
+      "山染世界"
+    ],
+    "performances": [
+      {
+        "date": "2017-07-16",
+        "open": "16:30",
+        "start": "17:00",
+        "venue": "ESP HALL（ESPミュージックスクール EMS札幌校）",
+        "prefecture": "北海道"
+      }
+    ],
+    "notes": "レトロゲームの音楽ライブ。同日の昼には、さっぽろテレビ塔でトークライブと原画展（別料金）があった。",
+    "url": "https://www.gameimpact.info/event/%E9%81%8E%E5%8E%BB%E9%96%8B%E5%82%AC%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%A4%E3%83%B3%E3%83%91%E3%82%AF%E3%83%88in%E6%9C%AD%E5%B9%8C/",
+    "updated_at": "2026-12-09"
+  },
+  {
     "id": "2017-century-so-dqv",
     "title": "日本センチュリー交響楽団 三重特別演奏会 ドラゴンクエスト スペシャルコンサート 交響組曲「ドラゴンクエストⅤ」天空の花嫁",
     "franchise": "ドラゴンクエスト",
@@ -16605,6 +16720,31 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2017-hmr-sato-go-band-5th",
+    "title": "HMR＆佐藤豪バンド 5周年記念LIVE 〜真昼からゲームミュージックを君に！〜",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "HEAVY METAL RAIDEN",
+      "佐藤豪バンド",
+      "O.T.K.",
+      "Fantom iris",
+      "HMT"
+    ],
+    "performances": [
+      {
+        "date": "2017-09-09",
+        "open": "12:00",
+        "start": "12:30",
+        "venue": "秋葉原CLUB GOODMAN",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "ゲームミュージックバンドの対バンライブ。",
+    "url": "http://blog02.mi-ka-do.net/?eid=1036005",
+    "updated_at": "2026-12-09"
+  },
+  {
     "id": "2017-kyoto-so-dqix",
     "title": "トーセプレゼンツ ドラゴンクエスト スペシャルコンサート 交響組曲「ドラゴンクエストⅨ」星空の守り人 すぎやまこういち",
     "franchise": "ドラゴンクエスト",
@@ -16823,6 +16963,31 @@
     ],
     "url": "https://njbp.org/concert/concert00/",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-hoshi-templar-fft",
+    "title": "星の調べ×テンプルナイツ交響楽団 交響曲FFT",
+    "franchise": "ファイナルファンタジー",
+    "format": "オーケストラ",
+    "amateur": true,
+    "works": [
+      "ファイナルファンタジータクティクス"
+    ],
+    "performers": [
+      "テンプルナイツ交響楽団"
+    ],
+    "performances": [
+      {
+        "date": "2017-09-24",
+        "open": "14:30",
+        "start": "15:30",
+        "venue": "パルテノン多摩 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "『ファイナルファンタジータクティクス』の曲を演奏する演奏会。",
+    "url": "http://hoshi-templar.tumblr.com/",
+    "updated_at": "2026-12-09"
   },
   {
     "id": "2017-tmbq-dqxi",
@@ -17253,6 +17418,29 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2017-real-zuntata-night-3",
+    "title": "REAL ZUNTATA NIGHT3～ZUNTATA30周年記念祭～",
+    "franchise": "複数作品",
+    "format": "DJ",
+    "performers": [
+      "COSIO",
+      "渡部恭久",
+      "石川勝久（MC）"
+    ],
+    "performances": [
+      {
+        "date": "2017-11-11",
+        "open": "15:30",
+        "start": "16:00",
+        "venue": "アーケードゲームバーMEGARAGE（タイトー溝の口店3F）",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "notes": "ZUNTATAの楽曲によるDJステージと、歴代メンバーのトークステージで構成するイベント。",
+    "url": "http://zuntata.jp/special/30th/index.html",
+    "updated_at": "2026-12-09"
+  },
+  {
     "id": "2017-senzoku-gmb-1st",
     "title": "ゲーム音楽ブラス（洗足学園音楽大学 大学祭企画）",
     "franchise": "複数作品",
@@ -17555,6 +17743,32 @@
     ],
     "url": "http://sugimania.com/concert/2017.html",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-daremo-kizutsukanai-live",
+    "title": "誰もキズつかないLIVE〜大人も、大きい子どもも、おねーさんも〜",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "series": [
+      "UNDERTALE",
+      "MOTHER"
+    ],
+    "performers": [
+      "あだっち",
+      "バストラ"
+    ],
+    "performances": [
+      {
+        "date": "2017-12-17",
+        "open": "13:00",
+        "start": "13:30",
+        "venue": "Saha",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "インディーゲームと、その開発に影響を与えたファミコンゲームの曲を演奏するライブ。",
+    "url": "https://tiget.net/events/17262",
+    "updated_at": "2026-12-09"
   },
   {
     "id": "2017-falcom-acoustic-christmas",
@@ -22324,6 +22538,32 @@
     "url": "https://x.com/project_ge/status/1043407550434033664",
     "notes": "「GOD EATER 3」の楽曲を中心に、キャストによる朗読劇や映像演出を交えて演奏。",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2019-mondtraenen-phil-2019",
+    "title": "モント・トレーネン・フィルハルモニカー演奏会2019 - 永久の響き 生命の歌 -",
+    "franchise": "NieR",
+    "format": "オーケストラ",
+    "amateur": true,
+    "works": [
+      "ニーア オートマタ"
+    ],
+    "performers": [
+      "三浦王介（指揮）",
+      "モント・トレーネン・フィルハルモニカー"
+    ],
+    "performances": [
+      {
+        "date": "2019-04-28",
+        "open": "12:15",
+        "start": "13:00",
+        "venue": "杉並公会堂 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "合唱つき。曲はメドレー形式に編曲して演奏。",
+    "url": "http://mondtraenenphil.com/concert2019",
+    "updated_at": "2026-12-09"
   },
   {
     "id": "2019-gamecenter-cx-symphony-jagmo",
