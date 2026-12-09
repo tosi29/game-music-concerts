@@ -17749,10 +17749,6 @@
     "title": "誰もキズつかないLIVE〜大人も、大きい子どもも、おねーさんも〜",
     "franchise": "複数作品",
     "format": "バンド",
-    "series": [
-      "UNDERTALE",
-      "MOTHER"
-    ],
     "performers": [
       "あだっち",
       "バストラ"
@@ -18214,6 +18210,36 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2018-otoge-band-battle-royale",
+    "title": "音ゲーバンドバトルロイヤル",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "series": [
+      "GITADORA",
+      "パラッパラッパー",
+      "SOUND VOLTEX",
+      "beatmania IIDX"
+    ],
+    "performers": [
+      "LIVE A BAND",
+      "ナイスパンチ",
+      "Voltissimo!",
+      "IIDRocks"
+    ],
+    "performances": [
+      {
+        "date": "2018-01-28",
+        "open": "17:00",
+        "start": "17:30",
+        "venue": "Zirco Tokyo",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "音楽ゲームの曲を演奏するバンドの対バンライブ。",
+    "url": "https://tiget.net/events/18774",
+    "updated_at": "2026-12-09"
+  },
+  {
     "id": "2018-dq-wind-orchestra-concert-tkwo",
     "title": "「ドラゴンクエスト」ウインドオーケストラコンサート",
     "franchise": "ドラゴンクエスト",
@@ -18432,6 +18458,29 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2018-yamasome-kyo-bankuru",
+    "title": "山染京バンクル",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "京バンド",
+      "旅団カーバンクル",
+      "山染世界"
+    ],
+    "performances": [
+      {
+        "date": "2018-02-11",
+        "open": "16:30",
+        "start": "17:00",
+        "venue": "BL cafe",
+        "prefecture": "愛知県"
+      }
+    ],
+    "notes": "ゲーム音楽バンドの対バンライブ。",
+    "url": "https://tiget.net/events/19301",
+    "updated_at": "2026-12-09"
+  },
+  {
     "id": "2018-njp-dqiv",
     "title": "新日本フィルハーモニー交響楽団 ドラゴンクエスト コンサート 交響組曲「ドラゴンクエストⅣ」導かれし者たち",
     "franchise": "ドラゴンクエスト",
@@ -18509,6 +18558,32 @@
     ],
     "url": "https://rdmwebpage.sonnabakana.com/history.html",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-yama-xeno-sekai",
+    "title": "山Xeno世界",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "series": [
+      "ゼノギアス"
+    ],
+    "performers": [
+      "RECID",
+      "山染世界",
+      "ファルコムバンド（オープニングアクト）"
+    ],
+    "performances": [
+      {
+        "date": "2018-03-03",
+        "open": "18:00",
+        "start": "18:30",
+        "venue": "ライブスペース キャバリーノ",
+        "prefecture": "埼玉県"
+      }
+    ],
+    "notes": "『ゼノギアス』のアレンジアルバム『CREID』を全曲演奏するコピーバンド RECID が出演する対バンライブ。",
+    "url": "http://buttobimusic.hatenablog.com/entry/CREIDliveinfo",
+    "updated_at": "2026-12-09"
   },
   {
     "id": "2018-music-4gamer-2-shadow-of-the-colossus",
@@ -18677,6 +18752,37 @@
     "notes": "CD「FIRE EMBLEM MUSIC COLLECTION Flower of Enchantment」の発売記念コンサート。昼公演（13:00開場・14:00開演）と夜公演（17:00開場・18:00開演）の2回。",
     "url": "http://symphony-5.com/fe_tscm0081/",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-game-impact-kitakyushu",
+    "title": "ゲームインパクトin北九州",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "国本剛章",
+      "山染世界",
+      "Game Musica Jake",
+      "MC8bit"
+    ],
+    "performances": [
+      {
+        "date": "2018-03-24",
+        "open": "15:30",
+        "start": "16:00",
+        "venue": "パークサイドビル 9F",
+        "prefecture": "福岡県"
+      },
+      {
+        "date": "2018-03-25",
+        "open": "14:00",
+        "start": "14:30",
+        "venue": "パークサイドビル 9F",
+        "prefecture": "福岡県"
+      }
+    ],
+    "notes": "レトロゲームの音楽を演奏とトークで楽しむイベント。出演者は両日とも同じ。",
+    "url": "https://www.gameimpact.info/032425gameimpact/",
+    "updated_at": "2026-12-09"
   },
   {
     "id": "2018-lien-hack-tsuisou",
@@ -19117,6 +19223,38 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2018-persona-show-case-club-velvet",
+    "title": "P3D＆P5D 前夜祭「Persona Show Case」Welcome to Club Velvet",
+    "franchise": "ペルソナ",
+    "format": "DJ",
+    "series": [
+      "ペルソナ3 ダンシング・ムーンナイト",
+      "ペルソナ5 ダンシング・スターナイト"
+    ],
+    "performers": [
+      "DJ WAKA"
+    ],
+    "performances": [
+      {
+        "date": "2018-05-18",
+        "open": "23:00",
+        "start": "23:00",
+        "venue": "渋谷clubasia",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2018-05-18",
+        "open": "23:00",
+        "start": "23:00",
+        "venue": "duo MUSIC EXCHANGE",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "ペルソナの曲をDJで流すオールナイトのパーティ。2会場で同時に開催し、行き来は自由。新作のプレゼンテーションやリミックスアーティストのライブもあった。",
+    "url": "https://p-ch.jp/personashowcase/",
+    "updated_at": "2026-12-09"
+  },
+  {
     "id": "2018-musicengine-5th-undertale",
     "title": "MUSICエンジン 第五回演奏会",
     "franchise": "UNDERTALE",
@@ -19373,6 +19511,66 @@
     ],
     "url": "https://www.promax.co.jp/archives/event/20211216",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-battle-of-ultimate-game-music-1",
+    "title": "BATLLE OF ULTIMATE GAME MUSIC 〜第一線ミュージシャンによる人力再現ゲーム音楽究極バトル Vol.1〜",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "ISAO",
+      "星野沙織",
+      "こまつ",
+      "森田悠介",
+      "前田遊野",
+      "佐藤優樹",
+      "磯貝真由",
+      "今井隼",
+      "宇都圭輝",
+      "長谷川淳",
+      "八木一美"
+    ],
+    "performances": [
+      {
+        "date": "2018-06-14",
+        "open": "18:20",
+        "start": "19:00",
+        "venue": "恵比寿club aim",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "2組のバンドがゲーム音楽の演奏で対決するライブ。",
+    "url": "https://x.com/sygt0922/status/991337778376929281",
+    "updated_at": "2026-12-09"
+  },
+  {
+    "id": "2018-chikichiki-game-music-exchange",
+    "title": "第1回！チキチキ！ゲーム音楽交換留学ツーマンライブ！",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "ダイナ四バンド",
+      "京バンド"
+    ],
+    "performances": [
+      {
+        "date": "2018-06-16",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "渋谷CYCLONE",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2018-12-01",
+        "open": "17:30",
+        "start": "18:30",
+        "venue": "池下CLUB UPSET",
+        "prefecture": "愛知県"
+      }
+    ],
+    "notes": "東京と名古屋のゲーム音楽バンドによるツーマンライブ。6月は東京・夏の陣、12月は名古屋・冬の陣。",
+    "url": "https://x.com/dainashi_bass/status/977111120795217920",
+    "updated_at": "2026-12-09"
   },
   {
     "id": "2018-njbp-plus-28",
@@ -19807,6 +20005,28 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2018-gyoza-dairanbu",
+    "title": "餃子大乱舞 ～ゲーム音楽をアコースティック風味で～",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "performers": [
+      "Empanadillas",
+      "大乱奏バンドブラザーズ"
+    ],
+    "performances": [
+      {
+        "date": "2018-07-21",
+        "open": "12:00",
+        "start": "12:30",
+        "venue": "恵比寿天窓.switch",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "ゲーム音楽をアコースティック編成で演奏する2組のライブ。",
+    "url": "https://tiget.net/events/24999",
+    "updated_at": "2026-12-09"
+  },
+  {
     "id": "2018-playing-hamauzu-5",
     "title": "第五回プレイング浜渦演奏会 -Blinded by Light-",
     "franchise": "複数作品",
@@ -19901,6 +20121,29 @@
     ],
     "url": "http://sugimania.com/concert/2018.html",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-dou-jazz-live",
+    "title": "どう？ジャズLive 2018〜ゲーム音楽ジャズアレンジ祭り〜",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "N!ESS",
+      "Accord on Codes",
+      "東京アクティブNEETs"
+    ],
+    "performances": [
+      {
+        "date": "2018-08-12",
+        "open": "17:30",
+        "start": "18:30",
+        "venue": "六本木 Birdland",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "ゲーム音楽をジャズにアレンジして演奏する同人サークル3組のライブ。",
+    "url": "https://dojin-jazz-organization.tumblr.com/post/175620658850",
+    "updated_at": "2026-12-09"
   },
   {
     "id": "2018-famitsu-concert-dot-rpg",
@@ -20122,6 +20365,29 @@
     ],
     "url": "http://www.promax.co.jp/mhoc/2018/index.html",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-daremo-kizutsukanai-live-2",
+    "title": "誰もキズつかないLIVE２〜ギグの逆襲〜",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "E.F.U",
+      "N!ESS",
+      "スンゲキブラザーズ"
+    ],
+    "performances": [
+      {
+        "date": "2018-08-26",
+        "open": "17:45",
+        "start": "18:00",
+        "venue": "中目黒トライ",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "インディーゲームと、その開発に影響を与えたゲームシリーズの曲を演奏するライブ。",
+    "url": "https://tiget.net/events/30288",
+    "updated_at": "2026-12-09"
   },
   {
     "id": "2018-kyushu-so-dqxi",
@@ -20637,6 +20903,31 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2018-sekaiju-x-live",
+    "title": "世界樹の迷宮X LIVE",
+    "franchise": "世界樹の迷宮",
+    "format": "バンド",
+    "works": [
+      "世界樹の迷宮X"
+    ],
+    "performers": [
+      "SQ F.O.E band",
+      "古代祐三（ゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2018-10-19",
+        "open": "18:30",
+        "start": "19:00",
+        "venue": "新宿ReNY",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "『世界樹の迷宮X』と歴代シリーズの曲をバンドで演奏するライブ。",
+    "url": "https://www.atlus.co.jp/news/9027/",
+    "updated_at": "2026-12-09"
+  },
+  {
     "id": "2018-another-world-fantasia-2nd",
     "title": "Another World Fantasia 第2回演奏会 イカライブ",
     "franchise": "複数作品",
@@ -20661,6 +20952,35 @@
     "notes": "第2部は「スプラトゥーン」シリーズの曲。アニメの曲も演奏。",
     "url": "http://anotherworldfantasia.web.fc2.com/eventpast1.html",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-eko-on-jagmo",
+    "title": "EKO ON!!江古田音楽祭２０１８ × JAGMO Orchestra Concert",
+    "franchise": "複数作品",
+    "format": "オーケストラ",
+    "series": [
+      "MOTHER2",
+      "クロノ・クロス",
+      "がんばれゴエモン〜ネオ桃山幕府のおどり〜",
+      "アークザラッド",
+      "人喰いの大鷲トリコ",
+      "風のクロノア"
+    ],
+    "performers": [
+      "JAGMO"
+    ],
+    "performances": [
+      {
+        "date": "2018-10-20",
+        "open": "15:30",
+        "start": "16:00",
+        "venue": "武蔵大学 大講堂",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "江古田音楽祭の一環として開かれたJAGMOのオムニバス公演。",
+    "url": "http://www.eko-on.jp/event196",
+    "updated_at": "2026-12-09"
   },
   {
     "id": "2018-njbp-live-11-namco-encore",
@@ -20799,6 +21119,29 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2018-gigs-case-of-no-future",
+    "title": "高田馬場ゲーセンミカド×シティコネクション プレゼンツ “GIGS” CASE OF NO FUTURE",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "BAD CONNECTION",
+      "FANTOM IRIS",
+      "NO FUTURE"
+    ],
+    "performances": [
+      {
+        "date": "2018-11-17",
+        "open": "11:30",
+        "start": "12:00",
+        "venue": "ライブハウスFMV",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "ゲームミュージックバンドとプロゲーマーのバンドによる3マンライブ。",
+    "url": "http://ch.nicovideo.jp/mikadogame/blomaga/ar1696419",
+    "updated_at": "2026-12-09"
+  },
+  {
     "id": "2018-cityphil-dqx",
     "title": "サンシティホール開館40周年記念事業 東京シティ・フィルのドラゴンクエスト 交響組曲「ドラゴンクエストX」目覚めし五つの種族",
     "franchise": "ドラゴンクエスト",
@@ -20872,6 +21215,29 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2018-bgm-1st-live",
+    "title": "BGM 1st LIVE “ぼくらのプレリュード 第一楽章”",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "Beginners Game Musica",
+      "Viva! Pico Jazz",
+      "てふーきん"
+    ],
+    "performances": [
+      {
+        "date": "2018-11-23",
+        "open": "18:30",
+        "start": "19:00",
+        "venue": "東中野ALT_SPEAKER",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "ゲーム音楽バンド Beginners Game Musica のライブイベント。",
+    "url": "https://tiget.net/events/33140",
+    "updated_at": "2026-12-09"
+  },
+  {
     "id": "2018-century-so-dqiii",
     "title": "日本センチュリー交響楽団×ザ・シンフォニーホール Vol.3 ドラゴンクエスト スペシャルコンサート 交響組曲「ドラゴンクエストⅢ」そして伝説へ…",
     "franchise": "ドラゴンクエスト",
@@ -20898,6 +21264,48 @@
     ],
     "url": "http://sugimania.com/concert/2018.html",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-sinoalice-concert",
+    "title": "SINoALICE CoNCERT ～ギシンとアンキの愉快な音楽祭～",
+    "franchise": "SINoALICE",
+    "format": "オーケストラ",
+    "performers": [
+      "室内管弦楽団"
+    ],
+    "performances": [
+      {
+        "date": "2018-11-23",
+        "open": "14:30",
+        "start": "15:00",
+        "venue": "ニッショーホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2018-11-23",
+        "open": "18:30",
+        "start": "19:00",
+        "venue": "ニッショーホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2018-11-24",
+        "open": "12:30",
+        "start": "13:00",
+        "venue": "ニッショーホール",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2018-11-24",
+        "open": "16:30",
+        "start": "17:00",
+        "venue": "ニッショーホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "『SINoALICE』の曲を、室内管弦楽団とピアノ・ギター・ハープ・コーラスで演奏。音楽は岡部啓一（MONACA）。",
+    "url": "https://sinocon.jp/",
+    "updated_at": "2026-12-09"
   },
   {
     "id": "2018-yamakyo-dqiii-1123",
@@ -21111,6 +21519,34 @@
     ],
     "url": "http://sugimania.com/concert/2018.html",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2018-ntr-live",
+    "title": "N.T.R Live!! -貴方の曲、歌い上げます-",
+    "franchise": "複数作品",
+    "format": "歌唱",
+    "performers": [
+      "AiRI",
+      "Ayumi.",
+      "霜月はるか",
+      "nao",
+      "Ceui",
+      "はな",
+      "Prico",
+      "Rita"
+    ],
+    "performances": [
+      {
+        "date": "2018-12-09",
+        "open": "15:45",
+        "start": "16:30",
+        "venue": "品川インターシティホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "美少女ゲームの主題歌を、元の歌手とは別の歌手が歌うライブ。",
+    "url": "http://www.bgmlive.info/ntr/index.html",
+    "updated_at": "2026-12-09"
   },
   {
     "id": "2018-cityphil-dqi-ii-iii",
