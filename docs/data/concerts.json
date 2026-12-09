@@ -3757,6 +3757,30 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2011-game-music-double-live-darius-burst",
+    "title": "ファミ通.comプレゼンツ ゲームミュージックダブルLIVE 第2部「ダライアスバースト アナザークロニクル」ZUNTATAライブ＆開発者トーク",
+    "franchise": "ダライアス",
+    "format": "バンド",
+    "series": [
+      "ダライアスバースト アナザークロニクル"
+    ],
+    "performers": [
+      "ZUNTATA",
+      "Remi"
+    ],
+    "performances": [
+      {
+        "date": "2011-03-06",
+        "start": "18:00",
+        "venue": "渋谷O-EAST",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "開発者のトークと ZUNTATA のバンドライブの2本立て。",
+    "url": "http://zuntata.jp/special/dbaclive/index.html",
+    "updated_at": "2026-12-09"
+  },
+  {
     "id": "2011-tmwe-dq",
     "title": "CD発売記念 東京メトロポリタン・ウィンド・アンサンブル 名古屋公演",
     "franchise": "ドラゴンクエスト",
@@ -6278,6 +6302,30 @@
     "updated_at": "2026-12-08"
   },
   {
+    "id": "2013-japan-game-music-festival",
+    "title": "Japan Game Music Festival 2013",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "ZUNTATA"
+    ],
+    "performances": [
+      {
+        "date": "2013-06-29",
+        "venue": "Zepp Tokyo",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2013-06-30",
+        "venue": "Zepp Tokyo",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "ゲームメーカーのサウンドチームや音楽制作会社のバンドが集まるライブイベント。ZUNTATA は29日に出演。",
+    "url": "http://zuntata.jp/special/jgmf2013/index.html",
+    "updated_at": "2026-12-09"
+  },
+  {
     "id": "2013-tokyo-fantastic-brass-10th-anniversary",
     "title": "東京ファンタジックブラスバンド 10周年記念コンサート",
     "franchise": "複数作品",
@@ -7145,6 +7193,27 @@
     "notes": "伊藤賢治のバンドが、アルバム「Re:Birth」シリーズの楽曲を生演奏するライブ。",
     "url": "https://www.promax.co.jp/archives/event/20214874",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2014-game-impact-1",
+    "title": "第1回ゲームインパクト（Game Impact in Hiroshima Vol.1）",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "国本剛章",
+      "NES BAND",
+      "Game Musica Jake"
+    ],
+    "performances": [
+      {
+        "date": "2014-01-26",
+        "venue": "広島YMCA インターナショナルカルチャーホール",
+        "prefecture": "広島県"
+      }
+    ],
+    "notes": "レトロゲームの音楽を中心にしたイベント。作曲家の国本剛章、ファミコン実機で演奏する NES BAND などが出演。",
+    "url": "https://www.gameimpact.info/event/%E9%81%8E%E5%8E%BB%E9%96%8B%E5%82%AC%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%E7%AC%AC1%E5%9B%9E-2014-01-26/",
+    "updated_at": "2026-12-09"
   },
   {
     "id": "2014-tpo-dq",
@@ -9142,6 +9211,26 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2015-game-impact-3-utsurogi",
+    "title": "第3回ゲームインパクト ゲームインパクト in うつろ木",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "国本剛章",
+      "Game Musica Jake"
+    ],
+    "performances": [
+      {
+        "date": "2015-03-22",
+        "venue": "うつろ木",
+        "prefecture": "広島県"
+      }
+    ],
+    "notes": "お好み焼き店でのライブ。作曲家の国本剛章と、広島のゲーム音楽ジャズバンド Game Musica Jake が共演。",
+    "url": "https://www.gameimpact.info/event/%E9%81%8E%E5%8E%BB%E9%96%8B%E5%82%AC%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%E7%AC%AC3%E5%9B%9E-2015-03-21-22/",
+    "updated_at": "2026-12-09"
+  },
+  {
     "id": "2015-hiro-30th-anniversary-party",
     "title": "Hiro 30th Anniversary Album 発売記念パーティ",
     "franchise": "複数作品",
@@ -9712,6 +9801,40 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2015-the-death-march-crossover-3rd",
+    "title": "SQUARE ENIX presents The Death March -Crossover 3rd-",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "series": [
+      "すばらしきこのせかい",
+      "ディシディア デュオデシム ファイナルファンタジー",
+      "クライシス コア -ファイナルファンタジーVII-",
+      "ファイナルファンタジー零式"
+    ],
+    "performers": [
+      "The Death March",
+      "石元丈晴",
+      "SAWA",
+      "伊藤クリス"
+    ],
+    "performances": [
+      {
+        "date": "2015-05-31",
+        "open": "16:00",
+        "start": "17:00",
+        "venue": "shibuya duo MUSIC EXCHANGE",
+        "prefecture": "東京都",
+        "works": [
+          "すばらしきこのせかい",
+          "ファイナルファンタジー零式"
+        ]
+      }
+    ],
+    "notes": "作曲家・石元丈晴が率いるバンドのワンマンライブ。",
+    "url": "https://www.jp.square-enix.com/music/sem/page/tdm3rd/",
+    "updated_at": "2026-12-09"
+  },
+  {
     "id": "2015-njbp-plus-7",
     "title": "NJBP+ 7th トリオダンシュ＆金管トリオ",
     "franchise": "複数作品",
@@ -10227,6 +10350,47 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2015-persona-livehouse-tour",
+    "title": "PERSONA LIVEHOUSE TOUR 2015",
+    "franchise": "ペルソナ",
+    "format": "歌唱",
+    "series": [
+      "ペルソナ"
+    ],
+    "performers": [
+      "川村ゆみ",
+      "Lotus Juice",
+      "平田志穂子",
+      "DJ WAKA"
+    ],
+    "performances": [
+      {
+        "date": "2015-09-09",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "BIGCAT",
+        "prefecture": "大阪府"
+      },
+      {
+        "date": "2015-09-10",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "NAGOYA CLUB QUATTRO",
+        "prefecture": "愛知県"
+      },
+      {
+        "date": "2015-09-24",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "Zepp Tokyo",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "「ペルソナ」シリーズの楽曲によるライブハウスツアー。",
+    "url": "https://p-ch.jp/news/660/",
+    "updated_at": "2026-12-09"
+  },
+  {
     "id": "2015-tmso-dqiv",
     "title": "東京都交響楽団 ドラゴンクエストの世界 交響組曲「ドラゴンクエストⅣ」導かれし者たち",
     "franchise": "ドラゴンクエスト",
@@ -10359,6 +10523,34 @@
     ],
     "url": "https://www.dragonquest.jp/news/detail/1440/",
     "updated_at": "2026-12-08"
+  },
+  {
+    "id": "2015-game-impact-4",
+    "title": "第4回ゲームインパクト（Game Impact in 広島 Level.4）",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "マツケん（NES BAND）",
+      "Game Musica Jake",
+      "恵美須町"
+    ],
+    "performances": [
+      {
+        "date": "2015-09-20",
+        "start": "18:00",
+        "venue": "FLYING KIDS",
+        "prefecture": "広島県"
+      },
+      {
+        "date": "2015-09-21",
+        "start": "14:00",
+        "venue": "FLYING KIDS",
+        "prefecture": "広島県"
+      }
+    ],
+    "notes": "レトロゲームの音楽を中心にしたイベント。恵美須町は20日のみ出演。",
+    "url": "https://www.gameimpact.info/event/%E9%81%8E%E5%8E%BB%E9%96%8B%E5%82%AC%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%E7%AC%AC4%E5%9B%9E-2015-9-20-21/",
+    "updated_at": "2026-12-09"
   },
   {
     "id": "2015-super-mario-30th-live",
@@ -10618,6 +10810,37 @@
     ],
     "url": "http://sugimania.com/concert/2015.html",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2015-troubadour-union-1st",
+    "title": "吟遊詩人組合 1st Concert",
+    "franchise": "複数作品",
+    "format": "歌唱",
+    "amateur": true,
+    "series": [
+      "ファイアーエムブレム",
+      "ファイナルファンタジーIII",
+      "MOTHER",
+      "ゼルダの伝説",
+      "ファイナルファンタジーVII"
+    ],
+    "performers": [
+      "吟遊詩人組合"
+    ],
+    "performances": [
+      {
+        "date": "2015-11-14",
+        "venue": "牛込箪笥区民ホール",
+        "prefecture": "東京都",
+        "works": [
+          "ファイナルファンタジーIII",
+          "ファイナルファンタジーVII"
+        ]
+      }
+    ],
+    "notes": "ゲーム音楽を中心に歌うアマチュア混声合唱団の初めての自主公演。",
+    "url": "http://troubadourunion.web.fc2.com/activity.html",
+    "updated_at": "2026-12-09"
   },
   {
     "id": "2015-playing-hamauzu-electrical-stage",
@@ -16194,6 +16417,33 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2017-troubadour-union-2nd",
+    "title": "吟遊詩人組合 2nd Concert",
+    "franchise": "複数作品",
+    "format": "歌唱",
+    "amateur": true,
+    "series": [
+      "大乱闘スマッシュブラザーズX",
+      "アルトネリコ 世界の終わりで詩い続ける少女",
+      "モンスターハンタークロス",
+      "ファイナルファンタジー",
+      "ファイアーエムブレム"
+    ],
+    "performers": [
+      "吟遊詩人組合"
+    ],
+    "performances": [
+      {
+        "date": "2017-09-10",
+        "venue": "角筈区民ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "notes": "ゲーム音楽を中心に歌うアマチュア混声合唱団の演奏会。",
+    "url": "http://troubadourunion.web.fc2.com/activity.html",
+    "updated_at": "2026-12-09"
+  },
+  {
     "id": "2017-tone-works-live-fes",
     "title": "tone work's Live Fes",
     "franchise": "複数作品",
@@ -17359,7 +17609,8 @@
     "franchise": "複数作品",
     "format": "バンド",
     "performers": [
-      "新日本BGMフィルハーモニー管弦楽団"
+      "新日本BGMフィルハーモニー管弦楽団",
+      "ZUNTATA"
     ],
     "performances": [
       {
@@ -17368,11 +17619,17 @@
         "start": "14:30",
         "venue": "ディファ有明",
         "prefecture": "東京都"
+      },
+      {
+        "date": "2018-01-14",
+        "venue": "ディファ有明",
+        "prefecture": "東京都",
+        "source": "http://zuntata.jp/special/jgmf2018/index.html"
       }
     ],
-    "notes": "ゲーム音楽のライブイベント。新日本BGMフィルは七重奏で出演した。",
+    "notes": "ゲーム音楽のライブイベント。新日本BGMフィルは13日に七重奏で出演した。",
     "url": "https://njbp.org/concert/jgmf2/",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-09"
   },
   {
     "id": "2018-gensokyo-so",
