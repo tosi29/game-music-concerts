@@ -14612,6 +14612,30 @@
     "updated_at": "2026-12-08"
   },
   {
+    "id": "2017-otona-no-tame-no-game-ongakukai-2",
+    "title": "大人のためのゲーム音楽会 2",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "篠田元一（キーボード）",
+      "伊藤賢治（キーボード）",
+      "古代祐三（キーボード）",
+      "Trimonia（伊藤賢治、上倉紀行、アネモネ・モーニアン）"
+    ],
+    "performances": [
+      {
+        "date": "2017-04-30",
+        "open": "18:30",
+        "start": "19:00",
+        "venue": "代官山LOOP",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.moto-music.co.jp/2017/04/26/430%E3%80%8C%E5%A4%A7%E4%BA%BA%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E3%82%B2%E3%83%BC%E3%83%A0%E9%9F%B3%E6%A5%BD%E4%BC%9A-2%E3%80%8D%E3%82%92%E5%89%8D%E3%81%AB%E3%81%97%E3%81%A6%E3%83%A9%E3%82%B0/",
+    "notes": "篠田元一・伊藤賢治・古代祐三の作品をキーボードで演奏するライブ。『ラグナセンティ』のスペシャルアレンジも演奏。Trimonia は日本で初めてのライブ出演。",
+    "updated_at": "2026-12-09"
+  },
+  {
     "id": "2017-cityphil-dqi-ii-iii",
     "title": "東京シティ・フィルのドラゴンクエスト 交響組曲「ドラゴンクエストⅠ～Ⅲ」ベストセレクション",
     "franchise": "ドラゴンクエスト",
@@ -16419,6 +16443,34 @@
     ],
     "url": "http://sugimania.com/concert/2017.html",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2017-diggin-in-the-carts-tokyo",
+    "title": "RED BULL MUSIC FESTIVAL TOKYO 2017 DIGGIN' IN THE CARTS 電子遊戯音楽祭",
+    "franchise": "複数作品",
+    "format": "DJ",
+    "performers": [
+      "Kode9 x Koji Morimoto AV",
+      "Chip Tanaka",
+      "Ken Ishii Presents Neo-Tokyo Techno",
+      "OSAMU SATO Presents LSD REVAMPED（LIVE）",
+      "Quarta 330",
+      "Yuzo Koshiro x Motohiro Kawashima",
+      "Carpainter",
+      "hally Presents HALLY COLLECTIVES",
+      "GONNO presents beyond the chip sounds"
+    ],
+    "performances": [
+      {
+        "date": "2017-11-17",
+        "start": "19:30",
+        "venue": "LIQUIDROOM",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.liquidroom.net/schedule/red-bull-music-festival-tokyo-2017",
+    "notes": "ゲーム音楽をテーマにしたクラブイベント。作曲家やアーティストによるライブとDJ。会場で「あそぶ！ゲーム展」によるゲーム音楽の展示もあった。",
+    "updated_at": "2026-12-09"
   },
   {
     "id": "2017-cityphil-dqiv-v-vi",
