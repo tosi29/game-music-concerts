@@ -36077,6 +36077,31 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2024-mother-no-ongaku",
+    "title": "MOTHERのおんがく。",
+    "franchise": "MOTHER",
+    "format": "バンド",
+    "series": [
+      "MOTHER",
+      "MOTHER2 ギーグの逆襲"
+    ],
+    "performers": [
+      "鈴木慶一",
+      "TONZURA MOTHER BAND",
+      "田中宏和",
+      "坂本美雨（ゲスト）"
+    ],
+    "performances": [
+      {
+        "date": "2024-06-22",
+        "start": "20:00"
+      }
+    ],
+    "notes": "観客を入れず、オンライン配信のみで開催。第1部は田中宏和の『MOTHER』REMIX、第2部は糸井重里・鈴木慶一・田中宏和のトーク、第3部は鈴木慶一とTONZURA MOTHER BANDの演奏。",
+    "url": "https://www.1101.com/mother_project/events/music30th/",
+    "updated_at": "2026-12-09"
+  },
+  {
     "id": "2024-nippon-ichi-30th-concert",
     "title": "日本一ソフトウェア30周年記念コンサート",
     "franchise": "複数作品",
