@@ -17198,6 +17198,31 @@
     "updated_at": "2026-12-08"
   },
   {
+    "id": "2017-zuntata-30th-fan-live",
+    "title": "きゃっち・ざ・はーと！ZUNTATA30周年おめでとうライブ",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "amateur": true,
+    "performers": [
+      "岸和田市民",
+      "Empanadillas",
+      "K-Field",
+      "ZONE Z"
+    ],
+    "performances": [
+      {
+        "date": "2017-10-21",
+        "open": "15:30",
+        "start": "16:00",
+        "venue": "西荻ターニング",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://tiget.net/events/14999",
+    "notes": "タイトーのサウンドチーム ZUNTATA の30周年を記念した、ファン有志のバンドによるライブ。",
+    "updated_at": "2026-12-10"
+  },
+  {
     "id": "2017-megaten-25th-live-chaos-side",
     "title": "『真・女神転生』生誕25周年LIVE – CHAOS SIDE –",
     "franchise": "真・女神転生",
@@ -32901,6 +32926,36 @@
     "updated_at": "2026-12-08"
   },
   {
+    "id": "2023-inishie-no-hibiki-osaka",
+    "title": "いにしえのひびき ―レトロゲーム音楽とリアル中世音楽を融合した メディェヴァル・ファルコム・ファンタジー―",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "series": [
+      "イース",
+      "英雄伝説",
+      "ザナドゥ",
+      "ソーサリアン",
+      "ぽっぷるメイル"
+    ],
+    "performers": [
+      "ルドン絢子（クラヴィシテリウム、うた）",
+      "山本佳美（リコーダー）",
+      "坂本卓也（ヴィエール）"
+    ],
+    "performances": [
+      {
+        "date": "2023-07-16",
+        "open": "18:00",
+        "start": "18:20",
+        "venue": "La Paz（ラパス）",
+        "prefecture": "大阪府"
+      }
+    ],
+    "url": "https://tiget.net/events/244196",
+    "notes": "1980年代を中心とした日本ファルコム作品の楽曲を、中世ヨーロッパの音楽スタイルにアレンジして古楽器で演奏。",
+    "updated_at": "2026-12-10"
+  },
+  {
     "id": "2023-players-party-3rd",
     "title": "プレイヤーズパーティー・オーケストラ 第3回定期演奏会",
     "franchise": "複数作品",
@@ -35688,9 +35743,9 @@
         "prefecture": "福岡県"
       }
     ],
-    "url": "https://www.phileweb.com/news/hobby/202401/23/6881.html",
+    "url": "https://www.she-is-legend.com/shunmin_zepp/index.html",
     "notes": "2ndアルバム『春眠旅団』を携えたZeppツアー。",
-    "updated_at": "2026-12-06"
+    "updated_at": "2026-12-10"
   },
   {
     "id": "2024-towatsugai-concert",
@@ -43093,6 +43148,37 @@
     "updated_at": "2026-12-05"
   },
   {
+    "id": "2026-she-is-legend-live-watching-the-perfect-star",
+    "title": "“Watching The Perfect Star” She is Legend Live in 2026",
+    "franchise": "ヘブンバーンズレッド",
+    "format": "歌唱",
+    "series": [
+      "ヘブンバーンズレッド"
+    ],
+    "performers": [
+      "She is Legend（XAI、鈴木このみ）"
+    ],
+    "performances": [
+      {
+        "date": "2026-01-04",
+        "open": "16:00",
+        "start": "17:00",
+        "venue": "グランキューブ大阪 メインホール",
+        "prefecture": "大阪府"
+      },
+      {
+        "date": "2026-01-11",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "東京ガーデンシアター",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.she-is-legend.com/wtps/",
+    "notes": "『ヘブンバーンズレッド』の劇中バンド She is Legend のワンマンライブ。東京公演はオンライン配信あり。",
+    "updated_at": "2026-12-10"
+  },
+  {
     "id": "2026-stardew-valley-symphony-of-seasons",
     "title": "Stardew Valley: Symphony of Seasons",
     "franchise": "Stardew Valley",
@@ -44399,6 +44485,29 @@
     "url": "https://tyworch.web.fc2.com/concert.html",
     "notes": "ファイナルファンタジーIVの楽曲を演奏。",
     "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2026-heaven-burns-red-live-2026",
+    "title": "HEAVEN BURNS RED LIVE 2026",
+    "franchise": "ヘブンバーンズレッド",
+    "format": "歌唱",
+    "works": [
+      "ヘブンバーンズレッド"
+    ],
+    "performers": [
+      "やなぎなぎ",
+      "She is Legend"
+    ],
+    "performances": [
+      {
+        "date": "2026-03-01",
+        "venue": "東京ガーデンシアター",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://x.com/heavenburnsred/status/1978788844305781221",
+    "notes": "『ヘブンバーンズレッド』のライブ。",
+    "updated_at": "2026-12-10"
   },
   {
     "id": "2026-kenji-ito-piano-style-tour",
@@ -47376,9 +47485,9 @@
         "prefecture": "東京都"
       }
     ],
-    "url": "https://www.enjoytokyo.jp/event/2081926/",
+    "url": "https://tiget.net/events/506758",
     "notes": "日本ファルコム作品の楽曲を中世・ルネサンス音楽とともに古楽器で演奏。",
-    "updated_at": "2026-12-05"
+    "updated_at": "2026-12-10"
   },
   {
     "id": "2026-undertale-wind-symphony-kyoto",
@@ -49249,6 +49358,55 @@
     "ticket_url": "https://livepocket.jp/e/13av8",
     "notes": "ポケモン赤・緑／ダイヤモンド・パールを演奏。チケットはteketからLivePocketに変更。未就学児入場不可",
     "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2027-zektbach-20th-symphonic-concert",
+    "title": "The Epic of Zektbach 20th Anniversary Symphonic Concert",
+    "franchise": "BEMANI",
+    "format": "オーケストラ",
+    "performances": [
+      {
+        "date": "2027-01-31",
+        "open": "13:00",
+        "start": "14:00",
+        "venue": "横浜みなとみらいホール 大ホール",
+        "prefecture": "神奈川県"
+      },
+      {
+        "date": "2027-01-31",
+        "open": "17:00",
+        "start": "18:00",
+        "venue": "横浜みなとみらいホール 大ホール",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "url": "https://eplus.jp/sf/detail/4646640001-P0030001P021001",
+    "notes": "「The Epic of Zektbach」20周年を記念したシンフォニックコンサート。",
+    "updated_at": "2026-12-10"
+  },
+  {
+    "id": "2027-she-is-legend-live-legendary-flag",
+    "title": "She is Legend Live in 2027 “Legendary Flag”",
+    "franchise": "ヘブンバーンズレッド",
+    "format": "歌唱",
+    "series": [
+      "ヘブンバーンズレッド"
+    ],
+    "performers": [
+      "She is Legend（XAI、鈴木このみ）"
+    ],
+    "performances": [
+      {
+        "date": "2027-02-03",
+        "open": "18:00",
+        "start": "19:00",
+        "venue": "Zepp Haneda（TOKYO）",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://www.she-is-legend.com/event/live_2027.html",
+    "notes": "『ヘブンバーンズレッド』の劇中バンド She is Legend のワンマンライブ。",
+    "updated_at": "2026-12-10"
   },
   {
     "id": "2027-cityphil-dq5-tochigi",
