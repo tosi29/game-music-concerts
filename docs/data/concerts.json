@@ -43605,12 +43605,24 @@
           "ドラゴンクエストV",
           "ドラゴンクエストVI"
         ]
+      },
+      {
+        "date": "2027-04-24",
+        "open": "14:00",
+        "start": "15:00",
+        "venue": "東リ いたみホール（伊丹市立文化会館）",
+        "prefecture": "兵庫県",
+        "works": [
+          "ドラゴンクエストVII",
+          "ドラゴンクエストVIII"
+        ],
+        "source": "https://shion.jp/concert/20270424-2/"
       }
     ],
     "url": "https://shion.jp/concert/",
     "ticket_url": "https://eplus.jp/shion-dqconcert/",
     "notes": "各地で「ドラゴンクエストコンサート in ○○」として開催される吹奏楽公演（主催は公演ごとに異なる）。I〜VIを演奏する公演は「ベストセレクション」。",
-    "updated_at": "2026-12-05"
+    "updated_at": "2026-12-23"
   },
   {
     "id": "2026-gunkyo-dq4-fujioka",
@@ -48990,18 +49002,22 @@
     "performances": [
       {
         "date": "2027-01-11",
+        "open": "17:00",
+        "start": "18:00",
         "venue": "パシフィコ横浜 国立大ホール",
         "prefecture": "神奈川県"
       },
       {
         "date": "2027-01-12",
+        "open": "18:00",
+        "start": "19:00",
         "venue": "パシフィコ横浜 国立大ホール",
         "prefecture": "神奈川県"
       }
     ],
     "url": "https://idolmaster-official.jp/news/01_19894",
     "notes": "『アイドルマスター シンデレラガールズ』15周年記念の単独オーケストラコンサート。",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-23"
   },
   {
     "id": "2027-dolls-frontline-2-2nd-anniversary-concert",
@@ -49148,13 +49164,15 @@
     "performances": [
       {
         "date": "2027-01-23",
+        "open": "15:00",
+        "start": "16:00",
         "venue": "立川ステージガーデン",
         "prefecture": "東京都"
       }
     ],
     "url": "https://edp-edp.com/event/popnmusic2027/",
     "notes": "音楽ゲーム『pop'n music』の楽曲を手がけてきたアーティストが集まるライブ。",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-23"
   },
   {
     "id": "2027-zelda-40th-concert",
@@ -49330,6 +49348,28 @@
     "url": "https://www.city.yabu.hyogo.jp/bunka/eventschedule/ybfabevent/hall/14401.html",
     "notes": "主催：養父市（自治体企画）。曲目は変更の可能性あり。悪天候時は中止・延期の可能性あり。",
     "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2027-senzoku-gmb-7-5th",
+    "title": "第7.5回洗足ゲーム音楽ブラス ～アンサンブルコンサート～",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "performers": [
+      "洗足ゲーム音楽ブラス"
+    ],
+    "performances": [
+      {
+        "date": "2027-01-30",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "鶴見区民文化センター サルビアホール",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "url": "https://open-ticket.app/buy?p=p_25c0HyuE3p0",
+    "notes": "首都圏の音楽大学の卒業生を中心とした吹奏楽団による、小編成のアンサンブルコンサート。入場無料。座席の予約は12/27（日）10:00から。",
+    "updated_at": "2026-12-23"
   },
   {
     "id": "2027-yoshino-city-so",
@@ -49669,14 +49709,51 @@
     "performances": [
       {
         "date": "2027-02-27",
+        "open": "16:00",
+        "start": "17:00",
         "venue": "札幌市生涯学習総合センター ちえりあホール",
         "prefecture": "北海道"
       }
     ],
     "url": "https://playerspt.jimdofree.com/%E6%BC%94%E5%A5%8F%E4%BC%9A%E6%83%85%E5%A0%B1/",
     "ticket_url": "https://livepocket.jp/e/d5bgr",
-    "notes": "入場無料（電子チケットによる入場整理券が必要）。",
-    "updated_at": "2026-12-06"
+    "notes": "入場無料（電子チケットによる入場整理券が必要、全席自由）。ゼノブレイド、レイトン教授、CLANNAD、ゼルダの伝説など約20曲を、少人数のさまざまな編成で演奏。",
+    "updated_at": "2026-12-23"
+  },
+  {
+    "id": "2027-brass-exceed-tokyo-takarakuji-game-music-concert",
+    "title": "令和8年度宝くじ文化公演 BRASS EXCEED TOKYO ～GAME MUSIC CONCERT～",
+    "franchise": "複数作品",
+    "format": "吹奏楽",
+    "series": [
+      "ドラゴンクエスト",
+      "クロノ・クロス",
+      "ファイナルファンタジーVI",
+      "ファイナルファンタジーX"
+    ],
+    "performers": [
+      "大滝実（指揮）",
+      "ブラスエクシードトウキョウ"
+    ],
+    "performances": [
+      {
+        "date": "2027-02-27",
+        "open": "13:30",
+        "start": "14:00",
+        "venue": "にししん文化会館 茶々っとホール 大ホール",
+        "prefecture": "愛知県"
+      },
+      {
+        "date": "2027-02-28",
+        "start": "14:00",
+        "venue": "春日井市民会館",
+        "prefecture": "愛知県",
+        "source": "https://www.kasugai-bunka.jp/archives/49665"
+      }
+    ],
+    "url": "https://www.city.nishio.aichi.jp/kosodate/kyoiku/1010369/1012438.html",
+    "notes": "宝くじ助成による公演。西尾公演の曲目はドラゴンクエスト ロト三部作セレクション、クロノ・クロスメドレー、FFX「ザナルカンドにて」、FFVIメドレーなど。未就学児入場不可。",
+    "updated_at": "2026-12-23"
   },
   {
     "id": "2027-neonion-str-4th",
@@ -49738,6 +49815,34 @@
     "url": "http://sugimania.com/concert.html",
     "notes": "曲目：管楽アンサンブルによる「ドラゴンクエストⅦ エデンの戦士たち」より（作曲：すぎやまこういち、編曲：たかはしおさむ）。主催：スギヤマ工房有限会社／エラート音楽事務所。チケットぴあ（Pコード337-414）、ローソンチケット（Lコード54847）、イープラス等で販売。",
     "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2027-kikuta-hiroki-no-ongaku",
+    "title": "菊田裕樹の音楽",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "series": [
+      "クーデルカ"
+    ],
+    "performers": [
+      "磯村ショウノ（ヴァイオリン）",
+      "ラファエル・セラッシ（ピアノ）",
+      "藤岡千尋（パーカッション）",
+      "菊田裕樹"
+    ],
+    "performances": [
+      {
+        "date": "2027-03-05",
+        "open": "19:00",
+        "start": "19:30",
+        "venue": "マリーコンツェルト",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://livepocket.jp/e/6wr9-",
+    "ticket_url": "https://livepocket.jp/e/6wr9-",
+    "notes": "『聖剣伝説2』などを手がけた作曲家・菊田裕樹の作品を、全曲書き下ろしのアレンジで演奏。『クーデルカ』の音楽も取り上げる。全70席限定、全席自由。",
+    "updated_at": "2026-12-23"
   },
   {
     "id": "2027-castlevania-40th-orchestral-concert",
@@ -49888,6 +49993,13 @@
         "prefecture": "東京都"
       },
       {
+        "date": "2027-03-21",
+        "open": "16:00",
+        "start": "17:00",
+        "venue": "東京国際フォーラム・ホールA",
+        "prefecture": "東京都"
+      },
+      {
         "date": "2027-03-27",
         "open": "17:00",
         "start": "18:00",
@@ -49904,8 +50016,8 @@
     ],
     "url": "https://www.jp.square-enix.com/music/sem/page/distant_worlds/eternal/",
     "ticket_url": "https://store.jp.square-enix.com/estore/pages/sp_distant_worlds_eternal.aspx",
-    "notes": "FF40周年記念ワールドツアーの日本公演。日曜公演（3/21・3/28）の時刻は公式サイトでは11:00開場／12:00開演だが、12:00開場／13:00開演とする報道もある。",
-    "updated_at": "2026-12-05"
+    "notes": "FF40周年記念ワールドツアーの日本公演。3/21（日）は夜公演が追加され、昼夜2公演。日曜昼公演（3/21・3/28）の時刻は、特設サイトでは11:00開場／12:00開演、FFポータルサイトのお知らせでは12:00開場／13:00開演と案内が分かれている。来場前に要確認。",
+    "updated_at": "2026-12-23"
   },
   {
     "id": "2027-shinycolors-orchestra-concert-radiant-chord",
@@ -49998,6 +50110,58 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2027-oek-dq5",
+    "title": "オーケストラ・アンサンブル金沢 すぎやまこういち 交響組曲「ドラゴンクエストⅤ」天空の花嫁",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
+    "works": [
+      "ドラゴンクエストV"
+    ],
+    "series": [
+      "ドラゴンクエストV"
+    ],
+    "performers": [
+      "渡邊一正（指揮）",
+      "オーケストラ・アンサンブル金沢"
+    ],
+    "performances": [
+      {
+        "date": "2027-04-08",
+        "open": "18:15",
+        "start": "19:00",
+        "venue": "兵庫県立芸術文化センター KOBELCO大ホール",
+        "prefecture": "兵庫県",
+        "source": "https://lp.p.pia.jp/event/classic/518357/index.html"
+      },
+      {
+        "date": "2027-04-09",
+        "open": "18:15",
+        "start": "19:00",
+        "venue": "刈谷市総合文化センター アイリス 大ホール",
+        "prefecture": "愛知県",
+        "source": "https://www.oek.jp/event/9121-2"
+      },
+      {
+        "date": "2027-04-10",
+        "open": "14:15",
+        "start": "15:00",
+        "venue": "石川県立音楽堂 コンサートホール",
+        "prefecture": "石川県"
+      },
+      {
+        "date": "2027-04-11",
+        "open": "14:15",
+        "start": "15:00",
+        "venue": "長岡市立劇場 大ホール",
+        "prefecture": "新潟県",
+        "source": "https://www.oek.jp/event/9122-2"
+      }
+    ],
+    "url": "https://www.oek.jp/event/8998-2",
+    "notes": "兵庫・刈谷・金沢・長岡の4公演。金沢公演の一般発売は1/9（土）10:00から。未就学児入場不可。",
+    "updated_at": "2026-12-23"
+  },
+  {
     "id": "2027-emblem-phil",
     "title": "紋章フィルハーモニー管弦楽団 演奏会",
     "franchise": "ファイアーエムブレム",
@@ -50040,18 +50204,26 @@
     "performances": [
       {
         "date": "2027-04-24",
+        "start": "12:00",
+        "venue": "両国国技館",
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2027-04-24",
+        "start": "17:30",
         "venue": "両国国技館",
         "prefecture": "東京都"
       },
       {
         "date": "2027-04-25",
+        "start": "16:30",
         "venue": "両国国技館",
         "prefecture": "東京都"
       }
     ],
     "url": "https://undertale10thconcert.com/",
-    "notes": "2日間で全3公演。国技館の中央にステージを置き、四方から聴ける。昼公演と夜公演で曲目が変わる。",
-    "updated_at": "2026-12-06"
+    "notes": "2日間で全3公演。国技館の中央にステージを置き、四方から聴ける。4/24の昼公演と、4/24・25の夜公演で曲目が変わる。",
+    "updated_at": "2026-12-23"
   },
   {
     "id": "2027-yamakyo-dq4-yamagata",
@@ -50126,11 +50298,17 @@
         "start": "18:30",
         "venue": "大阪国際会議場メインホール（グランキューブ大阪）",
         "prefecture": "大阪府"
+      },
+      {
+        "date": "2027-11-23",
+        "venue": "昭和女子大学 人見記念講堂",
+        "prefecture": "東京都",
+        "source": "https://x.com/sekaisymphony/status/2125561665869713696"
       }
     ],
     "url": "https://pjsekai.sega.jp/sekaisymphony/index.html",
-    "notes": "プロセカ楽曲のオーケストラ＋バンド公演。出演者は変更の場合あり。",
-    "updated_at": "2026-12-05"
+    "notes": "プロセカ楽曲のオーケストラ＋バンド公演。11/23の東京公演は「Classic」公演として開催。出演者は変更の場合あり。",
+    "updated_at": "2026-12-23"
   },
   {
     "id": "2027-touhou-wind-osaka-11",
@@ -50202,6 +50380,56 @@
     "url": "https://www.uozugameday.com/",
     "notes": "ゲーム音楽演奏・ゲームプレイ・コスプレのゲーム特化型イベント。音楽プログラムと時刻は未発表。",
     "updated_at": "2026-12-05"
+  },
+  {
+    "id": "2027-uematsu-nobuo-celtic-fantasy-concert",
+    "title": "植松伸夫 works ケルティック・ファンタジー・コンサート",
+    "franchise": "ファイナルファンタジー",
+    "format": "オーケストラ",
+    "works": [
+      "ファイナルファンタジーI",
+      "ファイナルファンタジーII",
+      "ファイナルファンタジーIII",
+      "ファイナルファンタジーIV",
+      "ファイナルファンタジーV",
+      "ファイナルファンタジーVI",
+      "ファイナルファンタジーVII",
+      "ファイナルファンタジーVIII",
+      "ファイナルファンタジーIX",
+      "ファイナルファンタジーX"
+    ],
+    "performers": [
+      "植松伸夫（総監修・トークゲスト）",
+      "Martin Tourish（編曲・アコーディオン）",
+      "橘直貴（指揮）",
+      "TOKYO Chamber Orchestra",
+      "Zoe Conway（フィドル）",
+      "Tim Doyle（ホイッスル・フルート・イーリアンパイプス）",
+      "Meabh McKenna（ハープ）",
+      "Paddy Kiernan（バンジョー・ギター）",
+      "豊田耕三（ホイッスル・フルート）",
+      "中村大史（アコーディオン・ギターほか）"
+    ],
+    "performances": [
+      {
+        "date": "2027-05-15",
+        "open": "15:00",
+        "start": "16:00",
+        "venue": "所沢市民文化センター ミューズ アークホール",
+        "prefecture": "埼玉県"
+      },
+      {
+        "date": "2027-05-16",
+        "open": "15:00",
+        "start": "16:00",
+        "venue": "所沢市民文化センター ミューズ アークホール",
+        "prefecture": "埼玉県"
+      }
+    ],
+    "url": "https://any-group.jp/lp/celtfantasy",
+    "ticket_url": "https://eplus.jp/sf/detail/4648570001",
+    "notes": "FFシリーズの楽曲を、アイルランド伝統音楽の奏者と室内オーケストラ、コーラスによるケルト音楽アレンジで演奏。最速先行（抽選）は1/5（火）23:59まで。曲目・出演者は変更の場合あり。",
+    "updated_at": "2026-12-23"
   },
   {
     "id": "2027-suisho-to-kaze-ff3",
