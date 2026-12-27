@@ -43617,12 +43617,25 @@
           "ドラゴンクエストVIII"
         ],
         "source": "https://shion.jp/concert/20270424-2/"
+      },
+      {
+        "date": "2027-05-16",
+        "open": "13:30",
+        "start": "14:30",
+        "venue": "愛媛県県民文化会館 メインホール",
+        "prefecture": "愛媛県",
+        "works": [
+          "ドラゴンクエストIV",
+          "ドラゴンクエストV",
+          "ドラゴンクエストVI"
+        ],
+        "source": "https://www.itv6.jp/event-acv/dragonquest_matsuyama/"
       }
     ],
     "url": "https://shion.jp/concert/",
     "ticket_url": "https://eplus.jp/shion-dqconcert/",
     "notes": "各地で「ドラゴンクエストコンサート in ○○」として開催される吹奏楽公演（主催は公演ごとに異なる）。I〜VIを演奏する公演は「ベストセレクション」。",
-    "updated_at": "2026-12-23"
+    "updated_at": "2026-12-27"
   },
   {
     "id": "2026-gunkyo-dq4-fujioka",
@@ -45521,12 +45534,19 @@
         "start": "17:00",
         "venue": "東京国際フォーラム ホールA",
         "prefecture": "東京都"
+      },
+      {
+        "date": "2027-04-16",
+        "open": "16:00",
+        "start": "17:00",
+        "venue": "大阪国際会議場メインホール（グランキューブ大阪）",
+        "prefecture": "大阪府"
       }
     ],
     "url": "https://www.promax.co.jp/okami/",
-    "ticket_url": "https://l-tike.com/classic/mevent/?mid=775814",
-    "notes": "12/27の東京国際フォーラム公演は追加公演。編曲は近藤嶺。",
-    "updated_at": "2026-12-05"
+    "ticket_url": "https://l-tike.com/okami2026/",
+    "notes": "12/27の東京国際フォーラム公演は追加公演、2027/4/16は大阪公演。編曲は近藤嶺。未就学児入場不可。",
+    "updated_at": "2026-12-27"
   },
   {
     "id": "2026-osaka-phil-dq-himeji",
@@ -48764,6 +48784,30 @@
     "updated_at": "2026-12-05"
   },
   {
+    "id": "2026-cocktail-x-live-9",
+    "title": "COCKTAiL x Live 9 〜壱八大忘年会 ’26〜",
+    "franchise": "複数作品",
+    "format": "バンド",
+    "performers": [
+      "壱八バンド",
+      "FANTOM IRIS",
+      "GAMADELIC"
+    ],
+    "performances": [
+      {
+        "date": "2026-12-29",
+        "open": "18:00",
+        "start": "18:30",
+        "venue": "高田馬場 音部屋スクエア",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://livepocket.jp/e/cxl_26",
+    "ticket_url": "https://livepocket.jp/e/cxl_26",
+    "notes": "千駄木Bar壱八が主催する忘年会ライブ。壱八バンドはゲームミュージックのカバーを演奏。",
+    "updated_at": "2026-12-27"
+  },
+  {
     "id": "2026-cityphil-dq7-sylvester",
     "title": "東京シティ・フィル Presents ジルベスターコンサート 交響組曲「ドラゴンクエストⅦ」エデンの戦士たち",
     "franchise": "ドラゴンクエスト",
@@ -49268,12 +49312,16 @@
     "performances": [
       {
         "date": "2027-01-24",
-        "venue": "江南市民文化会館",
+        "open": "13:00",
+        "start": "14:00",
+        "venue": "Home&nicoホール（江南市民文化会館） 大ホール",
         "prefecture": "愛知県"
       }
     ],
     "url": "https://ngmefamily.web.fc2.com/concert.html",
-    "updated_at": "2026-12-06"
+    "ticket_url": "https://ticketdive.com/event/NGMEFB2nd",
+    "notes": "親子で楽しむことを前提とした演奏会。入場無料（要チケット。0歳から1人1枚必要）。",
+    "updated_at": "2026-12-27"
   },
   {
     "id": "2027-witcher-in-concert",
@@ -49534,6 +49582,31 @@
     "url": "https://x.com/yakitsuchinoko/status/2096162714746048755",
     "notes": "『ゼノギアス』サウンドトラック全曲をオーケストラと合唱で演奏。入場無料・全席指定（整理券制）。整理券配布は販売サービス変更のため12/15（火）に延期予定。未就学児入場不可",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2027-2-dimension-ensemble-concert",
+    "title": "2DE Concert 2027 ～Happy Festive Concert～",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "series": [
+      "ドラゴンクエストVIII",
+      "ドラゴンクエストIX"
+    ],
+    "performers": [
+      "2 Dimension Ensemble"
+    ],
+    "performances": [
+      {
+        "date": "2027-02-11",
+        "start": "13:15",
+        "venue": "杉並公会堂 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://2dimensionensemble.notion.site/2-DIMENSION-ENSEMBLE-3bd8a5c641cc80fbb9dae984ed5fe363",
+    "notes": "ゲーム音楽・映画音楽を演奏する室内楽団の第10回公演。映画・ミュージカルの曲が中心で、企画ステージで「吹奏楽のためのドラゴンクエスト」を演奏。入場無料（全席指定・事前予約制）。",
+    "updated_at": "2026-12-27"
   },
   {
     "id": "2027-chrono-trigger-orchestra-concert-osaka",
@@ -50243,13 +50316,16 @@
     "performances": [
       {
         "date": "2027-04-29",
+        "open": "14:00",
+        "start": "15:00",
         "venue": "やまぎん県民ホール",
         "prefecture": "山形県"
       }
     ],
-    "url": "https://t.pia.jp/pia/event/event.do?eventCd=2641136",
+    "url": "http://sugimania.com/concert.html",
     "notes": "曲目：交響組曲「ドラゴンクエストⅣ」導かれし者たち。",
-    "updated_at": "2026-12-06"
+    "ticket_url": "https://t.pia.jp/pia/event/event.do?eventCd=2641136",
+    "updated_at": "2026-12-27"
   },
   {
     "id": "2027-sekai-symphony",
@@ -50302,13 +50378,17 @@
       {
         "date": "2027-11-23",
         "venue": "昭和女子大学 人見記念講堂",
-        "prefecture": "東京都",
-        "source": "https://x.com/sekaisymphony/status/2125561665869713696"
+        "prefecture": "東京都"
+      },
+      {
+        "date": "2027-11-23",
+        "venue": "昭和女子大学 人見記念講堂",
+        "prefecture": "東京都"
       }
     ],
     "url": "https://pjsekai.sega.jp/sekaisymphony/index.html",
-    "notes": "プロセカ楽曲のオーケストラ＋バンド公演。11/23の東京公演は「Classic」公演として開催。出演者は変更の場合あり。",
-    "updated_at": "2026-12-23"
+    "notes": "プロセカ楽曲のオーケストラ＋バンド公演。11/23の東京公演は「Classic」公演として、昼・夜の2部制で開催。出演者は変更の場合あり。",
+    "updated_at": "2026-12-27"
   },
   {
     "id": "2027-touhou-wind-osaka-11",
@@ -50332,6 +50412,34 @@
     "notes": "東方Projectの楽曲を吹奏楽アレンジで演奏。入場無料（電子チケット）。",
     "url": "https://tohowindorchestrainosaka.com/",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "2027-kyukyo-dq4-oita",
+    "title": "iichiko presents すぎやまこういち 交響組曲「ドラゴンクエストⅣ」導かれし者たち オーケストラコンサート",
+    "franchise": "ドラゴンクエスト",
+    "format": "オーケストラ",
+    "works": [
+      "ドラゴンクエストIV"
+    ],
+    "series": [
+      "ドラゴンクエストIV"
+    ],
+    "performers": [
+      "渡邊一正（指揮）",
+      "九州交響楽団"
+    ],
+    "performances": [
+      {
+        "date": "2027-05-02",
+        "open": "15:15",
+        "start": "16:00",
+        "venue": "iichiko総合文化センター iichikoグランシアタ",
+        "prefecture": "大分県"
+      }
+    ],
+    "url": "https://emo.or.jp/event/12951/",
+    "notes": "一般発売は1/28（木）10:00から。未就学児入場不可。",
+    "updated_at": "2026-12-27"
   },
   {
     "id": "2027-radical-light-gamers-4th",
@@ -50569,12 +50677,13 @@
     ],
     "performances": [
       {
-        "date": "2027-07-25"
+        "date": "2027-07-25",
+        "prefecture": "宮城県"
       }
     ],
     "url": "https://lackofmp.jugem.jp/?eid=636",
-    "notes": "会場未発表。仙台を拠点とする楽団の節目の第15回演奏会（例年は入場無料）",
-    "updated_at": "2026-12-06"
+    "notes": "仙台市青葉区川内で開催。仙台を拠点とする楽団の節目の第15回演奏会（例年は入場無料）",
+    "updated_at": "2026-12-27"
   },
   {
     "id": "2027-lsp-orchestra-star-fox",
@@ -50708,5 +50817,25 @@
     "url": "https://tyworch.web.fc2.com/",
     "notes": "公演名未定。団体のX告知ではクロノ・トリガーを演奏予定。入場無料・指定席・チケット制予定、午後開演",
     "updated_at": "2026-12-06"
+  },
+  {
+    "id": "2028-2-dimension-ensemble-concert",
+    "title": "2 Dimension Ensemble Concert 2028",
+    "franchise": "複数作品",
+    "format": "アンサンブル",
+    "amateur": true,
+    "performers": [
+      "2 Dimension Ensemble"
+    ],
+    "performances": [
+      {
+        "date": "2028-02-23",
+        "venue": "かつしかシンフォニーヒルズ",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://2dimensionensemble.notion.site/2-DIMENSION-ENSEMBLE-3bd8a5c641cc80fbb9dae984ed5fe363",
+    "notes": "ゲーム音楽・映画音楽を演奏する室内楽団の公演。曲目・時刻は未発表。",
+    "updated_at": "2026-12-27"
   }
 ]
