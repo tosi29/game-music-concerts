@@ -37,7 +37,7 @@
 - [ ] オータムリーフ管弦楽団 第22回（2027/10/17）：ホール名・時刻・曲目（`2027-autumn-leaf-22nd`）
 - [ ] Radical Light Gamers 4th（2027/5/3）：チケットは 2/1 発売予定（`2027-radical-light-gamers-4th`）
 - [ ] NGMEファミリー支部 第2回（2027/1/24）：曲目（`2027-ngme-family-2nd`）
-- [ ] 2 Dimension Ensemble Concert 2028（2028/2/23）：ホール名・時刻・曲目（`2028-2-dimension-ensemble-concert`）
+- [ ] 2 Dimension Ensemble Concert 2028（2028/2/23）：ホール名・時刻・曲目。曲目が出たら、ゲーム音楽が一部だけでないか確認し、一部だけなら外す（`2028-2-dimension-ensemble-concert`）
 - [ ] 時刻・曲目が未発表：紋章フィル（`2027-emblem-phil`）、プレイヤーズパーティー 第7回（`2027-players-party-7th`）、LSPオケ（`2027-lsp-orchestra-star-fox`）、コスモスカイ 第12回（`2027-cosmosky-12th`）、東京ファンタジックブラスバンド 第13回（`2027-tokyo-fantastic-brass-13th`）
 - [ ] Game Musica Jake 第17回 ジャズバンドによるゲーム音楽演奏会（2027/2/23、広島）：会場が未発表のため未掲載（告知 x.com/GMJtwi/status/2122243660335153278）
 

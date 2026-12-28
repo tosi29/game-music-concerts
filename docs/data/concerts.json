@@ -30102,29 +30102,6 @@
     "updated_at": "2026-12-07"
   },
   {
-    "id": "2022-onion-str-2nd-classical",
-    "title": "オニオン弦楽合奏団 第二回クラシック演奏会",
-    "franchise": "ゼノギアス",
-    "format": "オーケストラ",
-    "amateur": true,
-    "series": [
-      "ゼノギアス"
-    ],
-    "performers": [
-      "オニオン弦楽合奏団"
-    ],
-    "performances": [
-      {
-        "date": "2022-07-16",
-        "venue": "小松川さくらホール",
-        "prefecture": "東京都"
-      }
-    ],
-    "url": "http://melodiesofcrystal.blog.fc2.com/blog-entry-158.html",
-    "notes": "弦楽合奏。エルガー、武満徹などのクラシック作品とあわせて、光田康典（編曲：大澤久）「ゼノギアスより4つの楽章」を演奏。",
-    "updated_at": "2026-12-06"
-  },
-  {
     "id": "2022-yamakyo-dq5-niigata",
     "title": "BSN新潟放送開局70周年記念事業 壮大なオーケストラで聴く ドラゴンクエストの世界 交響組曲「ドラゴンクエストV」天空の花嫁",
     "franchise": "ドラゴンクエスト",
@@ -48916,35 +48893,6 @@
     "updated_at": "2026-12-05"
   },
   {
-    "id": "2027-siena-new-year-concert",
-    "title": "シエナ・ウインド・オーケストラ めっっっちゃ楽しい!ニュー・イヤー・コンサート2027",
-    "franchise": "ファイナルファンタジー",
-    "format": "吹奏楽",
-    "series": [
-      "ファイナルファンタジー シリーズ"
-    ],
-    "performers": [
-      "シエナ・ウインド・オーケストラ",
-      "栗田博文（指揮）",
-      "石丸由佳（パイプオルガン）",
-      "山下まみ（司会）",
-      "植松伸夫（スペシャルゲスト）"
-    ],
-    "performances": [
-      {
-        "date": "2027-01-05",
-        "open": "18:15",
-        "start": "19:00",
-        "venue": "サントリーホール",
-        "prefecture": "東京都"
-      }
-    ],
-    "url": "https://eplus.jp/sf/detail/0018530001-P0030098P021001",
-    "ticket_url": "https://eplus.jp/sf/detail/0018530001-P0030098P021001",
-    "notes": "ゲーム音楽専門公演ではなく、プログラムの一部に「ファイナルファンタジーの世界」コーナー（メインテーマ、ザナルカンドにて 等）。曲目は変更の可能性あり。",
-    "updated_at": "2026-12-05"
-  },
-  {
     "id": "2027-ffx-25th-piano-solo-concert",
     "title": "FINAL FANTASY X 25th Anniversary Piano Solo Concert",
     "franchise": "ファイナルファンタジー",
@@ -49687,31 +49635,6 @@
     "url": "https://www.livetheater-orchestra.jp/%E4%BB%8A%E5%BE%8C%E3%81%AE%E6%BC%94%E5%A5%8F%E4%BC%9A",
     "notes": "『アイドルマスター ミリオンライブ！』の楽曲を演奏する有志オーケストラの第2回演奏会。入場無料（公式サイトのフォームから申し込み）。未就学児入場不可。",
     "updated_at": "2026-12-28"
-  },
-  {
-    "id": "2027-2-dimension-ensemble-concert",
-    "title": "2DE Concert 2027 ～Happy Festive Concert～",
-    "franchise": "複数作品",
-    "format": "アンサンブル",
-    "amateur": true,
-    "series": [
-      "ドラゴンクエストVIII",
-      "ドラゴンクエストIX"
-    ],
-    "performers": [
-      "2 Dimension Ensemble"
-    ],
-    "performances": [
-      {
-        "date": "2027-02-11",
-        "start": "13:15",
-        "venue": "杉並公会堂 大ホール",
-        "prefecture": "東京都"
-      }
-    ],
-    "url": "https://2dimensionensemble.notion.site/2-DIMENSION-ENSEMBLE-3bd8a5c641cc80fbb9dae984ed5fe363",
-    "notes": "ゲーム音楽・映画音楽を演奏する室内楽団の第10回公演。映画・ミュージカルの曲が中心で、企画ステージで「吹奏楽のためのドラゴンクエスト」を演奏。入場無料（全席指定・事前予約制）。",
-    "updated_at": "2026-12-27"
   },
   {
     "id": "2027-chrono-trigger-orchestra-concert-osaka",
