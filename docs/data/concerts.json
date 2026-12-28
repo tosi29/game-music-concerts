@@ -6886,6 +6886,29 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2013-pasta-palette-premium-festa",
+    "title": "PASTA! -PALETTE PREMIUM FESTA-",
+    "franchise": "複数作品",
+    "format": "歌唱",
+    "performers": [
+      "橋本みゆき",
+      "ChouCho",
+      "marble"
+    ],
+    "performances": [
+      {
+        "date": "2013-10-20",
+        "open": "16:00",
+        "start": "17:00",
+        "venue": "日本青年館 大ホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://palette.clearrave.co.jp/pasta/info.html",
+    "notes": "ゲームブランド「ぱれっと」主催のライブイベント。",
+    "updated_at": "2026-12-28"
+  },
+  {
     "id": "2013-lightning-returns-ffxiii-special-live",
     "title": "ライトニング リターンズ ファイナルファンタジー XIII〜スペシャル・ライブ・イベント〜",
     "franchise": "ファイナルファンタジー",
@@ -41839,6 +41862,29 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2025-live-theater-orchestra-01",
+    "title": "LIVE THE@TER ORCHESTRA CONCERT 01 カラフルにあらぶるオーケストラ！",
+    "franchise": "アイドルマスター",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "アイドルマスター ミリオンライブ！"
+    ],
+    "performers": [
+      "Live The@ter Orchestra"
+    ],
+    "performances": [
+      {
+        "date": "2025-10-05",
+        "venue": "川崎市民プラザ ふるさと劇場",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "url": "https://www.livetheater-orchestra.jp/%E9%81%8E%E5%8E%BB%E3%81%AE%E6%BC%94%E5%A5%8F%E4%BC%9A",
+    "notes": "『アイドルマスター ミリオンライブ！』の楽曲を演奏する有志オーケストラの第1回演奏会。",
+    "updated_at": "2026-12-28"
+  },
+  {
     "id": "2025-edp-beatnation-summit",
     "title": "EDP × beatnation summit 2025",
     "franchise": "BEMANI",
@@ -43824,7 +43870,8 @@
           "ドラゴンクエストIV",
           "ドラゴンクエストV",
           "ドラゴンクエストVI"
-        ]
+        ],
+        "source": "https://www.tkwo.jp/concert/"
       },
       {
         "date": "2027-04-03",
@@ -43854,7 +43901,7 @@
     "url": "https://www.kyodotokyo.com/dqwo/",
     "ticket_url": "https://www.kyodotokyo.com/dqwo/",
     "notes": "すぎやまこういち作曲・真島俊夫吹奏楽編曲。",
-    "updated_at": "2026-12-05"
+    "updated_at": "2026-12-28"
   },
   {
     "id": "2026-cityphil-dq6-tokyo",
@@ -48332,6 +48379,39 @@
     "updated_at": "2026-12-06"
   },
   {
+    "id": "2026-kotera-kanako-20th-live",
+    "title": "小寺可南子20thワンマンライブ",
+    "franchise": "イース・軌跡（ファルコム）",
+    "format": "歌唱",
+    "performers": [
+      "小寺可南子",
+      "Ryuta（Key.）",
+      "岡島俊治（Dr.）",
+      "宮﨑大介（Gt.）",
+      "アベノブユキ（Ba.）"
+    ],
+    "performances": [
+      {
+        "date": "2026-11-21",
+        "open": "16:30",
+        "start": "17:30",
+        "venue": "横浜アリーナ1F 新横浜NEW SIDE BEACH!!",
+        "prefecture": "神奈川県"
+      },
+      {
+        "date": "2027-02-06",
+        "open": "16:30",
+        "start": "17:30",
+        "venue": "横浜アリーナ1F 新横浜NEW SIDE BEACH!!",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "url": "https://www.falcom.co.jp/archives/234887",
+    "ticket_url": "https://livepocket.jp/e/1q73_",
+    "notes": "ファルコムjdkバンドのボーカルを長年務めた小寺可南子のデビュー20周年記念ライブ。日本ファルコムの楽曲を中心に歌唱。2027/2/6は追加公演。",
+    "updated_at": "2026-12-28"
+  },
+  {
     "id": "2026-musicacrois-popolocrois-30th",
     "title": "MusicaCrois演奏会 ゲーム『ポポロクロイス物語』30周年によせて",
     "franchise": "ポポロクロイス物語",
@@ -49584,6 +49664,31 @@
     "updated_at": "2026-12-07"
   },
   {
+    "id": "2027-live-theater-orchestra-02",
+    "title": "LIVE THE@TER ORCHESTRA CONCERT 02 Vi.Da.Vo!「100万人が選ぶ765プロ名曲集！！！」",
+    "franchise": "アイドルマスター",
+    "format": "オーケストラ",
+    "amateur": true,
+    "series": [
+      "アイドルマスター ミリオンライブ！"
+    ],
+    "performers": [
+      "Live The@ter Orchestra"
+    ],
+    "performances": [
+      {
+        "date": "2027-02-07",
+        "open": "13:00",
+        "start": "14:00",
+        "venue": "ほねごり杜のホールはしもと ホール",
+        "prefecture": "神奈川県"
+      }
+    ],
+    "url": "https://www.livetheater-orchestra.jp/%E4%BB%8A%E5%BE%8C%E3%81%AE%E6%BC%94%E5%A5%8F%E4%BC%9A",
+    "notes": "『アイドルマスター ミリオンライブ！』の楽曲を演奏する有志オーケストラの第2回演奏会。入場無料（公式サイトのフォームから申し込み）。未就学児入場不可。",
+    "updated_at": "2026-12-28"
+  },
+  {
     "id": "2027-2-dimension-ensemble-concert",
     "title": "2DE Concert 2027 ～Happy Festive Concert～",
     "franchise": "複数作品",
@@ -49846,13 +49951,16 @@
     "performances": [
       {
         "date": "2027-02-28",
+        "open": "13:30",
+        "start": "14:00",
         "venue": "所沢市民文化センター ミューズ アークホール",
         "prefecture": "埼玉県"
       }
     ],
     "url": "https://x.com/neonion_str/status/2087511996803743866",
-    "notes": "弦楽合奏。テーマは「ヒューマニズム」でフロントミッション、ライブアライブ、ゼノブレイドを演奏。昼公演。チケット（teket）はサービス復旧後に案内予定",
-    "updated_at": "2026-12-06"
+    "ticket_url": "https://livepocket.jp/e/8ux4u",
+    "notes": "弦楽合奏。テーマは「ヒューマニズム」でフロントミッション、ライブアライブ、ゼノブレイドを演奏。",
+    "updated_at": "2026-12-28"
   },
   {
     "id": "2027-sugiyama-octet-debut-concert",
@@ -50387,8 +50495,39 @@
       }
     ],
     "url": "https://pjsekai.sega.jp/sekaisymphony/index.html",
+    "ticket_url": "https://w.pia.jp/t/sekaisymphony2027/",
     "notes": "プロセカ楽曲のオーケストラ＋バンド公演。11/23の東京公演は「Classic」公演として、昼・夜の2部制で開催。出演者は変更の場合あり。",
-    "updated_at": "2026-12-27"
+    "updated_at": "2026-12-28"
+  },
+  {
+    "id": "2027-pasta-3-palette-premium-festa",
+    "title": "PASTA!3 -PALETTE PREMIUM FESTA-",
+    "franchise": "複数作品",
+    "format": "歌唱",
+    "performers": [
+      "ウォルピスカーター",
+      "佐咲紗花",
+      "橋本みゆき",
+      "美郷あき",
+      "米倉千尋",
+      "ChouCho",
+      "Kotoha",
+      "marble",
+      "OFFICE DESTRUCTION GIRL"
+    ],
+    "performances": [
+      {
+        "date": "2027-05-01",
+        "open": "15:30",
+        "start": "16:30",
+        "venue": "府中の森芸術劇場 どりーむホール",
+        "prefecture": "東京都"
+      }
+    ],
+    "url": "https://9-nine-project.com/game/asnine/news/7/",
+    "ticket_url": "https://eplus.jp/sf/detail/4599020001-P0030001P021001",
+    "notes": "ゲームブランド「ぱれっと」の25周年記念ライブ。ぱれっと作品の主題歌などを生演奏で歌唱。未就学児入場不可。",
+    "updated_at": "2026-12-28"
   },
   {
     "id": "2027-touhou-wind-osaka-11",
@@ -50641,7 +50780,7 @@
   },
   {
     "id": "2027-ghastra-orch",
-    "title": "ガストラ帝国国立交響楽団 演奏会",
+    "title": "GRAND AUTOCRACY SYMPHONY ORCHESTRA 演奏会",
     "franchise": "ファイナルファンタジー",
     "format": "オーケストラ",
     "works": [
@@ -50652,7 +50791,7 @@
       "ファイナルファンタジーVI"
     ],
     "performers": [
-      "ガストラ帝国国立交響楽団",
+      "GRAND AUTOCRACY SYMPHONY ORCHESTRA",
       "小野江良太（編曲・指揮）"
     ],
     "performances": [
@@ -50663,8 +50802,8 @@
       }
     ],
     "url": "https://site-6ctap3kgo.godaddysites.com/",
-    "notes": "FF6の楽曲を演奏する有志オーケストラ。詳細は後日公開",
-    "updated_at": "2026-12-06"
+    "notes": "FF6の楽曲を演奏する有志の企画オーケストラ（通称「ガス響」）。",
+    "updated_at": "2026-12-28"
   },
   {
     "id": "2027-shikashi-mp-15th",
